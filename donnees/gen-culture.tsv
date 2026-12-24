@@ -1,0 +1,128 @@
+niveau	question	bonne_reponse	pieges	explication	actif	texte
+1	¿De qué país es capital Madrid?	España	Cuba / Paraguay / Colombia	Madrid est la capitale de : España.	oui	
+3	¿Cuál es la capital de Guatemala?	Ciudad de Guatemala	Quito / Ciudad de México / Madrid	Guatemala : Ciudad de Guatemala.	oui	
+3	¿Cuál es la capital de Honduras?	Tegucigalpa	Ciudad de Panamá / Managua / San Salvador	Honduras : Tegucigalpa.	oui	
+3	¿De qué país es capital Tegucigalpa?	Honduras	Ecuador / España / Venezuela	Tegucigalpa est la capitale de : Honduras.	oui	
+3	¿Cuál es la capital de El Salvador?	San Salvador	Madrid / Managua / Ciudad de México	El Salvador : San Salvador.	oui	
+3	¿De qué país es capital San Salvador?	El Salvador	Honduras / Nicaragua / Panamá	San Salvador est la capitale de : El Salvador.	oui	
+3	¿Cuál es la capital de Nicaragua?	Managua	Caracas / Madrid / San Salvador	Nicaragua : Managua.	oui	
+3	¿De qué país es capital Managua?	Nicaragua	México / Bolivia / Honduras	Managua est la capitale de : Nicaragua.	oui	
+3	¿Cuál es la capital de Costa Rica?	San José	Buenos Aires / Asunción / Lima	Costa Rica : San José.	oui	
+3	¿De qué país es capital San José?	Costa Rica	Uruguay / Argentina / Nicaragua	San José est la capitale de : Costa Rica.	oui	
+3	¿Cuál es la capital de Panamá?	Ciudad de Panamá	Santo Domingo / Tegucigalpa / Madrid	Panamá : Ciudad de Panamá.	oui	
+1	¿Cuál es la capital de Cuba?	La Habana	Ciudad de Panamá / Managua / Tegucigalpa	Cuba : La Habana.	oui	
+1	¿De qué país es capital La Habana?	Cuba	Panamá / El Salvador / Ecuador	La Habana est la capitale de : Cuba.	oui	
+3	¿Cuál es la capital de República Dominicana?	Santo Domingo	Ciudad de México / Montevideo / San Salvador	República Dominicana : Santo Domingo.	oui	
+3	¿De qué país es capital Santo Domingo?	República Dominicana	Guatemala / Argentina / Honduras	Santo Domingo est la capitale de : República Dominicana.	oui	
+2	¿Cuál es la capital de Colombia?	Bogotá	San Salvador / Quito / Madrid	Colombia : Bogotá.	oui	
+2	¿De qué país es capital Bogotá?	Colombia	Argentina / Panamá / El Salvador	Bogotá est la capitale de : Colombia.	oui	
+2	¿Cuál es la capital de Venezuela?	Caracas	Buenos Aires / San Juan / Tegucigalpa	Venezuela : Caracas.	oui	
+2	¿De qué país es capital Caracas?	Venezuela	Honduras / Puerto Rico / Panamá	Caracas est la capitale de : Venezuela.	oui	
+2	¿Cuál es la capital de Ecuador?	Quito	San José / San Juan / Caracas	Ecuador : Quito.	oui	
+2	¿De qué país es capital Quito?	Ecuador	Bolivia / República Dominicana / Perú	Quito est la capitale de : Ecuador.	oui	
+1	¿Cuál es la capital de Perú?	Lima	Ciudad de Guatemala / Buenos Aires / Ciudad de México	Perú : Lima.	oui	
+1	¿De qué país es capital Lima?	Perú	Costa Rica / Uruguay / Guatemala	Lima est la capitale de : Perú.	oui	
+3	¿Cuál es la capital de Bolivia?	Sucre	Bogotá / Ciudad de México / Madrid	Bolivia : Sucre. La Paz est le siège du gouvernement.	oui	
+3	¿De qué país es capital Sucre?	Bolivia	Cuba / Argentina / Ecuador	Sucre est la capitale de : Bolivia.	oui	
+2	¿Cuál es la capital de Chile?	Santiago	Ciudad de Guatemala / Montevideo / San Juan	Chile : Santiago.	oui	
+2	¿De qué país es capital Santiago?	Chile	España / Bolivia / Cuba	Santiago est la capitale de : Chile.	oui	
+1	¿Cuál es la capital de Argentina?	Buenos Aires	Caracas / Sucre / Quito	Argentina : Buenos Aires.	oui	
+1	¿De qué país es capital Buenos Aires?	Argentina	Colombia / Nicaragua / España	Buenos Aires est la capitale de : Argentina.	oui	
+3	¿Cuál es la capital de Uruguay?	Montevideo	Santo Domingo / Ciudad de Panamá / Managua	Uruguay : Montevideo.	oui	
+3	¿De qué país es capital Montevideo?	Uruguay	Honduras / Guatemala / Ecuador	Montevideo est la capitale de : Uruguay.	oui	
+3	¿Cuál es la capital de Paraguay?	Asunción	La Habana / Quito / Lima	Paraguay : Asunción.	oui	
+3	¿De qué país es capital Asunción?	Paraguay	Honduras / Costa Rica / Uruguay	Asunción est la capitale de : Paraguay.	oui	
+3	¿Cuál es la capital de Puerto Rico?	San Juan	Sucre / Caracas / Montevideo	Puerto Rico : San Juan.	oui	
+3	¿De qué país es capital San Juan?	Puerto Rico	Uruguay / Colombia / Guatemala	San Juan est la capitale de : Puerto Rico.	oui	
+2	¿Cuál es la moneda de Argentina?	el peso	el córdoba / el franco / el guaraní	Argentina : el peso.	oui	
+1	¿Cuál es la moneda de España?	el euro	el sol / el franco / el colón	España : el euro.	oui	
+3	¿Cuál es la moneda de Perú?	el sol	el euro / el franco / el lempira	Perú : el sol.	oui	
+3	¿Cuál es la moneda de Guatemala?	el quetzal	el bolívar / el peso / el lempira	Guatemala : el quetzal.	oui	
+3	¿Cuál es la moneda de Venezuela?	el bolívar	el guaraní / el euro / el córdoba	Venezuela : el bolívar.	oui	
+3	¿Cuál es la moneda de Costa Rica?	el colón	el quetzal / el córdoba / el peso	Costa Rica : el colón.	oui	
+3	¿Cuál es la moneda de Paraguay?	el guaraní	el bolívar / el córdoba / el colón	Paraguay : el guaraní.	oui	
+3	¿Cuál es la moneda de Honduras?	el lempira	el bolívar / el quetzal / el franco	Honduras : el lempira.	oui	
+3	¿Cuál es la moneda de Nicaragua?	el córdoba	el colón / el quetzal / el sol	Nicaragua : el córdoba.	oui	
+1	¿Cuál es la capital de Andalucía?	Sevilla	Pamplona / Bilbao / Granada	Andalucía : Sevilla.	oui	
+1	¿Cuál es la capital de Cataluña?	Barcelona	Pamplona / Palma / Mérida	Cataluña : Barcelona.	oui	
+3	¿Cuál es la capital de Aragón?	Zaragoza	Mérida / Vitoria / Santander	Aragón : Zaragoza.	oui	
+3	¿Cuál es la capital de Asturias?	Oviedo	Sevilla / Mérida / Pamplona	Asturias : Oviedo.	oui	
+3	¿Cuál es la capital de Cantabria?	Santander	Palma / Málaga / Zaragoza	Cantabria : Santander.	oui	
+3	¿Cuál es la capital de La Rioja?	Logroño	Santiago de Compostela / Granada / Palma	La Rioja : Logroño.	oui	
+3	¿Cuál es la capital de Navarra?	Pamplona	Logroño / Palma / Mérida	Navarra : Pamplona.	oui	
+3	¿Cuál es la capital de el País Vasco?	Vitoria	Logroño / Pamplona / Santander	el País Vasco : Vitoria.	oui	
+3	¿Cuál es la capital de Extremadura?	Mérida	Pamplona / Santander / Sevilla	Extremadura : Mérida.	oui	
+3	¿Cuál es la capital de las Islas Baleares?	Palma	Zaragoza / Santander / Mérida	las Islas Baleares : Palma.	oui	
+3	¿Cuál es la capital de Castilla-La Mancha?	Toledo	Málaga / Santander / Palma	Castilla-La Mancha : Toledo.	oui	
+2	¿Quién pintó « Las Meninas »?	Diego Velázquez	Francisco de Goya / Pablo Picasso / El Greco	Diego Velázquez.	oui	
+3	¿Quién pintó « El tres de mayo »?	Francisco de Goya	Diego Velázquez / Salvador Dalí / Joan Miró	Francisco de Goya.	oui	
+2	¿Quién pintó relojes blandos en « La persistencia de la memoria »?	Salvador Dalí	Pablo Picasso / Joan Miró / Diego Rivera	Salvador Dalí.	oui	
+2	¿Quién es famoso por pintar personas muy gordas?	Fernando Botero	Diego Rivera / Salvador Dalí / Joaquín Sorolla	Fernando Botero.	oui	
+2	¿Quién pintó grandes murales sobre la historia de México?	Diego Rivera	Fernando Botero / Joan Miró / Antoni Gaudí	Diego Rivera.	oui	
+1	¿Dónde está el museo del Prado?	en Madrid	en Barcelona / en Sevilla / en Bilbao	En Madrid.	oui	
+3	¿En qué ciudad está el museo Guggenheim de España?	Bilbao	Madrid / Valencia / Málaga	Bilbao.	oui	
+2	¿En qué ciudad nació Picasso?	Málaga	Madrid / Barcelona / Sevilla	Málaga.	oui	
+2	¿Qué parque de Barcelona diseñó Gaudí?	el parque Güell	el parque del Retiro / el parque de María Luisa / el parque de Chapultepec	El parque Güell.	oui	
+2	¿Dónde está la Alhambra?	en Granada	en Córdoba / en Toledo / en Sevilla	En Granada.	oui	
+3	¿Dónde está la Mezquita-Catedral más famosa de España?	en Córdoba	en Granada / en Burgos / en Valencia	En Córdoba.	oui	
+2	¿Dónde está la Giralda?	en Sevilla	en Madrid / en Barcelona / en Salamanca	En Sevilla.	oui	
+3	¿Dónde está el acueducto romano más famoso de España?	en Segovia	en Toledo / en Cádiz / en Bilbao	En Segovia.	oui	
+2	¿Dónde está la Puerta del Sol?	en Madrid	en Sevilla / en Lima / en Valencia	En Madrid.	oui	
+3	¿Cuál es la montaña más alta de España?	el Teide	el Mulhacén / el Aneto / el Aconcagua	El Teide.	oui	
+3	¿Dónde está el Teide?	en las Islas Canarias	en las Islas Baleares / en los Pirineos / en Andalucía	En las Islas Canarias.	oui	
+1	¿Qué cordillera separa España de Francia?	los Pirineos	los Andes / los Alpes / Sierra Nevada	Los Pirineos.	oui	
+1	¿Qué cordillera recorre América del Sur?	los Andes	los Pirineos / las Montañas Rocosas / los Alpes	Los Andes.	oui	
+3	¿Cuál de estos ríos pasa por Sevilla?	el Guadalquivir	el Ebro / el Tajo / el Duero	El Guadalquivir.	oui	
+2	¿Cuál es el gran río de Sudamérica?	el Amazonas	el Ebro / el Nilo / el Misisipi	El Amazonas.	oui	
+2	¿Qué río separa México de Estados Unidos?	el río Bravo	el Amazonas / el Orinoco / el Paraná	El río Bravo.	oui	
+2	¿En qué país están las islas Galápagos?	Ecuador	Perú / Chile / España	Ecuador.	oui	
+1	¿Qué animal gigante vive en las islas Galápagos?	la tortuga	el elefante / el oso / el lobo	La tortuga.	oui	
+1	¿Qué animal de los Andes da lana y a veces escupe?	la llama	el quetzal / el jaguar / el perezoso	La llama.	oui	
+2	¿Qué ave grande es un símbolo de los Andes?	el cóndor	el quetzal / el tucán / el loro	El cóndor.	oui	
+3	¿Qué anfibio es típico de México?	el ajolote	el perezoso / la llama / el cóndor	El ajolote.	oui	
+2	¿Qué animal aparece en la bandera de México?	un águila	un león / un cóndor / un toro	Un águila.	oui	
+1	¿De qué colores es la bandera de España?	rojo y amarillo	rojo, blanco y verde / azul y blanco / amarillo, azul y rojo	Rojo y amarillo.	oui	
+1	¿De qué colores es la bandera de México?	verde, blanco y rojo	rojo y amarillo / azul y blanco / negro, rojo y amarillo	Verde, blanco y rojo.	oui	
+2	¿De qué colores es la bandera de Argentina?	azul celeste y blanco	rojo y blanco / verde y blanco / rojo y amarillo	Azul celeste y blanco.	oui	
+1	¿Qué plato español lleva arroz y es típico de Valencia?	la paella	la tortilla / el gazpacho / el ceviche	La paella.	oui	
+2	¿Qué es el gazpacho?	una sopa fría de tomate	un postre de leche / un pan dulce / un guiso de carne	Una sopa fría de tomate.	oui	
+1	¿Con qué se hace la tortilla española?	huevos y patatas	harina de maíz / arroz y marisco / carne y queso	Huevos y patatas.	oui	
+2	¿Con qué se hace la tortilla mexicana?	maíz	patatas / huevos / arroz	Maíz.	oui	
+1	¿Con qué se hace el guacamole?	aguacate	tomate / maíz / plátano	Aguacate.	oui	
+2	¿Qué dulce se come en España en Navidad?	el turrón	los tacos / las fajitas / el gazpacho	El turrón.	oui	
+3	¿De qué país es típico el ceviche?	Perú	España / Cuba / Uruguay	Perú.	oui	
+3	¿De qué país son típicas las arepas?	Venezuela y Colombia	España y Portugal / Chile y Uruguay / México y Guatemala	Venezuela y Colombia.	oui	
+1	¿Qué bebida caliente se toma con los churros?	chocolate	gazpacho / horchata / limonada	Chocolate.	oui	
+3	¿Qué se celebra el 12 de octubre en España?	la Fiesta Nacional	la Navidad / las Fallas / el Día de Muertos	La Fiesta Nacional.	oui	
+1	¿Qué fiesta de Buñol consiste en lanzarse tomates?	la Tomatina	las Fallas / San Fermín / la Feria de Abril	La Tomatina.	oui	
+1	¿Qué animales corren por las calles en San Fermín?	toros	caballos / perros / llamas	Toros.	oui	
+2	¿Qué se quema en las Fallas?	grandes figuras	libros / árboles de Navidad / barcos	Grandes figuras.	oui	
+2	¿En qué ciudad se celebra la famosa Feria de Abril?	Sevilla	Valencia / Pamplona / Bilbao	Sevilla.	oui	
+2	¿Qué traen los Reyes Magos a los niños malos?	carbón	turrón / uvas / flores	Carbón.	oui	
+1	¿Cuándo se celebra el Día de Muertos?	el 1 y 2 de noviembre	el 6 de enero / el 16 de septiembre / el 25 de diciembre	El 1 y 2 de noviembre.	oui	
+3	¿Qué flor naranja adorna los altares del Día de Muertos?	el cempasúchil	la rosa / el clavel / el girasol	El cempasúchil.	oui	
+1	¿Qué objeto se rompe con un palo en las fiestas mexicanas?	la piñata	la maraca / el sombrero / la castañuela	La piñata.	oui	
+1	¿Qué músicos mexicanos llevan sombrero grande y traje?	los mariachis	los toreros / los gauchos / las tunas	Los mariachis.	oui	
+2	¿Cómo se llama el vaquero de Argentina?	el gaucho	el torero / el mariachi / el hidalgo	El gaucho.	oui	
+1	¿Qué instrumento se usa en el flamenco?	la guitarra	la gaita / el arpa / el violín	La guitarra.	oui	
+2	¿De qué región española es típico el flamenco?	Andalucía	Galicia / Cataluña / Asturias	Andalucía.	oui	
+3	¿De qué región es típica la gaita?	Galicia	Andalucía / Valencia / Murcia	Galicia.	oui	
+2	¿Qué civilización tenía su centro en Cuzco?	los incas	los mayas / los aztecas / los romanos	Los incas.	oui	
+2	¿Quién conquistó el Imperio azteca?	Hernán Cortés	Francisco Pizarro / Cristóbal Colón / Simón Bolívar	Hernán Cortés.	oui	
+2	¿Quién conquistó el Imperio inca?	Francisco Pizarro	Hernán Cortés / Cristóbal Colón / Magallanes	Francisco Pizarro.	oui	
+3	¿Quién fue Simón Bolívar?	un héroe de la independencia en Sudamérica	un pintor mexicano / un rey de España / un futbolista argentino	Un héroe de la independencia en Sudamérica.	oui	
+2	¿Quiénes reinaban en España cuando Colón llegó a América?	los Reyes Católicos	los Reyes Magos / Felipe VI y Letizia / Carlos III y Camila	Los Reyes Católicos.	oui	
+3	¿Cómo se llamaban los barcos de Colón, además de la Santa María?	la Niña y la Pinta	la Rosa y la Estrella / la Ana y la Isabel / la Luna y la Sol	La Niña y la Pinta.	oui	
+1	¿Qué personaje de Cervantes lucha contra molinos de viento?	don Quijote	Sancho Panza / el Cid / Zorro	Don Quijote.	oui	
+1	¿Quién acompaña a don Quijote?	Sancho Panza	Lazarillo / el Cid / don Juan	Sancho Panza.	oui	
+3	¿Cómo se llama el caballo de don Quijote?	Rocinante	Babieca / Platero / Tornado	Rocinante.	oui	
+3	¿Quién escribió « Cien años de soledad »?	Gabriel García Márquez	Miguel de Cervantes / Pablo Neruda / Federico García Lorca	Gabriel García Márquez.	oui	
+3	¿Quién fue Pablo Neruda?	un poeta chileno	un pintor español / un futbolista argentino / un cantante cubano	Un poeta chileno.	oui	
+3	¿Quién es Mafalda?	un personaje de cómic argentino	una cantante española / una reina / una pintora mexicana	Un personaje de cómic argentino.	oui	
+1	¿De qué país es el futbolista Lionel Messi?	Argentina	España / Uruguay / México	Argentina.	oui	
+1	¿Qué deporte practica Carlos Alcaraz?	el tenis	el fútbol / el golf / el baloncesto	El tenis.	oui	
+2	¿De qué país es la cantante Shakira?	Colombia	España / México / Cuba	Colombia.	oui	
+2	¿Qué equipo de fútbol juega en el Camp Nou?	el Barça	el Real Madrid / el Sevilla / el Valencia	El Barça.	oui	
+3	¿Cuántos países tienen el español como idioma oficial, aproximadamente?	unos veinte	unos cinco / unos cincuenta / unos cien	Unos veinte.	oui	
+3	¿En qué país de África se habla español oficialmente?	Guinea Ecuatorial	Marruecos / Senegal / Angola	Guinea Ecuatorial.	oui	
+2	¿Qué país de América Central tiene un famoso canal?	Panamá	Costa Rica / Honduras / Nicaragua	Panamá.	oui	

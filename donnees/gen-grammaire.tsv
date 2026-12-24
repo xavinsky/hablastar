@@ -1,0 +1,280 @@
+niveau	question	bonne_reponse	pieges	explication	actif	texte
+1	___ libro (article défini)	el	la / los / las	el libro.	oui	
+1	___ libro (article indéfini)	un	una / unos / unas	un libro.	oui	
+1	___ mesa (article défini)	la	el / los / las	la mesa.	oui	
+1	___ mesa (article indéfini)	una	un / unos / unas	una mesa.	oui	
+1	___ silla (article défini)	la	el / los / las	la silla.	oui	
+1	___ silla (article indéfini)	una	un / unos / unas	una silla.	oui	
+1	___ cuaderno (article défini)	el	la / los / las	el cuaderno.	oui	
+1	___ cuaderno (article indéfini)	un	una / unos / unas	un cuaderno.	oui	
+1	___ mochila (article défini)	la	el / los / las	la mochila.	oui	
+1	___ mochila (article indéfini)	una	un / unos / unas	una mochila.	oui	
+1	___ bolígrafo (article défini)	el	la / los / las	el bolígrafo.	oui	
+1	___ bolígrafo (article indéfini)	un	una / unos / unas	un bolígrafo.	oui	
+1	___ lápiz (article défini)	el	la / los / las	el lápiz.	oui	
+1	___ lápiz (article indéfini)	un	una / unos / unas	un lápiz.	oui	
+1	___ goma (article défini)	la	el / los / las	la goma.	oui	
+1	___ goma (article indéfini)	una	un / unos / unas	una goma.	oui	
+1	___ regla (article défini)	la	el / los / las	la regla.	oui	
+1	___ regla (article indéfini)	una	un / unos / unas	una regla.	oui	
+1	___ casa (article défini)	la	el / los / las	la casa.	oui	
+1	___ casa (article indéfini)	una	un / unos / unas	una casa.	oui	
+1	___ puerta (article défini)	la	el / los / las	la puerta.	oui	
+1	___ puerta (article indéfini)	una	un / unos / unas	una puerta.	oui	
+1	___ ventana (article défini)	la	el / los / las	la ventana.	oui	
+1	___ ventana (article indéfini)	una	un / unos / unas	una ventana.	oui	
+1	___ cama (article défini)	la	el / los / las	la cama.	oui	
+1	___ cama (article indéfini)	una	un / unos / unas	una cama.	oui	
+1	___ armario (article défini)	el	la / los / las	el armario.	oui	
+1	___ armario (article indéfini)	un	una / unos / unas	un armario.	oui	
+1	___ perro (article défini)	el	la / los / las	el perro.	oui	
+1	___ perro (article indéfini)	un	una / unos / unas	un perro.	oui	
+1	___ gato (article défini)	el	la / los / las	el gato.	oui	
+1	___ gato (article indéfini)	un	una / unos / unas	un gato.	oui	
+3	___ flor (article défini)	la	el / los / las	la flor.	oui	
+3	___ flor (article indéfini)	una	un / unos / unas	una flor.	oui	
+1	___ árbol (article défini)	el	la / los / las	el árbol.	oui	
+1	___ árbol (article indéfini)	un	una / unos / unas	un árbol.	oui	
+1	___ coche (article défini)	el	la / los / las	el coche.	oui	
+1	___ coche (article indéfini)	un	una / unos / unas	un coche.	oui	
+1	___ tren (article défini)	el	la / los / las	el tren.	oui	
+1	___ tren (article indéfini)	un	una / unos / unas	un tren.	oui	
+3	___ ciudad (article défini)	la	el / los / las	la ciudad.	oui	
+3	___ ciudad (article indéfini)	una	un / unos / unas	una ciudad.	oui	
+3	___ calle (article défini)	la	el / los / las	la calle.	oui	
+3	___ calle (article indéfini)	una	un / unos / unas	una calle.	oui	
+3	___ día (article défini)	el	la / los / las	el día.	oui	
+3	___ día (article indéfini)	un	una / unos / unas	un día.	oui	
+3	___ mano (article défini)	la	el / los / las	la mano.	oui	
+3	___ mano (article indéfini)	una	un / unos / unas	una mano.	oui	
+3	___ mapa (article défini)	el	la / los / las	el mapa.	oui	
+3	___ mapa (article indéfini)	un	una / unos / unas	un mapa.	oui	
+3	___ foto (article défini)	la	el / los / las	la foto.	oui	
+3	___ foto (article indéfini)	una	un / unos / unas	una foto.	oui	
+3	___ moto (article défini)	la	el / los / las	la moto.	oui	
+3	___ moto (article indéfini)	una	un / unos / unas	una moto.	oui	
+3	___ problema (article défini)	el	la / los / las	el problema.	oui	
+3	___ problema (article indéfini)	un	una / unos / unas	un problema.	oui	
+3	___ idioma (article défini)	el	la / los / las	el idioma.	oui	
+3	___ idioma (article indéfini)	un	una / unos / unas	un idioma.	oui	
+1	___ canción (article défini)	la	el / los / las	la canción.	oui	
+1	___ canción (article indéfini)	una	un / unos / unas	una canción.	oui	
+1	___ lección (article défini)	la	el / los / las	la lección.	oui	
+1	___ lección (article indéfini)	una	un / unos / unas	una lección.	oui	
+1	___ hospital (article défini)	el	la / los / las	el hospital.	oui	
+1	___ hospital (article indéfini)	un	una / unos / unas	un hospital.	oui	
+1	___ reloj (article défini)	el	la / los / las	el reloj.	oui	
+1	___ reloj (article indéfini)	un	una / unos / unas	un reloj.	oui	
+3	___ leche (article défini)	la	el / los / las	la leche.	oui	
+3	___ leche (article indéfini)	una	un / unos / unas	una leche.	oui	
+3	___ nube (article défini)	la	el / los / las	la nube.	oui	
+3	___ nube (article indéfini)	una	un / unos / unas	una nube.	oui	
+3	___ puente (article défini)	el	la / los / las	el puente.	oui	
+3	___ puente (article indéfini)	un	una / unos / unas	un puente.	oui	
+3	___ pared (article défini)	la	el / los / las	la pared.	oui	
+3	___ pared (article indéfini)	una	un / unos / unas	una pared.	oui	
+1	___ color (article défini)	el	la / los / las	el color.	oui	
+1	___ color (article indéfini)	un	una / unos / unas	un color.	oui	
+1	___ verdad (article défini)	la	el / los / las	la verdad.	oui	
+1	___ verdad (article indéfini)	una	un / unos / unas	una verdad.	oui	
+1	___ mes (article défini)	el	la / los / las	el mes.	oui	
+1	___ mes (article indéfini)	un	una / unos / unas	un mes.	oui	
+1	Plural de « libro »	libros	librox / librces / libro	libro → libros.	oui	
+1	Plural de « mesa »	mesas	mesaes / mesax / mesces	mesa → mesas.	oui	
+2	Plural de « profesor »	profesores	profesorx / profesoces / profesor	profesor → profesores.	oui	
+2	Plural de « ciudad »	ciudades	ciudadx / ciudaces / ciudads	ciudad → ciudades.	oui	
+2	Plural de « papel »	papeles	papels / papelx / papel	papel → papeles.	oui	
+2	Plural de « color »	colores	colors / color / colorx	color → colores.	oui	
+2	Plural de « árbol »	árboles	árbol / arbols / arboles	árbol → árboles.	oui	
+2	Plural de « flor »	flores	floces / flors / florx	flor → flores.	oui	
+2	Plural de « reloj »	relojes	reloj / reloces / relojs	reloj → relojes.	oui	
+2	Plural de « hotel »	hoteles	hotel / hotels / hotelx	hotel → hoteles.	oui	
+3	Plural de « lápiz »	lápices	lápiz / lapizes / lápizx	lápiz → lápices.	oui	
+3	Plural de « pez »	peces	pezs / pez / pezes	pez → peces.	oui	
+3	Plural de « luz »	luces	luz / luzes / luzx	luz → luces.	oui	
+3	Plural de « feliz »	felices	felizs / felizx / feliz	feliz → felices.	oui	
+3	Plural de « canción »	canciones	cancións / canciónx / cancióces	canción → canciones.	oui	
+3	Plural de « lección »	lecciones	lección / leccióces / lecciónx	lección → lecciones.	oui	
+3	Plural de « autobús »	autobuses	autobuss / autobúces / autobúses	autobús → autobuses.	oui	
+3	Plural de « francés »	franceses	francess / francésx / francés	francés → franceses.	oui	
+3	Plural de « inglés »	ingleses	inglés / inglésx / ingless	inglés → ingleses.	oui	
+3	Plural de « joven »	jóvenes	jovens / jovenes / joven	joven → jóvenes.	oui	
+3	Plural de « examen »	exámenes	examenx / examen / examenes	examen → exámenes.	oui	
+1	Plural de « café »	cafés	café / caféx / cafces	café → cafés.	oui	
+1	Plural de « sofá »	sofás	sofáes / sofces / sofas	sofá → sofás.	oui	
+2	Plural de « mes »	meses	meces / mes / mess	mes → meses.	oui	
+2	Plural de « pared »	paredes	paredx / pareds / pareces	pared → paredes.	oui	
+2	Plural de « animal »	animales	animaces / animals / animal	animal → animales.	oui	
+2	Plural de « actor »	actores	actoces / actorx / actor	actor → actores.	oui	
+2	Plural de « rey »	reyes	rey / reys / reces	rey → reyes.	oui	
+2	Plural de « ley »	leyes	leys / ley / leces	ley → leyes.	oui	
+3	Plural de « lunes »	lunes	lunesx / luneces / luness	lunes → lunes.	oui	
+3	Plural de « cumpleaños »	cumpleaños	cumpleañosx / cumpleañoces / cumpleañoss	cumpleaños → cumpleaños.	oui	
+2	Plural de « azul »	azules	azuls / azul / azulx	azul → azules.	oui	
+3	Plural de « marrón »	marrones	marróns / marrón / marrónes	marrón → marrones.	oui	
+3	Plural de « alemán »	alemanes	alemán / alemáces / alemánx	alemán → alemanes.	oui	
+3	Plural de « ratón »	ratones	ratóns / ratónes / ratón	ratón → ratones.	oui	
+1	Femenino de « niño »	niña	niñe / niñoa / niño	Féminin de niño : niña.	oui	
+1	Femenino de « alumno »	alumna	alumno / alumne / alumnoe	Féminin de alumno : alumna.	oui	
+2	Femenino de « profesor »	profesora	profesorta / profesors / profesor	Féminin de profesor : profesora.	oui	
+2	Femenino de « español »	española	español / españolta / españoe	Féminin de español : española.	oui	
+2	Femenino de « francés »	francesa	francéa / francésta / francése	Féminin de francés : francesa.	oui	
+2	Femenino de « inglés »	inglesa	inglése / inglésa / ingléss	Féminin de inglés : inglesa.	oui	
+2	Femenino de « alemán »	alemana	alemáa / alemáe / alemáne	Féminin de alemán : alemana.	oui	
+1	Femenino de « mexicano »	mexicana	mexicanos / mexicane / mexicanota	Féminin de mexicano : mexicana.	oui	
+1	Femenino de « argentino »	argentina	argentino / argentinoe / argentinoa	Féminin de argentino : argentina.	oui	
+1	Femenino de « chileno »	chilena	chilenoa / chilene / chilenota	Féminin de chileno : chilena.	oui	
+1	Femenino de « pequeño »	pequeña	pequeñoe / pequeñota / pequeño	Féminin de pequeño : pequeña.	oui	
+1	Femenino de « alto »	alta	altos / altoe / alto	Féminin de alto : alta.	oui	
+1	Femenino de « simpático »	simpática	simpátice / simpáticoa / simpaticoa	Féminin de simpático : simpática.	oui	
+2	Femenino de « trabajador »	trabajadora	trabajador / trabajadoa / trabajadore	Féminin de trabajador : trabajadora.	oui	
+2	Femenino de « hablador »	habladora	habladoa / hablador / habladors	Féminin de hablador : habladora.	oui	
+2	Femenino de « andaluz »	andaluza	andaluz / andalua / andalue	Féminin de andaluz : andaluza.	oui	
+2	Femenino de « japonés »	japonesa	japonéa / japonésa / japonésta	Féminin de japonés : japonesa.	oui	
+1	Femenino de « italiano »	italiana	italianoa / italianos / italiane	Féminin de italiano : italiana.	oui	
+2	Femenino de « portugués »	portuguesa	portuguéss / portuguée / portuguésta	Féminin de portugués : portuguesa.	oui	
+2	Femenino de « doctor »	doctora	doctoa / doctoe / doctor	Féminin de doctor : doctora.	oui	
+1	Femenino de « rubio »	rubia	rubiota / rubio / rubios	Féminin de rubio : rubia.	oui	
+1	Femenino de « tímido »	tímida	tímidos / timidoa / tímido	Féminin de tímido : tímida.	oui	
+3	Femenino de « inteligente »	inteligente	inteligentee / inteligenta / inteligenteta	Féminin de inteligente : inteligente.	oui	
+3	Femenino de « alegre »	alegre	alegres / alegra / alegreta	Féminin de alegre : alegre.	oui	
+3	Femenino de « joven »	joven	jovena / jovens / joventa	Féminin de joven : joven.	oui	
+3	Femenino de « azul »	azul	azule / azue / azulta	Féminin de azul : azul.	oui	
+3	Femenino de « feliz »	feliz	felia / feliza / felizs	Féminin de feliz : feliz.	oui	
+3	Femenino de « belga »	belga	belgata / belge / belgae	Féminin de belga : belga.	oui	
+3	Femenino de « canadiense »	canadiense	canadienses / canadiensa / canadienseta	Féminin de canadiense : canadiense.	oui	
+3	Femenino de « estudiante »	estudiante	estudiantes / estudianta / estudianteta	Féminin de estudiante : estudiante.	oui	
+3	Femenino de « optimista »	optimista	optimistas / optimistaa / optimistata	Féminin de optimista : optimista.	oui	
+3	Femenino de « verde »	verde	verdeta / verdea / verdee	Féminin de verde : verde.	oui	
+1	A mí ___ el chocolate.	me gusta	me gustan / le gusta / te gusta	Gustar s'accorde avec ce qui plaît : me gusta.	oui	
+1	A mí ___ los perros.	me gustan	me gusta / te gustan / le gustan	Gustar s'accorde avec ce qui plaît : me gustan.	oui	
+1	A mí ___ la música.	me gusta	me gustan / me gusto / les gusta	Gustar s'accorde avec ce qui plaît : me gusta.	oui	
+1	A mí ___ las matemáticas.	me gustan	me gusta / te gustan / os gustan	Gustar s'accorde avec ce qui plaît : me gustan.	oui	
+1	A mí ___ bailar.	me gusta	me gustan / os gusta / te gusta	Gustar s'accorde avec ce qui plaît : me gusta.	oui	
+1	A mí ___ los videojuegos.	me gustan	me gusta / les gustan / os gustan	Gustar s'accorde avec ce qui plaît : me gustan.	oui	
+1	A ti ___ el chocolate.	te gusta	te gustan / les gusta / nos gusta	Gustar s'accorde avec ce qui plaît : te gusta.	oui	
+1	A ti ___ los perros.	te gustan	te gusta / me gustan / te gusto	Gustar s'accorde avec ce qui plaît : te gustan.	oui	
+1	A ti ___ la música.	te gusta	te gustan / os gusta / le gusta	Gustar s'accorde avec ce qui plaît : te gusta.	oui	
+1	A ti ___ las matemáticas.	te gustan	te gusta / os gustan / les gustan	Gustar s'accorde avec ce qui plaît : te gustan.	oui	
+1	A ti ___ bailar.	te gusta	te gustan / le gusta / te gusto	Gustar s'accorde avec ce qui plaît : te gusta.	oui	
+1	A ti ___ los videojuegos.	te gustan	te gusta / nos gustan / os gustan	Gustar s'accorde avec ce qui plaît : te gustan.	oui	
+2	A él ___ el chocolate.	le gusta	le gustan / le gusto / os gusta	Gustar s'accorde avec ce qui plaît : le gusta.	oui	
+2	A él ___ los perros.	le gustan	le gusta / os gustan / nos gustan	Gustar s'accorde avec ce qui plaît : le gustan.	oui	
+2	A él ___ la música.	le gusta	le gustan / nos gusta / te gusta	Gustar s'accorde avec ce qui plaît : le gusta.	oui	
+2	A él ___ las matemáticas.	le gustan	le gusta / le gusto / nos gustan	Gustar s'accorde avec ce qui plaît : le gustan.	oui	
+2	A él ___ bailar.	le gusta	le gustan / te gusta / les gusta	Gustar s'accorde avec ce qui plaît : le gusta.	oui	
+2	A él ___ los videojuegos.	le gustan	le gusta / os gustan / nos gustan	Gustar s'accorde avec ce qui plaît : le gustan.	oui	
+2	A ella ___ el chocolate.	le gusta	le gustan / me gusta / les gusta	Gustar s'accorde avec ce qui plaît : le gusta.	oui	
+2	A ella ___ los perros.	le gustan	le gusta / me gustan / te gustan	Gustar s'accorde avec ce qui plaît : le gustan.	oui	
+2	A ella ___ la música.	le gusta	le gustan / nos gusta / le gusto	Gustar s'accorde avec ce qui plaît : le gusta.	oui	
+2	A ella ___ las matemáticas.	le gustan	le gusta / me gustan / os gustan	Gustar s'accorde avec ce qui plaît : le gustan.	oui	
+2	A ella ___ bailar.	le gusta	le gustan / le gusto / os gusta	Gustar s'accorde avec ce qui plaît : le gusta.	oui	
+2	A ella ___ los videojuegos.	le gustan	le gusta / os gustan / te gustan	Gustar s'accorde avec ce qui plaît : le gustan.	oui	
+2	A nosotros ___ el chocolate.	nos gusta	nos gustan / le gusta / os gusta	Gustar s'accorde avec ce qui plaît : nos gusta.	oui	
+2	A nosotros ___ los perros.	nos gustan	nos gusta / le gustan / les gustan	Gustar s'accorde avec ce qui plaît : nos gustan.	oui	
+2	A nosotros ___ la música.	nos gusta	nos gustan / le gusta / me gusta	Gustar s'accorde avec ce qui plaît : nos gusta.	oui	
+2	A nosotros ___ las matemáticas.	nos gustan	nos gusta / nos gusto / les gustan	Gustar s'accorde avec ce qui plaît : nos gustan.	oui	
+2	A nosotros ___ bailar.	nos gusta	nos gustan / nos gusto / te gusta	Gustar s'accorde avec ce qui plaît : nos gusta.	oui	
+2	A nosotros ___ los videojuegos.	nos gustan	nos gusta / te gustan / os gustan	Gustar s'accorde avec ce qui plaît : nos gustan.	oui	
+3	A vosotros ___ el chocolate.	os gusta	os gustan / les gusta / te gusta	Gustar s'accorde avec ce qui plaît : os gusta.	oui	
+3	A vosotros ___ los perros.	os gustan	os gusta / os gusto / me gustan	Gustar s'accorde avec ce qui plaît : os gustan.	oui	
+3	A vosotros ___ la música.	os gusta	os gustan / os gusto / le gusta	Gustar s'accorde avec ce qui plaît : os gusta.	oui	
+3	A vosotros ___ las matemáticas.	os gustan	os gusta / nos gustan / me gustan	Gustar s'accorde avec ce qui plaît : os gustan.	oui	
+3	A vosotros ___ bailar.	os gusta	os gustan / te gusta / me gusta	Gustar s'accorde avec ce qui plaît : os gusta.	oui	
+3	A vosotros ___ los videojuegos.	os gustan	os gusta / te gustan / le gustan	Gustar s'accorde avec ce qui plaît : os gustan.	oui	
+3	A ellos ___ el chocolate.	les gusta	les gustan / te gusta / me gusta	Gustar s'accorde avec ce qui plaît : les gusta.	oui	
+3	A ellos ___ los perros.	les gustan	les gusta / te gustan / me gustan	Gustar s'accorde avec ce qui plaît : les gustan.	oui	
+3	A ellos ___ la música.	les gusta	les gustan / te gusta / le gusta	Gustar s'accorde avec ce qui plaît : les gusta.	oui	
+3	A ellos ___ las matemáticas.	les gustan	les gusta / me gustan / os gustan	Gustar s'accorde avec ce qui plaît : les gustan.	oui	
+3	A ellos ___ bailar.	les gusta	les gustan / os gusta / nos gusta	Gustar s'accorde avec ce qui plaît : les gusta.	oui	
+3	A ellos ___ los videojuegos.	les gustan	les gusta / os gustan / le gustan	Gustar s'accorde avec ce qui plaît : les gustan.	oui	
+2	Él ___ francés.	es	está / hay / tiene	ser : identité, profession, origine, date.	oui	
+2	Él ___ profesor.	es	está / hay / tiene	ser : identité, profession, origine, date.	oui	
+2	Él ___ de Madrid.	es	está / hay / tiene	ser : identité, profession, origine, date.	oui	
+2	Él ___ muy alto.	es	está / hay / tiene	ser : identité, profession, origine, date.	oui	
+2	Él ___ mi mejor amigo.	es	está / hay / tiene	ser : identité, profession, origine, date.	oui	
+2	Él ___ médico.	es	está / hay / tiene	ser : identité, profession, origine, date.	oui	
+2	Él ___ simpático.	es	está / hay / tiene	ser : identité, profession, origine, date.	oui	
+2	___ las tres.	Son	Están / Es / Hay	L'heure se dit avec ser.	oui	
+2	Hoy ___ lunes.	es	está / hay / tiene	ser : identité, profession, origine, date.	oui	
+2	Él ___ en el instituto.	está	es / hay / tiene	estar : lieu, état, action en cours.	oui	
+2	Él ___ cansado.	está	es / hay / tiene	estar : lieu, état, action en cours.	oui	
+2	Él ___ en Sevilla.	está	es / hay / tiene	estar : lieu, état, action en cours.	oui	
+2	Él ___ muy contento hoy.	está	es / hay / tiene	estar : lieu, état, action en cours.	oui	
+2	Él ___ enfermo.	está	es / hay / tiene	estar : lieu, état, action en cours.	oui	
+2	Él ___ a la derecha del cine.	está	es / hay / tiene	estar : lieu, état, action en cours.	oui	
+2	Él ___ comiendo.	está	es / hay / tiene	estar : lieu, état, action en cours.	oui	
+2	Él ___ enfadado conmigo.	está	es / hay / tiene	estar : lieu, état, action en cours.	oui	
+2	Él ___ lejos de aquí.	está	es / hay / tiene	estar : lieu, état, action en cours.	oui	
+2	Él ___ sentado en la silla.	está	es / hay / tiene	estar : lieu, état, action en cours.	oui	
+1	En mi barrio ___ un parque.	hay	está / son / es	Hay : il y a.	oui	
+1	En mi barrio ___ dos cines.	hay	está / son / es	Hay : il y a.	oui	
+1	En mi barrio ___ muchos alumnos.	hay	está / son / es	Hay : il y a.	oui	
+1	En mi barrio ___ una piscina.	hay	está / son / es	Hay : il y a.	oui	
+1	En mi barrio ___ tres camas.	hay	está / son / es	Hay : il y a.	oui	
+1	En mi barrio ___ un problema.	hay	está / son / es	Hay : il y a.	oui	
+1	En mi barrio ___ mucha gente.	hay	está / son / es	Hay : il y a.	oui	
+1	En mi barrio ___ varias tiendas.	hay	está / son / es	Hay : il y a.	oui	
+1	___ libro (yo)	mi	sus / tu / tus	Possessif : mi.	oui	
+2	___ libros (yo)	mis	tu / mi / su	Possessif pluriel : mis.	oui	
+1	___ casa (tú)	tu	su / mi / mis	Possessif : tu.	oui	
+2	___ casas (tú)	tus	tu / sus / su	Possessif pluriel : tus.	oui	
+1	___ perro (él)	su	tus / tu / mi	Possessif : su.	oui	
+2	___ perros (él)	sus	tus / mis / mi	Possessif pluriel : sus.	oui	
+1	___ clase (ellos)	su	sus / tus / mi	Possessif : su.	oui	
+2	___ clases (ellos)	sus	tus / mi / tu	Possessif pluriel : sus.	oui	
+2	___ libro (aquí)	este	esta / estos / estas	Démonstratif : este libro.	oui	
+3	___ libro (allí, lejos)	aquel	aquella / aquellos / aquellas	Démonstratif : aquel libro.	oui	
+2	___ casa (aquí)	esta	este / estos / estas	Démonstratif : esta casa.	oui	
+3	___ casa (allí, lejos)	aquella	aquel / aquellos / aquellas	Démonstratif : aquella casa.	oui	
+2	___ zapatos (aquí)	estos	este / esta / estas	Démonstratif : estos zapatos.	oui	
+3	___ zapatos (allí, lejos)	aquellos	aquel / aquella / aquellas	Démonstratif : aquellos zapatos.	oui	
+2	___ flores (aquí)	estas	este / esta / estos	Démonstratif : estas flores.	oui	
+3	___ flores (allí, lejos)	aquellas	aquel / aquella / aquellos	Démonstratif : aquellas flores.	oui	
+2	___ lápiz (aquí)	este	esta / estos / estas	Démonstratif : este lápiz.	oui	
+3	___ lápiz (allí, lejos)	aquel	aquella / aquellos / aquellas	Démonstratif : aquel lápiz.	oui	
+2	___ gafas (aquí)	estas	este / esta / estos	Démonstratif : estas gafas.	oui	
+3	___ gafas (allí, lejos)	aquellas	aquel / aquella / aquellos	Démonstratif : aquellas gafas.	oui	
+1	¿Qué pregunta corresponde a « Me llamo Pablo. » ?	¿Cómo te llamas?	¿Qué día es hoy? / ¿Cuánto cuesta? / ¿Cuándo es tu cumpleaños?	¿Cómo te llamas? → Me llamo Pablo.	oui	
+1	¿Qué pregunta corresponde a « Tengo doce años. » ?	¿Cuántos años tienes?	¿Qué tiempo hace? / ¿Cómo te llamas? / ¿Cómo estás?	¿Cuántos años tienes? → Tengo doce años.	oui	
+1	¿Qué pregunta corresponde a « Soy de Francia. » ?	¿De dónde eres?	¿Cuánto cuesta? / ¿Adónde vas? / ¿Cuántos años tienes?	¿De dónde eres? → Soy de Francia.	oui	
+1	¿Qué pregunta corresponde a « Vivo en Lyon. » ?	¿Dónde vives?	¿De dónde eres? / ¿Qué tiempo hace? / ¿Cómo te llamas?	¿Dónde vives? → Vivo en Lyon.	oui	
+1	¿Qué pregunta corresponde a « Estoy muy bien, gracias. » ?	¿Cómo estás?	¿Quién es? / ¿Qué tiempo hace? / ¿Dónde vives?	¿Cómo estás? → Estoy muy bien, gracias.	oui	
+2	¿Qué pregunta corresponde a « Mi cumpleaños es en mayo. » ?	¿Cuándo es tu cumpleaños?	¿Quién es? / ¿Dónde vives? / ¿Cómo te llamas?	¿Cuándo es tu cumpleaños? → Mi cumpleaños es en mayo.	oui	
+2	¿Qué pregunta corresponde a « Son las cinco. » ?	¿Qué hora es?	¿Dónde vives? / ¿Qué día es hoy? / ¿Cómo estás?	¿Qué hora es? → Son las cinco.	oui	
+2	¿Qué pregunta corresponde a « Cuesta diez euros. » ?	¿Cuánto cuesta?	¿Cómo te llamas? / ¿Qué tiempo hace? / ¿Quién es?	¿Cuánto cuesta? → Cuesta diez euros.	oui	
+2	¿Qué pregunta corresponde a « Es mi hermana. » ?	¿Quién es?	¿Adónde vas? / ¿Qué día es hoy? / ¿De dónde eres?	¿Quién es? → Es mi hermana.	oui	
+2	¿Qué pregunta corresponde a « Porque me gusta. » ?	¿Por qué estudias español?	¿Cómo estás? / ¿Cuánto cuesta? / ¿Cuántos años tienes?	¿Por qué estudias español? → Porque me gusta.	oui	
+2	¿Qué pregunta corresponde a « Voy al cine. » ?	¿Adónde vas?	¿Qué hora es? / ¿Cuánto cuesta? / ¿Cuándo es tu cumpleaños?	¿Adónde vas? → Voy al cine.	oui	
+2	¿Qué pregunta corresponde a « Hace calor. » ?	¿Qué tiempo hace?	¿Cuándo es tu cumpleaños? / ¿Quién es? / ¿Cómo te llamas?	¿Qué tiempo hace? → Hace calor.	oui	
+3	¿Qué pregunta corresponde a « Somos cuatro en mi familia. » ?	¿Cuántos sois en tu familia?	¿Cuánto cuesta? / ¿Cuándo es tu cumpleaños? / ¿Qué tiempo hace?	¿Cuántos sois en tu familia? → Somos cuatro en mi familia.	oui	
+2	¿Qué pregunta corresponde a « Prefiero el azul. » ?	¿Qué color prefieres?	¿Cuándo es tu cumpleaños? / ¿Dónde vives? / ¿Cómo estás?	¿Qué color prefieres? → Prefiero el azul.	oui	
+2	¿Qué pregunta corresponde a « Hoy es martes. » ?	¿Qué día es hoy?	¿Cuándo es tu cumpleaños? / ¿Cómo te llamas? / ¿Qué tiempo hace?	¿Qué día es hoy? → Hoy es martes.	oui	
+2	Voy ___ colegio.	al	a el / del / en el	a + el = al.	oui	
+2	Vengo ___ cine.	del	de el / al / de la	de + el = del.	oui	
+2	Voy ___ la playa.	a	al / en / de	mouvement : a.	oui	
+2	Los libros están ___ la mochila.	en	a / por / al	lieu : en.	oui	
+2	Voy al instituto ___ autobús.	en	a / por / de	moyen de transport : en.	oui	
+2	Voy al instituto ___ pie.	a	en / por / de	a pie.	oui	
+2	Es la casa ___ mi tío.	de	a / en / por	possession : de.	oui	
+2	El regalo es ___ ti.	para	por / a / de	destination : para.	oui	
+2	Juego al tenis ___ la tarde.	por	en / a / de	por la tarde.	oui	
+2	Como ___ las dos.	a	en / por / de	heure : a.	oui	
+2	Mi cumpleaños es ___ junio.	en	a / de / por	mois : en.	oui	
+2	Voy al cine ___ mis amigos.	con	de / por / a	con : avec.	oui	
+2	Café ___ leche.	con	de / a / por	con leche.	oui	
+2	Un vaso ___ agua.	de	con / a / por	de : contenu.	oui	
+2	Veo ___ mi abuela.	a	de / en / por	complément de personne : a.	oui	
+2	Trabajo ___ lunes a viernes.	de	en / por / con	de… a….	oui	
+3	Me gusta el fútbol. A mí ___.	también	tampoco / nunca / nada	también : aussi.	oui	
+3	No me gusta. A mí ___.	tampoco	también / siempre / nada más	tampoco : non plus.	oui	
+3	No como ___.	nada	nadie / algo / alguien	nada : rien.	oui	
+3	No viene ___.	nadie	nada / alguien / algo	nadie : personne.	oui	
+3	Es ___ simpático.	muy	mucho / muchos / mucha	muy devant un adjectif.	oui	
+3	Tengo ___ deberes.	muchos	muy / mucho / muchas	mucho s'accorde avec le nom.	oui	
+3	Hace ___ frío.	mucho	muy / mucha / muchos	mucho frío.	oui	
+3	Tengo ___ hambre.	mucha	mucho / muy / muchas	hambre est féminin.	oui	
+3	Ana es más alta ___ Luis.	que	como / de / a	más… que.	oui	
+3	Pablo es tan alto ___ yo.	como	que / de / más	tan… como.	oui	
+3	Es ___ chico. (bueno)	un buen	un bueno / una buena / un bien	bueno devient buen devant un nom masculin.	oui	
+3	El ___ piso. (primero)	primer	primero / primera / primeros	primero devient primer.	oui	

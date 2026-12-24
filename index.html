@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HablaStar</title>
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<nav class="nav">
+  <a class="home-link" href="../edustar/index.html" title="EduStar : choisir un autre jeu"><img src="../edustar/manchot-menu.png" width="36" height="36" alt="EduStar"></a>
+  <a class="brand" href="index.html">HablaStar</a>
+  <ul>
+    <li><a class="item tab-link" href="#jeu" data-tab="jeu">Jouer</a></li>
+    <li><a class="item tab-link" href="#profil" data-tab="profil">Profil</a></li>
+    <li><a class="item tab-link" href="#classement" data-tab="classement">Classement</a></li>
+    <li><a class="item tab-link" href="#regles" data-tab="regles">Règles du jeu</a></li>
+    <li><a class="item" href="../edustar/index.html">Autres jeux</a></li>
+  </ul>
+</nav>
+<main class="solo">
+  <section class="card tab-panel" id="jeu">
+    <div id="app"></div>
+  </section>
+
+  <section class="card tab-panel" id="profil">
+    <div id="profileApp"></div>
+  </section>
+
+  <section class="card tab-panel" id="classement">
+    <div id="leaderboardApp"></div>
+  </section>
+
+  <section class="card tab-panel" id="regles">
+    <h2>Règles du jeu</h2>
+    <p>HablaStar fait réviser l'espagnol de 5e (niveau A1) et préparer le concours El Campeonato. Les cours sont sur
+      <a href="../prepa-espagnol/index.html">Prépa El Campeonato</a>.</p>
+    <h3>Le but</h3>
+    <ul>
+      <li>Chaque partie commence à 0 point. On <strong>gagne à 100 points</strong> et on <strong>perd à −30 points</strong>.</li>
+      <li>Une partie compte 40 questions au maximum, davantage aux niveaux de risque élevés.</li>
+      <li>On peut arrêter avec « Terminer », puis reprendre.</li>
+    </ul>
+    <h3>Le facteur de risque et les étoiles</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Étoiles</th><th>Facteur</th><th>Bonne réponse</th><th>Mauvaise réponse</th><th>Questions</th></tr></thead>
+      <tbody>
+        <tr><td class="star-glyphs has">★☆☆☆☆</td><td>×10</td><td>+32</td><td>−3</td><td>40</td></tr>
+        <tr><td class="star-glyphs has">★★☆☆☆</td><td>×1</td><td>+10</td><td>−10</td><td>40</td></tr>
+        <tr><td class="star-glyphs has">★★★☆☆</td><td>×0,5</td><td>+7</td><td>−14</td><td>80</td></tr>
+        <tr><td class="star-glyphs has">★★★★☆</td><td>×0,3</td><td>+5</td><td>−18</td><td>160</td></tr>
+        <tr><td class="star-glyphs has">★★★★★</td><td>×0,1</td><td>+3</td><td>−32</td><td>240</td></tr>
+      </tbody>
+    </table></div>
+    <p>Chaque choix de rubrique (compréhension, lexique, grammaire, conjugaison, culture, ou toutes) et de niveau (1, 2, 3, ou tous) a sa ligne de score et ses étoiles.
+      « Tous les niveaux » est conseillé quand les trois niveaux ont une étoile. Un lycéen ou un adulte gagne une étoile
+      de moins et n'a pas le facteur ×10.</p>
+    <h3>Le concours blanc</h3>
+    <ul><li>4 questions de compréhension, 4 points chacune ;</li><li>12 questions de lexique, 4 points chacune ;</li><li>14 questions de grammaire et conjugaison, 7 points chacune ;</li><li>10 questions de culture, 9 points chacune ;</li><li>50 minutes. Une erreur retire la moitié des points, une question sans réponse vaut 0.</li>
+      <li>On peut revenir en arrière et changer une réponse. La correction vient à la fin.</li>
+      <li>Une dernière question, une année, départage les ex aequo.</li>
+      <li>Il ne rapporte pas d'étoiles ; le meilleur score de chaque joueur a son classement.</li></ul>
+    <h3>Le challenge total</h3>
+    <p>Des questions de toutes les rubriques, par séries de 6 d'un même niveau. Une bonne réponse rapporte son niveau en
+      points ; le challenge s'arrête à la 3e erreur. Le record repart de zéro chaque mois.</p>
+    <h3>Au clavier</h3>
+    <p>Touches <kbd>1</kbd> à <kbd>4</kbd> pour répondre, <kbd>Entrée</kbd> pour continuer.</p>
+    <p class="muted">Joueurs, statistiques et étoiles restent dans ce navigateur.</p>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="questions-data.js"></script>
+<script src="player-ui.js" onerror="this.remove()"></script>
+<script src="jeux.js"></script>
+<script>
+(function () {
+  function show() {
+    var tab = location.hash.slice(1);
+    if (['jeu', 'profil', 'classement', 'regles'].indexOf(tab) < 0) tab = 'jeu';
+    document.querySelectorAll('.tab-panel').forEach(function (p) { p.hidden = p.id !== tab; });
+    document.querySelectorAll('.tab-link').forEach(function (a) {
+      var t = a.getAttribute('data-tab');
+      a.classList.toggle('on', t === tab);
+    });
+    if (window.JEUX) window.JEUX.showTab(tab);
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', show);
+  show();
+})();
+</script>
+</body>
+</html>

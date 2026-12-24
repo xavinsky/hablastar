@@ -1,0 +1,10 @@
+id	rubrique	cours	fichier	actif
+comprehension	comprehension	../prepa-espagnol/espagnol.html#tombe	comprehension.tsv	oui
+lexique	lexique	../prepa-espagnol/espagnol.html#salut	lexique.tsv	oui
+grammaire	grammaire	../prepa-espagnol/espagnol.html#grammaire	grammaire.tsv	oui
+conjugaison	conjugaison	../prepa-espagnol/espagnol.html#regulier	conjugaison.tsv	oui
+culture	culture	../prepa-espagnol/espagnol.html#espagne	culture.tsv	oui
+gen-lexique	lexique	../prepa-espagnol/vocabulaire.html	gen-lexique.tsv	oui
+gen-grammaire	grammaire	../prepa-espagnol/espagnol.html#grammaire	gen-grammaire.tsv	oui
+gen-conjugaison	conjugaison	../prepa-espagnol/vocabulaire.html#verbes	gen-conjugaison.tsv	oui
+gen-culture	culture	../prepa-espagnol/espagnol.html#espagne	gen-culture.tsv	oui

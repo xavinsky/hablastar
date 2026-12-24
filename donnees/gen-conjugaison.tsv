@@ -1,0 +1,617 @@
+niveau	question	bonne_reponse	pieges	explication	actif	texte
+1	Yo ___ (hablar)	hablo	hablas / habla / hablamos	hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan.	oui	
+1	Tú ___ (hablar)	hablas	hablo / hablamos / habláis	hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan.	oui	
+1	Él ___ (hablar)	habla	hablo / hablamos / hablas	hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan.	oui	
+1	Nosotros ___ (hablar)	hablamos	hablan / hablo / hablas	hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan.	oui	
+1	Vosotros ___ (hablar)	habláis	hablas / hablan / habla	hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan.	oui	
+1	Ellos ___ (hablar)	hablan	hablas / habla / hablamos	hablar (parler) : hablo, hablas, habla, hablamos, habláis, hablan.	oui	
+1	Yo ___ (cantar)	canto	cantas / cantamos / cantan	cantar (chanter) : canto, cantas, canta, cantamos, cantáis, cantan.	oui	
+1	Tú ___ (cantar)	cantas	canto / cantan / cantáis	cantar (chanter) : canto, cantas, canta, cantamos, cantáis, cantan.	oui	
+1	Él ___ (cantar)	canta	cantáis / canto / cantamos	cantar (chanter) : canto, cantas, canta, cantamos, cantáis, cantan.	oui	
+1	Nosotros ___ (cantar)	cantamos	canta / cantáis / canto	cantar (chanter) : canto, cantas, canta, cantamos, cantáis, cantan.	oui	
+1	Vosotros ___ (cantar)	cantáis	cantan / cantas / cantamos	cantar (chanter) : canto, cantas, canta, cantamos, cantáis, cantan.	oui	
+1	Ellos ___ (cantar)	cantan	canta / cantas / cantamos	cantar (chanter) : canto, cantas, canta, cantamos, cantáis, cantan.	oui	
+1	Yo ___ (bailar)	bailo	bailamos / bailáis / baila	bailar (danser) : bailo, bailas, baila, bailamos, bailáis, bailan.	oui	
+1	Tú ___ (bailar)	bailas	bailo / bailáis / bailamos	bailar (danser) : bailo, bailas, baila, bailamos, bailáis, bailan.	oui	
+1	Él ___ (bailar)	baila	bailo / bailáis / bailan	bailar (danser) : bailo, bailas, baila, bailamos, bailáis, bailan.	oui	
+1	Nosotros ___ (bailar)	bailamos	baila / bailas / bailan	bailar (danser) : bailo, bailas, baila, bailamos, bailáis, bailan.	oui	
+1	Vosotros ___ (bailar)	bailáis	bailo / bailan / bailas	bailar (danser) : bailo, bailas, baila, bailamos, bailáis, bailan.	oui	
+1	Ellos ___ (bailar)	bailan	baila / bailas / bailáis	bailar (danser) : bailo, bailas, baila, bailamos, bailáis, bailan.	oui	
+1	Yo ___ (estudiar)	estudio	estudiáis / estudiamos / estudias	estudiar (étudier) : estudio, estudias, estudia, estudiamos, estudiáis, estudian.	oui	
+1	Tú ___ (estudiar)	estudias	estudiamos / estudiáis / estudia	estudiar (étudier) : estudio, estudias, estudia, estudiamos, estudiáis, estudian.	oui	
+1	Él ___ (estudiar)	estudia	estudiamos / estudias / estudian	estudiar (étudier) : estudio, estudias, estudia, estudiamos, estudiáis, estudian.	oui	
+1	Nosotros ___ (estudiar)	estudiamos	estudio / estudiáis / estudian	estudiar (étudier) : estudio, estudias, estudia, estudiamos, estudiáis, estudian.	oui	
+1	Vosotros ___ (estudiar)	estudiáis	estudio / estudiamos / estudia	estudiar (étudier) : estudio, estudias, estudia, estudiamos, estudiáis, estudian.	oui	
+1	Ellos ___ (estudiar)	estudian	estudio / estudias / estudiamos	estudiar (étudier) : estudio, estudias, estudia, estudiamos, estudiáis, estudian.	oui	
+1	Yo ___ (trabajar)	trabajo	trabajamos / trabajan / trabajas	trabajar (travailler) : trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan.	oui	
+1	Tú ___ (trabajar)	trabajas	trabajáis / trabaja / trabajo	trabajar (travailler) : trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan.	oui	
+1	Él ___ (trabajar)	trabaja	trabajamos / trabajáis / trabajas	trabajar (travailler) : trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan.	oui	
+1	Nosotros ___ (trabajar)	trabajamos	trabajo / trabaja / trabajáis	trabajar (travailler) : trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan.	oui	
+1	Vosotros ___ (trabajar)	trabajáis	trabaja / trabajo / trabajan	trabajar (travailler) : trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan.	oui	
+1	Ellos ___ (trabajar)	trabajan	trabajáis / trabaja / trabajo	trabajar (travailler) : trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan.	oui	
+1	Yo ___ (escuchar)	escucho	escuchan / escuchamos / escucha	escuchar (écouter) : escucho, escuchas, escucha, escuchamos, escucháis, escuchan.	oui	
+1	Tú ___ (escuchar)	escuchas	escuchamos / escucho / escucháis	escuchar (écouter) : escucho, escuchas, escucha, escuchamos, escucháis, escuchan.	oui	
+1	Él ___ (escuchar)	escucha	escuchan / escuchamos / escucháis	escuchar (écouter) : escucho, escuchas, escucha, escuchamos, escucháis, escuchan.	oui	
+1	Nosotros ___ (escuchar)	escuchamos	escuchan / escuchas / escucho	escuchar (écouter) : escucho, escuchas, escucha, escuchamos, escucháis, escuchan.	oui	
+1	Vosotros ___ (escuchar)	escucháis	escuchas / escuchamos / escucha	escuchar (écouter) : escucho, escuchas, escucha, escuchamos, escucháis, escuchan.	oui	
+1	Ellos ___ (escuchar)	escuchan	escuchas / escuchamos / escucha	escuchar (écouter) : escucho, escuchas, escucha, escuchamos, escucháis, escuchan.	oui	
+1	Yo ___ (mirar)	miro	miráis / miras / mira	mirar (regarder) : miro, miras, mira, miramos, miráis, miran.	oui	
+1	Tú ___ (mirar)	miras	miráis / mira / miramos	mirar (regarder) : miro, miras, mira, miramos, miráis, miran.	oui	
+1	Él ___ (mirar)	mira	miráis / miran / miramos	mirar (regarder) : miro, miras, mira, miramos, miráis, miran.	oui	
+1	Nosotros ___ (mirar)	miramos	miras / mira / miráis	mirar (regarder) : miro, miras, mira, miramos, miráis, miran.	oui	
+1	Vosotros ___ (mirar)	miráis	miras / miran / mira	mirar (regarder) : miro, miras, mira, miramos, miráis, miran.	oui	
+1	Ellos ___ (mirar)	miran	miramos / mira / miro	mirar (regarder) : miro, miras, mira, miramos, miráis, miran.	oui	
+1	Yo ___ (comprar)	compro	compran / compras / compramos	comprar (acheter) : compro, compras, compra, compramos, compráis, compran.	oui	
+1	Tú ___ (comprar)	compras	compra / compramos / compro	comprar (acheter) : compro, compras, compra, compramos, compráis, compran.	oui	
+1	Él ___ (comprar)	compra	compras / compro / compramos	comprar (acheter) : compro, compras, compra, compramos, compráis, compran.	oui	
+1	Nosotros ___ (comprar)	compramos	compra / compráis / compran	comprar (acheter) : compro, compras, compra, compramos, compráis, compran.	oui	
+1	Vosotros ___ (comprar)	compráis	compramos / compro / compras	comprar (acheter) : compro, compras, compra, compramos, compráis, compran.	oui	
+1	Ellos ___ (comprar)	compran	compráis / compro / compramos	comprar (acheter) : compro, compras, compra, compramos, compráis, compran.	oui	
+1	Yo ___ (cocinar)	cocino	cocina / cocinamos / cocinan	cocinar (cuisiner) : cocino, cocinas, cocina, cocinamos, cocináis, cocinan.	oui	
+1	Tú ___ (cocinar)	cocinas	cocinan / cocino / cocináis	cocinar (cuisiner) : cocino, cocinas, cocina, cocinamos, cocináis, cocinan.	oui	
+1	Él ___ (cocinar)	cocina	cocinamos / cocinas / cocinan	cocinar (cuisiner) : cocino, cocinas, cocina, cocinamos, cocináis, cocinan.	oui	
+1	Nosotros ___ (cocinar)	cocinamos	cocino / cocina / cocinan	cocinar (cuisiner) : cocino, cocinas, cocina, cocinamos, cocináis, cocinan.	oui	
+1	Vosotros ___ (cocinar)	cocináis	cocino / cocinas / cocina	cocinar (cuisiner) : cocino, cocinas, cocina, cocinamos, cocináis, cocinan.	oui	
+1	Ellos ___ (cocinar)	cocinan	cocino / cocináis / cocina	cocinar (cuisiner) : cocino, cocinas, cocina, cocinamos, cocináis, cocinan.	oui	
+1	Yo ___ (dibujar)	dibujo	dibujan / dibuja / dibujáis	dibujar (dessiner) : dibujo, dibujas, dibuja, dibujamos, dibujáis, dibujan.	oui	
+1	Tú ___ (dibujar)	dibujas	dibujan / dibujamos / dibujáis	dibujar (dessiner) : dibujo, dibujas, dibuja, dibujamos, dibujáis, dibujan.	oui	
+1	Él ___ (dibujar)	dibuja	dibujo / dibujamos / dibujáis	dibujar (dessiner) : dibujo, dibujas, dibuja, dibujamos, dibujáis, dibujan.	oui	
+1	Nosotros ___ (dibujar)	dibujamos	dibujáis / dibujo / dibujas	dibujar (dessiner) : dibujo, dibujas, dibuja, dibujamos, dibujáis, dibujan.	oui	
+1	Vosotros ___ (dibujar)	dibujáis	dibujamos / dibujo / dibujan	dibujar (dessiner) : dibujo, dibujas, dibuja, dibujamos, dibujáis, dibujan.	oui	
+1	Ellos ___ (dibujar)	dibujan	dibujo / dibuja / dibujas	dibujar (dessiner) : dibujo, dibujas, dibuja, dibujamos, dibujáis, dibujan.	oui	
+1	Yo ___ (nadar)	nado	nadas / nadamos / nadan	nadar (nager) : nado, nadas, nada, nadamos, nadáis, nadan.	oui	
+1	Tú ___ (nadar)	nadas	nadamos / nadáis / nada	nadar (nager) : nado, nadas, nada, nadamos, nadáis, nadan.	oui	
+1	Él ___ (nadar)	nada	nadáis / nado / nadamos	nadar (nager) : nado, nadas, nada, nadamos, nadáis, nadan.	oui	
+1	Nosotros ___ (nadar)	nadamos	nadan / nadas / nadáis	nadar (nager) : nado, nadas, nada, nadamos, nadáis, nadan.	oui	
+1	Vosotros ___ (nadar)	nadáis	nada / nado / nadamos	nadar (nager) : nado, nadas, nada, nadamos, nadáis, nadan.	oui	
+1	Ellos ___ (nadar)	nadan	nadas / nada / nado	nadar (nager) : nado, nadas, nada, nadamos, nadáis, nadan.	oui	
+1	Yo ___ (viajar)	viajo	viaja / viajan / viajas	viajar (voyager) : viajo, viajas, viaja, viajamos, viajáis, viajan.	oui	
+1	Tú ___ (viajar)	viajas	viajo / viaja / viajamos	viajar (voyager) : viajo, viajas, viaja, viajamos, viajáis, viajan.	oui	
+1	Él ___ (viajar)	viaja	viajo / viajáis / viajan	viajar (voyager) : viajo, viajas, viaja, viajamos, viajáis, viajan.	oui	
+1	Nosotros ___ (viajar)	viajamos	viajan / viajas / viajáis	viajar (voyager) : viajo, viajas, viaja, viajamos, viajáis, viajan.	oui	
+1	Vosotros ___ (viajar)	viajáis	viajo / viajan / viaja	viajar (voyager) : viajo, viajas, viaja, viajamos, viajáis, viajan.	oui	
+1	Ellos ___ (viajar)	viajan	viajamos / viaja / viajo	viajar (voyager) : viajo, viajas, viaja, viajamos, viajáis, viajan.	oui	
+1	Yo ___ (llegar)	llego	llegas / llegan / llegáis	llegar (arriver) : llego, llegas, llega, llegamos, llegáis, llegan.	oui	
+1	Tú ___ (llegar)	llegas	llega / llegamos / llego	llegar (arriver) : llego, llegas, llega, llegamos, llegáis, llegan.	oui	
+1	Él ___ (llegar)	llega	llegamos / llegáis / llego	llegar (arriver) : llego, llegas, llega, llegamos, llegáis, llegan.	oui	
+1	Nosotros ___ (llegar)	llegamos	llegan / llega / llegas	llegar (arriver) : llego, llegas, llega, llegamos, llegáis, llegan.	oui	
+1	Vosotros ___ (llegar)	llegáis	llega / llegamos / llego	llegar (arriver) : llego, llegas, llega, llegamos, llegáis, llegan.	oui	
+1	Ellos ___ (llegar)	llegan	llegáis / llegas / llega	llegar (arriver) : llego, llegas, llega, llegamos, llegáis, llegan.	oui	
+1	Yo ___ (llevar)	llevo	lleva / llevan / llevamos	llevar (porter) : llevo, llevas, lleva, llevamos, lleváis, llevan.	oui	
+1	Tú ___ (llevar)	llevas	lleva / llevan / llevo	llevar (porter) : llevo, llevas, lleva, llevamos, lleváis, llevan.	oui	
+1	Él ___ (llevar)	lleva	llevas / llevo / llevan	llevar (porter) : llevo, llevas, lleva, llevamos, lleváis, llevan.	oui	
+1	Nosotros ___ (llevar)	llevamos	llevan / lleváis / llevo	llevar (porter) : llevo, llevas, lleva, llevamos, lleváis, llevan.	oui	
+1	Vosotros ___ (llevar)	lleváis	llevan / llevo / lleva	llevar (porter) : llevo, llevas, lleva, llevamos, lleváis, llevan.	oui	
+1	Ellos ___ (llevar)	llevan	lleva / llevo / llevas	llevar (porter) : llevo, llevas, lleva, llevamos, lleváis, llevan.	oui	
+1	Yo ___ (tomar)	tomo	tomamos / tomáis / tomas	tomar (prendre) : tomo, tomas, toma, tomamos, tomáis, toman.	oui	
+1	Tú ___ (tomar)	tomas	tomo / tomamos / toman	tomar (prendre) : tomo, tomas, toma, tomamos, tomáis, toman.	oui	
+1	Él ___ (tomar)	toma	tomamos / toman / tomáis	tomar (prendre) : tomo, tomas, toma, tomamos, tomáis, toman.	oui	
+1	Nosotros ___ (tomar)	tomamos	toman / tomáis / tomo	tomar (prendre) : tomo, tomas, toma, tomamos, tomáis, toman.	oui	
+1	Vosotros ___ (tomar)	tomáis	tomo / toma / tomamos	tomar (prendre) : tomo, tomas, toma, tomamos, tomáis, toman.	oui	
+1	Ellos ___ (tomar)	toman	toma / tomas / tomamos	tomar (prendre) : tomo, tomas, toma, tomamos, tomáis, toman.	oui	
+1	Yo ___ (desayunar)	desayuno	desayuna / desayunan / desayunas	desayunar (petit-déjeuner) : desayuno, desayunas, desayuna, desayunamos, desayunáis, desayunan.	oui	
+1	Tú ___ (desayunar)	desayunas	desayuno / desayunan / desayuna	desayunar (petit-déjeuner) : desayuno, desayunas, desayuna, desayunamos, desayunáis, desayunan.	oui	
+1	Él ___ (desayunar)	desayuna	desayunan / desayunamos / desayunáis	desayunar (petit-déjeuner) : desayuno, desayunas, desayuna, desayunamos, desayunáis, desayunan.	oui	
+1	Nosotros ___ (desayunar)	desayunamos	desayuna / desayuno / desayunan	desayunar (petit-déjeuner) : desayuno, desayunas, desayuna, desayunamos, desayunáis, desayunan.	oui	
+1	Vosotros ___ (desayunar)	desayunáis	desayuna / desayunan / desayuno	desayunar (petit-déjeuner) : desayuno, desayunas, desayuna, desayunamos, desayunáis, desayunan.	oui	
+1	Ellos ___ (desayunar)	desayunan	desayunáis / desayuno / desayuna	desayunar (petit-déjeuner) : desayuno, desayunas, desayuna, desayunamos, desayunáis, desayunan.	oui	
+1	Yo ___ (cenar)	ceno	cena / cenamos / cenan	cenar (dîner) : ceno, cenas, cena, cenamos, cenáis, cenan.	oui	
+1	Tú ___ (cenar)	cenas	cenan / cenáis / cenamos	cenar (dîner) : ceno, cenas, cena, cenamos, cenáis, cenan.	oui	
+1	Él ___ (cenar)	cena	cenas / cenan / cenamos	cenar (dîner) : ceno, cenas, cena, cenamos, cenáis, cenan.	oui	
+1	Nosotros ___ (cenar)	cenamos	cenas / ceno / cenan	cenar (dîner) : ceno, cenas, cena, cenamos, cenáis, cenan.	oui	
+1	Vosotros ___ (cenar)	cenáis	cenan / cenas / cena	cenar (dîner) : ceno, cenas, cena, cenamos, cenáis, cenan.	oui	
+1	Ellos ___ (cenar)	cenan	cenas / cenáis / cena	cenar (dîner) : ceno, cenas, cena, cenamos, cenáis, cenan.	oui	
+1	Yo ___ (ayudar)	ayudo	ayudas / ayuda / ayudáis	ayudar (aider) : ayudo, ayudas, ayuda, ayudamos, ayudáis, ayudan.	oui	
+1	Tú ___ (ayudar)	ayudas	ayudan / ayudo / ayudáis	ayudar (aider) : ayudo, ayudas, ayuda, ayudamos, ayudáis, ayudan.	oui	
+1	Él ___ (ayudar)	ayuda	ayudas / ayudo / ayudamos	ayudar (aider) : ayudo, ayudas, ayuda, ayudamos, ayudáis, ayudan.	oui	
+1	Nosotros ___ (ayudar)	ayudamos	ayudan / ayudo / ayudáis	ayudar (aider) : ayudo, ayudas, ayuda, ayudamos, ayudáis, ayudan.	oui	
+1	Vosotros ___ (ayudar)	ayudáis	ayudas / ayudan / ayudamos	ayudar (aider) : ayudo, ayudas, ayuda, ayudamos, ayudáis, ayudan.	oui	
+1	Ellos ___ (ayudar)	ayudan	ayudamos / ayudáis / ayuda	ayudar (aider) : ayudo, ayudas, ayuda, ayudamos, ayudáis, ayudan.	oui	
+1	Yo ___ (preguntar)	pregunto	preguntas / pregunta / preguntamos	preguntar (demander) : pregunto, preguntas, pregunta, preguntamos, preguntáis, preguntan.	oui	
+1	Tú ___ (preguntar)	preguntas	preguntáis / pregunta / pregunto	preguntar (demander) : pregunto, preguntas, pregunta, preguntamos, preguntáis, preguntan.	oui	
+1	Él ___ (preguntar)	pregunta	preguntamos / pregunto / preguntáis	preguntar (demander) : pregunto, preguntas, pregunta, preguntamos, preguntáis, preguntan.	oui	
+1	Nosotros ___ (preguntar)	preguntamos	pregunta / preguntáis / preguntan	preguntar (demander) : pregunto, preguntas, pregunta, preguntamos, preguntáis, preguntan.	oui	
+1	Vosotros ___ (preguntar)	preguntáis	pregunto / preguntan / pregunta	preguntar (demander) : pregunto, preguntas, pregunta, preguntamos, preguntáis, preguntan.	oui	
+1	Ellos ___ (preguntar)	preguntan	pregunto / preguntas / preguntáis	preguntar (demander) : pregunto, preguntas, pregunta, preguntamos, preguntáis, preguntan.	oui	
+1	Yo ___ (contestar)	contesto	contestas / contestamos / contesta	contestar (répondre) : contesto, contestas, contesta, contestamos, contestáis, contestan.	oui	
+1	Tú ___ (contestar)	contestas	contestamos / contestáis / contesta	contestar (répondre) : contesto, contestas, contesta, contestamos, contestáis, contestan.	oui	
+1	Él ___ (contestar)	contesta	contesto / contestamos / contestan	contestar (répondre) : contesto, contestas, contesta, contestamos, contestáis, contestan.	oui	
+1	Nosotros ___ (contestar)	contestamos	contestáis / contestan / contesto	contestar (répondre) : contesto, contestas, contesta, contestamos, contestáis, contestan.	oui	
+1	Vosotros ___ (contestar)	contestáis	contestan / contesto / contestas	contestar (répondre) : contesto, contestas, contesta, contestamos, contestáis, contestan.	oui	
+1	Ellos ___ (contestar)	contestan	contesto / contestamos / contestáis	contestar (répondre) : contesto, contestas, contesta, contestamos, contestáis, contestan.	oui	
+1	Yo ___ (necesitar)	necesito	necesitan / necesitas / necesitamos	necesitar (avoir besoin) : necesito, necesitas, necesita, necesitamos, necesitáis, necesitan.	oui	
+1	Tú ___ (necesitar)	necesitas	necesitan / necesitáis / necesitamos	necesitar (avoir besoin) : necesito, necesitas, necesita, necesitamos, necesitáis, necesitan.	oui	
+1	Él ___ (necesitar)	necesita	necesitas / necesitamos / necesitáis	necesitar (avoir besoin) : necesito, necesitas, necesita, necesitamos, necesitáis, necesitan.	oui	
+1	Nosotros ___ (necesitar)	necesitamos	necesitáis / necesito / necesitan	necesitar (avoir besoin) : necesito, necesitas, necesita, necesitamos, necesitáis, necesitan.	oui	
+1	Vosotros ___ (necesitar)	necesitáis	necesitas / necesito / necesita	necesitar (avoir besoin) : necesito, necesitas, necesita, necesitamos, necesitáis, necesitan.	oui	
+1	Ellos ___ (necesitar)	necesitan	necesitamos / necesitas / necesitáis	necesitar (avoir besoin) : necesito, necesitas, necesita, necesitamos, necesitáis, necesitan.	oui	
+1	Yo ___ (usar)	uso	usamos / usa / usan	usar (utiliser) : uso, usas, usa, usamos, usáis, usan.	oui	
+1	Tú ___ (usar)	usas	uso / usa / usan	usar (utiliser) : uso, usas, usa, usamos, usáis, usan.	oui	
+1	Él ___ (usar)	usa	uso / usas / usan	usar (utiliser) : uso, usas, usa, usamos, usáis, usan.	oui	
+1	Nosotros ___ (usar)	usamos	usan / uso / usas	usar (utiliser) : uso, usas, usa, usamos, usáis, usan.	oui	
+1	Vosotros ___ (usar)	usáis	usamos / usan / usa	usar (utiliser) : uso, usas, usa, usamos, usáis, usan.	oui	
+1	Ellos ___ (usar)	usan	usas / usamos / usa	usar (utiliser) : uso, usas, usa, usamos, usáis, usan.	oui	
+1	Yo ___ (visitar)	visito	visitas / visita / visitamos	visitar (visiter) : visito, visitas, visita, visitamos, visitáis, visitan.	oui	
+1	Tú ___ (visitar)	visitas	visitamos / visito / visitan	visitar (visiter) : visito, visitas, visita, visitamos, visitáis, visitan.	oui	
+1	Él ___ (visitar)	visita	visitamos / visito / visitas	visitar (visiter) : visito, visitas, visita, visitamos, visitáis, visitan.	oui	
+1	Nosotros ___ (visitar)	visitamos	visitas / visito / visita	visitar (visiter) : visito, visitas, visita, visitamos, visitáis, visitan.	oui	
+1	Vosotros ___ (visitar)	visitáis	visitas / visito / visitamos	visitar (visiter) : visito, visitas, visita, visitamos, visitáis, visitan.	oui	
+1	Ellos ___ (visitar)	visitan	visitáis / visita / visitas	visitar (visiter) : visito, visitas, visita, visitamos, visitáis, visitan.	oui	
+1	Yo ___ (descansar)	descanso	descansáis / descansas / descansan	descansar (se reposer) : descanso, descansas, descansa, descansamos, descansáis, descansan.	oui	
+1	Tú ___ (descansar)	descansas	descanso / descansan / descansamos	descansar (se reposer) : descanso, descansas, descansa, descansamos, descansáis, descansan.	oui	
+1	Él ___ (descansar)	descansa	descansan / descansas / descanso	descansar (se reposer) : descanso, descansas, descansa, descansamos, descansáis, descansan.	oui	
+1	Nosotros ___ (descansar)	descansamos	descansáis / descanso / descansas	descansar (se reposer) : descanso, descansas, descansa, descansamos, descansáis, descansan.	oui	
+1	Vosotros ___ (descansar)	descansáis	descansan / descansa / descansas	descansar (se reposer) : descanso, descansas, descansa, descansamos, descansáis, descansan.	oui	
+1	Ellos ___ (descansar)	descansan	descanso / descansas / descansamos	descansar (se reposer) : descanso, descansas, descansa, descansamos, descansáis, descansan.	oui	
+1	Yo ___ (comer)	como	comes / come / comemos	comer (manger) : como, comes, come, comemos, coméis, comen.	oui	
+1	Tú ___ (comer)	comes	come / como / comemos	comer (manger) : como, comes, come, comemos, coméis, comen.	oui	
+1	Él ___ (comer)	come	como / comen / comemos	comer (manger) : como, comes, come, comemos, coméis, comen.	oui	
+1	Nosotros ___ (comer)	comemos	comen / coméis / como	comer (manger) : como, comes, come, comemos, coméis, comen.	oui	
+1	Vosotros ___ (comer)	coméis	como / comemos / comen	comer (manger) : como, comes, come, comemos, coméis, comen.	oui	
+1	Ellos ___ (comer)	comen	comes / como / comemos	comer (manger) : como, comes, come, comemos, coméis, comen.	oui	
+1	Yo ___ (beber)	bebo	bebéis / beben / bebes	beber (boire) : bebo, bebes, bebe, bebemos, bebéis, beben.	oui	
+1	Tú ___ (beber)	bebes	bebemos / beben / bebo	beber (boire) : bebo, bebes, bebe, bebemos, bebéis, beben.	oui	
+1	Él ___ (beber)	bebe	beben / bebéis / bebo	beber (boire) : bebo, bebes, bebe, bebemos, bebéis, beben.	oui	
+1	Nosotros ___ (beber)	bebemos	beben / bebéis / bebe	beber (boire) : bebo, bebes, bebe, bebemos, bebéis, beben.	oui	
+1	Vosotros ___ (beber)	bebéis	bebo / bebe / bebemos	beber (boire) : bebo, bebes, bebe, bebemos, bebéis, beben.	oui	
+1	Ellos ___ (beber)	beben	bebemos / bebes / bebo	beber (boire) : bebo, bebes, bebe, bebemos, bebéis, beben.	oui	
+1	Yo ___ (aprender)	aprendo	aprendemos / aprenden / aprendéis	aprender (apprendre) : aprendo, aprendes, aprende, aprendemos, aprendéis, aprenden.	oui	
+1	Tú ___ (aprender)	aprendes	aprendo / aprendemos / aprende	aprender (apprendre) : aprendo, aprendes, aprende, aprendemos, aprendéis, aprenden.	oui	
+1	Él ___ (aprender)	aprende	aprendemos / aprendéis / aprenden	aprender (apprendre) : aprendo, aprendes, aprende, aprendemos, aprendéis, aprenden.	oui	
+1	Nosotros ___ (aprender)	aprendemos	aprendes / aprenden / aprendéis	aprender (apprendre) : aprendo, aprendes, aprende, aprendemos, aprendéis, aprenden.	oui	
+1	Vosotros ___ (aprender)	aprendéis	aprenden / aprende / aprendemos	aprender (apprendre) : aprendo, aprendes, aprende, aprendemos, aprendéis, aprenden.	oui	
+1	Ellos ___ (aprender)	aprenden	aprendo / aprendéis / aprende	aprender (apprendre) : aprendo, aprendes, aprende, aprendemos, aprendéis, aprenden.	oui	
+1	Yo ___ (comprender)	comprendo	comprende / comprendéis / comprenden	comprender (comprendre) : comprendo, comprendes, comprende, comprendemos, comprendéis, comprenden.	oui	
+1	Tú ___ (comprender)	comprendes	comprenden / comprendéis / comprendo	comprender (comprendre) : comprendo, comprendes, comprende, comprendemos, comprendéis, comprenden.	oui	
+1	Él ___ (comprender)	comprende	comprenden / comprendéis / comprendes	comprender (comprendre) : comprendo, comprendes, comprende, comprendemos, comprendéis, comprenden.	oui	
+1	Nosotros ___ (comprender)	comprendemos	comprendes / comprende / comprenden	comprender (comprendre) : comprendo, comprendes, comprende, comprendemos, comprendéis, comprenden.	oui	
+1	Vosotros ___ (comprender)	comprendéis	comprenden / comprendo / comprendes	comprender (comprendre) : comprendo, comprendes, comprende, comprendemos, comprendéis, comprenden.	oui	
+1	Ellos ___ (comprender)	comprenden	comprendemos / comprende / comprendo	comprender (comprendre) : comprendo, comprendes, comprende, comprendemos, comprendéis, comprenden.	oui	
+1	Yo ___ (leer)	leo	leéis / lee / leen	leer (lire) : leo, lees, lee, leemos, leéis, leen.	oui	
+1	Tú ___ (leer)	lees	leo / lee / leemos	leer (lire) : leo, lees, lee, leemos, leéis, leen.	oui	
+1	Él ___ (leer)	lee	leéis / leo / leen	leer (lire) : leo, lees, lee, leemos, leéis, leen.	oui	
+1	Nosotros ___ (leer)	leemos	lee / lees / leo	leer (lire) : leo, lees, lee, leemos, leéis, leen.	oui	
+1	Vosotros ___ (leer)	leéis	leemos / lees / leo	leer (lire) : leo, lees, lee, leemos, leéis, leen.	oui	
+1	Ellos ___ (leer)	leen	leo / leéis / lee	leer (lire) : leo, lees, lee, leemos, leéis, leen.	oui	
+1	Yo ___ (correr)	corro	corremos / corréis / corres	correr (courir) : corro, corres, corre, corremos, corréis, corren.	oui	
+1	Tú ___ (correr)	corres	corréis / corre / corremos	correr (courir) : corro, corres, corre, corremos, corréis, corren.	oui	
+1	Él ___ (correr)	corre	corren / corres / corro	correr (courir) : corro, corres, corre, corremos, corréis, corren.	oui	
+1	Nosotros ___ (correr)	corremos	corren / corro / corréis	correr (courir) : corro, corres, corre, corremos, corréis, corren.	oui	
+1	Vosotros ___ (correr)	corréis	corremos / corren / corre	correr (courir) : corro, corres, corre, corremos, corréis, corren.	oui	
+1	Ellos ___ (correr)	corren	corremos / corréis / corres	correr (courir) : corro, corres, corre, corremos, corréis, corren.	oui	
+1	Yo ___ (vender)	vendo	vendéis / vendes / venden	vender (vendre) : vendo, vendes, vende, vendemos, vendéis, venden.	oui	
+1	Tú ___ (vender)	vendes	vende / venden / vendo	vender (vendre) : vendo, vendes, vende, vendemos, vendéis, venden.	oui	
+1	Él ___ (vender)	vende	vendo / vendes / vendéis	vender (vendre) : vendo, vendes, vende, vendemos, vendéis, venden.	oui	
+1	Nosotros ___ (vender)	vendemos	vendo / venden / vendes	vender (vendre) : vendo, vendes, vende, vendemos, vendéis, venden.	oui	
+1	Vosotros ___ (vender)	vendéis	vendo / vende / vendemos	vender (vendre) : vendo, vendes, vende, vendemos, vendéis, venden.	oui	
+1	Ellos ___ (vender)	venden	vendéis / vendo / vendemos	vender (vendre) : vendo, vendes, vende, vendemos, vendéis, venden.	oui	
+1	Yo ___ (creer)	creo	creemos / crees / creen	creer (croire) : creo, crees, cree, creemos, creéis, creen.	oui	
+1	Tú ___ (creer)	crees	creo / creéis / creen	creer (croire) : creo, crees, cree, creemos, creéis, creen.	oui	
+1	Él ___ (creer)	cree	creemos / creéis / creen	creer (croire) : creo, crees, cree, creemos, creéis, creen.	oui	
+1	Nosotros ___ (creer)	creemos	creéis / creen / crees	creer (croire) : creo, crees, cree, creemos, creéis, creen.	oui	
+1	Vosotros ___ (creer)	creéis	creo / creemos / cree	creer (croire) : creo, crees, cree, creemos, creéis, creen.	oui	
+1	Ellos ___ (creer)	creen	creo / crees / cree	creer (croire) : creo, crees, cree, creemos, creéis, creen.	oui	
+1	Yo ___ (responder)	respondo	responde / respondes / responden	responder (répondre) : respondo, respondes, responde, respondemos, respondéis, responden.	oui	
+1	Tú ___ (responder)	respondes	responden / respondéis / responde	responder (répondre) : respondo, respondes, responde, respondemos, respondéis, responden.	oui	
+1	Él ___ (responder)	responde	respondes / respondo / respondemos	responder (répondre) : respondo, respondes, responde, respondemos, respondéis, responden.	oui	
+1	Nosotros ___ (responder)	respondemos	respondéis / responde / responden	responder (répondre) : respondo, respondes, responde, respondemos, respondéis, responden.	oui	
+1	Vosotros ___ (responder)	respondéis	respondo / responde / respondemos	responder (répondre) : respondo, respondes, responde, respondemos, respondéis, responden.	oui	
+1	Ellos ___ (responder)	responden	respondes / respondéis / respondo	responder (répondre) : respondo, respondes, responde, respondemos, respondéis, responden.	oui	
+1	Yo ___ (vivir)	vivo	viven / vives / vive	vivir (vivre) : vivo, vives, vive, vivimos, vivís, viven.	oui	
+1	Tú ___ (vivir)	vives	vivo / viven / vivimos	vivir (vivre) : vivo, vives, vive, vivimos, vivís, viven.	oui	
+1	Él ___ (vivir)	vive	vives / vivo / viven	vivir (vivre) : vivo, vives, vive, vivimos, vivís, viven.	oui	
+1	Nosotros ___ (vivir)	vivimos	vivís / vivo / viven	vivir (vivre) : vivo, vives, vive, vivimos, vivís, viven.	oui	
+1	Vosotros ___ (vivir)	vivís	viven / vivo / vivimos	vivir (vivre) : vivo, vives, vive, vivimos, vivís, viven.	oui	
+1	Ellos ___ (vivir)	viven	vives / vivimos / vivís	vivir (vivre) : vivo, vives, vive, vivimos, vivís, viven.	oui	
+1	Yo ___ (escribir)	escribo	escriben / escribe / escribes	escribir (écrire) : escribo, escribes, escribe, escribimos, escribís, escriben.	oui	
+1	Tú ___ (escribir)	escribes	escriben / escribo / escribe	escribir (écrire) : escribo, escribes, escribe, escribimos, escribís, escriben.	oui	
+1	Él ___ (escribir)	escribe	escribo / escribes / escribís	escribir (écrire) : escribo, escribes, escribe, escribimos, escribís, escriben.	oui	
+1	Nosotros ___ (escribir)	escribimos	escribes / escribe / escribís	escribir (écrire) : escribo, escribes, escribe, escribimos, escribís, escriben.	oui	
+1	Vosotros ___ (escribir)	escribís	escribe / escriben / escribimos	escribir (écrire) : escribo, escribes, escribe, escribimos, escribís, escriben.	oui	
+1	Ellos ___ (escribir)	escriben	escribís / escribimos / escribe	escribir (écrire) : escribo, escribes, escribe, escribimos, escribís, escriben.	oui	
+1	Yo ___ (abrir)	abro	abren / abrimos / abrís	abrir (ouvrir) : abro, abres, abre, abrimos, abrís, abren.	oui	
+1	Tú ___ (abrir)	abres	abren / abro / abrís	abrir (ouvrir) : abro, abres, abre, abrimos, abrís, abren.	oui	
+1	Él ___ (abrir)	abre	abrís / abren / abres	abrir (ouvrir) : abro, abres, abre, abrimos, abrís, abren.	oui	
+1	Nosotros ___ (abrir)	abrimos	abrís / abre / abren	abrir (ouvrir) : abro, abres, abre, abrimos, abrís, abren.	oui	
+1	Vosotros ___ (abrir)	abrís	abre / abren / abro	abrir (ouvrir) : abro, abres, abre, abrimos, abrís, abren.	oui	
+1	Ellos ___ (abrir)	abren	abre / abrimos / abro	abrir (ouvrir) : abro, abres, abre, abrimos, abrís, abren.	oui	
+1	Yo ___ (subir)	subo	subimos / sube / subís	subir (monter) : subo, subes, sube, subimos, subís, suben.	oui	
+1	Tú ___ (subir)	subes	suben / subimos / subo	subir (monter) : subo, subes, sube, subimos, subís, suben.	oui	
+1	Él ___ (subir)	sube	suben / subes / subís	subir (monter) : subo, subes, sube, subimos, subís, suben.	oui	
+1	Nosotros ___ (subir)	subimos	suben / subes / sube	subir (monter) : subo, subes, sube, subimos, subís, suben.	oui	
+1	Vosotros ___ (subir)	subís	sube / subimos / suben	subir (monter) : subo, subes, sube, subimos, subís, suben.	oui	
+1	Ellos ___ (subir)	suben	sube / subes / subís	subir (monter) : subo, subes, sube, subimos, subís, suben.	oui	
+1	Yo ___ (recibir)	recibo	recibes / recibimos / recibís	recibir (recevoir) : recibo, recibes, recibe, recibimos, recibís, reciben.	oui	
+1	Tú ___ (recibir)	recibes	reciben / recibo / recibimos	recibir (recevoir) : recibo, recibes, recibe, recibimos, recibís, reciben.	oui	
+1	Él ___ (recibir)	recibe	recibimos / recibís / recibes	recibir (recevoir) : recibo, recibes, recibe, recibimos, recibís, reciben.	oui	
+1	Nosotros ___ (recibir)	recibimos	recibes / reciben / recibís	recibir (recevoir) : recibo, recibes, recibe, recibimos, recibís, reciben.	oui	
+1	Vosotros ___ (recibir)	recibís	recibes / recibe / reciben	recibir (recevoir) : recibo, recibes, recibe, recibimos, recibís, reciben.	oui	
+1	Ellos ___ (recibir)	reciben	recibís / recibe / recibes	recibir (recevoir) : recibo, recibes, recibe, recibimos, recibís, reciben.	oui	
+1	Yo ___ (compartir)	comparto	compartes / comparten / comparte	compartir (partager) : comparto, compartes, comparte, compartimos, compartís, comparten.	oui	
+1	Tú ___ (compartir)	compartes	comparte / comparto / comparten	compartir (partager) : comparto, compartes, comparte, compartimos, compartís, comparten.	oui	
+1	Él ___ (compartir)	comparte	comparto / comparten / compartís	compartir (partager) : comparto, compartes, comparte, compartimos, compartís, comparten.	oui	
+1	Nosotros ___ (compartir)	compartimos	comparten / compartes / compartís	compartir (partager) : comparto, compartes, comparte, compartimos, compartís, comparten.	oui	
+1	Vosotros ___ (compartir)	compartís	compartimos / compartes / comparto	compartir (partager) : comparto, compartes, comparte, compartimos, compartís, comparten.	oui	
+1	Ellos ___ (compartir)	comparten	compartes / compartís / compartimos	compartir (partager) : comparto, compartes, comparte, compartimos, compartís, comparten.	oui	
+2	Yo ___ (pensar)	pienso	piensan / piensa / pensa	pensar (penser) : pienso, piensas, piensa, pensamos, pensáis, piensan.	oui	
+2	Tú ___ (pensar)	piensas	pensáis / piensa / pensa	pensar (penser) : pienso, piensas, piensa, pensamos, pensáis, piensan.	oui	
+2	Él ___ (pensar)	piensa	piensan / piensas / pensa	pensar (penser) : pienso, piensas, piensa, pensamos, pensáis, piensan.	oui	
+2	Nosotros ___ (pensar)	pensamos	piensa / pensáis / pensas	pensar (penser) : pienso, piensas, piensa, pensamos, pensáis, piensan.	oui	
+2	Vosotros ___ (pensar)	pensáis	piensas / pensamos / pensan	pensar (penser) : pienso, piensas, piensa, pensamos, pensáis, piensan.	oui	
+2	Ellos ___ (pensar)	piensan	pensamos / piensa / piensamos	pensar (penser) : pienso, piensas, piensa, pensamos, pensáis, piensan.	oui	
+2	Yo ___ (empezar)	empiezo	empiezas / empieza / empeza	empezar (commencer) : empiezo, empiezas, empieza, empezamos, empezáis, empiezan.	oui	
+2	Tú ___ (empezar)	empiezas	empezamos / empiezan / empiezáis	empezar (commencer) : empiezo, empiezas, empieza, empezamos, empezáis, empiezan.	oui	
+2	Él ___ (empezar)	empieza	empezamos / empiezan / empiezamos	empezar (commencer) : empiezo, empiezas, empieza, empezamos, empezáis, empiezan.	oui	
+2	Nosotros ___ (empezar)	empezamos	empiezas / empiezo / empiezáis	empezar (commencer) : empiezo, empiezas, empieza, empezamos, empezáis, empiezan.	oui	
+2	Vosotros ___ (empezar)	empezáis	empiezan / empieza / empezan	empezar (commencer) : empiezo, empiezas, empieza, empezamos, empezáis, empiezan.	oui	
+2	Ellos ___ (empezar)	empiezan	empezamos / empiezo / empezan	empezar (commencer) : empiezo, empiezas, empieza, empezamos, empezáis, empiezan.	oui	
+2	Yo ___ (cerrar)	cierro	cerramos / cierran / cierráis	cerrar (fermer) : cierro, cierras, cierra, cerramos, cerráis, cierran.	oui	
+2	Tú ___ (cerrar)	cierras	cierro / cierra / cerra	cerrar (fermer) : cierro, cierras, cierra, cerramos, cerráis, cierran.	oui	
+2	Él ___ (cerrar)	cierra	cerramos / cierras / cierráis	cerrar (fermer) : cierro, cierras, cierra, cerramos, cerráis, cierran.	oui	
+2	Nosotros ___ (cerrar)	cerramos	cierro / cierran / cerras	cerrar (fermer) : cierro, cierras, cierra, cerramos, cerráis, cierran.	oui	
+2	Vosotros ___ (cerrar)	cerráis	cerramos / cierra / cerran	cerrar (fermer) : cierro, cierras, cierra, cerramos, cerráis, cierran.	oui	
+2	Ellos ___ (cerrar)	cierran	cerramos / cierra / cerran	cerrar (fermer) : cierro, cierras, cierra, cerramos, cerráis, cierran.	oui	
+2	Yo ___ (entender)	entiendo	entiende / entiendes / entenden	entender (comprendre) : entiendo, entiendes, entiende, entendemos, entendéis, entienden.	oui	
+2	Tú ___ (entender)	entiendes	entendemos / entiendo / entendo	entender (comprendre) : entiendo, entiendes, entiende, entendemos, entendéis, entienden.	oui	
+2	Él ___ (entender)	entiende	entiendo / entienden / entenden	entender (comprendre) : entiendo, entiendes, entiende, entendemos, entendéis, entienden.	oui	
+2	Nosotros ___ (entender)	entendemos	entiendes / entendéis / entende	entender (comprendre) : entiendo, entiendes, entiende, entendemos, entendéis, entienden.	oui	
+2	Vosotros ___ (entender)	entendéis	entiendes / entienden / entende	entender (comprendre) : entiendo, entiendes, entiende, entendemos, entendéis, entienden.	oui	
+2	Ellos ___ (entender)	entienden	entiende / entiendes / entendes	entender (comprendre) : entiendo, entiendes, entiende, entendemos, entendéis, entienden.	oui	
+2	Yo ___ (querer)	quiero	quieren / quiere / quere	querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren.	oui	
+2	Tú ___ (querer)	quieres	queremos / queréis / quieremos	querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren.	oui	
+2	Él ___ (querer)	quiere	queremos / quiero / quieréis	querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren.	oui	
+2	Nosotros ___ (querer)	queremos	quieren / quiere / quieréis	querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren.	oui	
+2	Vosotros ___ (querer)	queréis	queremos / quiere / quieremos	querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren.	oui	
+2	Ellos ___ (querer)	quieren	quiero / quieres / queren	querer (vouloir) : quiero, quieres, quiere, queremos, queréis, quieren.	oui	
+2	Yo ___ (perder)	pierdo	pierden / pierde / perdo	perder (perdre) : pierdo, pierdes, pierde, perdemos, perdéis, pierden.	oui	
+2	Tú ___ (perder)	pierdes	perdemos / pierde / perden	perder (perdre) : pierdo, pierdes, pierde, perdemos, perdéis, pierden.	oui	
+2	Él ___ (perder)	pierde	pierden / pierdo / pierdéis	perder (perdre) : pierdo, pierdes, pierde, perdemos, perdéis, pierden.	oui	
+2	Nosotros ___ (perder)	perdemos	pierden / pierdo / perdes	perder (perdre) : pierdo, pierdes, pierde, perdemos, perdéis, pierden.	oui	
+2	Vosotros ___ (perder)	perdéis	pierden / pierdo / perdo	perder (perdre) : pierdo, pierdes, pierde, perdemos, perdéis, pierden.	oui	
+2	Ellos ___ (perder)	pierden	perdéis / perdemos / perdes	perder (perdre) : pierdo, pierdes, pierde, perdemos, perdéis, pierden.	oui	
+2	Yo ___ (preferir)	prefiero	prefieren / preferís / prefierís	preferir (préférer) : prefiero, prefieres, prefiere, preferimos, preferís, prefieren.	oui	
+2	Tú ___ (preferir)	prefieres	preferimos / prefiere / preferen	preferir (préférer) : prefiero, prefieres, prefiere, preferimos, preferís, prefieren.	oui	
+2	Él ___ (preferir)	prefiere	preferimos / prefieres / prefierís	preferir (préférer) : prefiero, prefieres, prefiere, preferimos, preferís, prefieren.	oui	
+2	Nosotros ___ (preferir)	preferimos	prefieres / prefiero / prefere	preferir (préférer) : prefiero, prefieres, prefiere, preferimos, preferís, prefieren.	oui	
+2	Vosotros ___ (preferir)	preferís	prefieres / prefieren / prefierimos	preferir (préférer) : prefiero, prefieres, prefiere, preferimos, preferís, prefieren.	oui	
+2	Ellos ___ (preferir)	prefieren	preferimos / prefieres / prefierimos	preferir (préférer) : prefiero, prefieres, prefiere, preferimos, preferís, prefieren.	oui	
+2	Yo ___ (sentir)	siento	sienten / sentís / sientís	sentir (sentir) : siento, sientes, siente, sentimos, sentís, sienten.	oui	
+2	Tú ___ (sentir)	sientes	siento / sentimos / sientimos	sentir (sentir) : siento, sientes, siente, sentimos, sentís, sienten.	oui	
+2	Él ___ (sentir)	siente	siento / sienten / sento	sentir (sentir) : siento, sientes, siente, sentimos, sentís, sienten.	oui	
+2	Nosotros ___ (sentir)	sentimos	sentís / siente / sentes	sentir (sentir) : siento, sientes, siente, sentimos, sentís, sienten.	oui	
+2	Vosotros ___ (sentir)	sentís	sienten / sentimos / sientís	sentir (sentir) : siento, sientes, siente, sentimos, sentís, sienten.	oui	
+2	Ellos ___ (sentir)	sienten	siente / sentimos / sentes	sentir (sentir) : siento, sientes, siente, sentimos, sentís, sienten.	oui	
+2	Yo ___ (merendar)	meriendo	merendamos / meriendan / merenda	merendar (goûter) : meriendo, meriendas, merienda, merendamos, merendáis, meriendan.	oui	
+2	Tú ___ (merendar)	meriendas	meriendo / merienda / meriendáis	merendar (goûter) : meriendo, meriendas, merienda, merendamos, merendáis, meriendan.	oui	
+2	Él ___ (merendar)	merienda	meriendan / merendáis / merendan	merendar (goûter) : meriendo, meriendas, merienda, merendamos, merendáis, meriendan.	oui	
+2	Nosotros ___ (merendar)	merendamos	meriendas / merendáis / merendo	merendar (goûter) : meriendo, meriendas, merienda, merendamos, merendáis, meriendan.	oui	
+2	Vosotros ___ (merendar)	merendáis	meriendas / merendamos / merendo	merendar (goûter) : meriendo, meriendas, merienda, merendamos, merendáis, meriendan.	oui	
+2	Ellos ___ (merendar)	meriendan	meriendo / merienda / merendas	merendar (goûter) : meriendo, meriendas, merienda, merendamos, merendáis, meriendan.	oui	
+2	Yo ___ (poder)	puedo	puedes / podéis / puedemos	poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden.	oui	
+2	Tú ___ (poder)	puedes	podéis / pueden / poden	poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden.	oui	
+2	Él ___ (poder)	puede	podéis / puedes / podo	poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden.	oui	
+2	Nosotros ___ (poder)	podemos	pueden / puedes / podes	poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden.	oui	
+2	Vosotros ___ (poder)	podéis	pueden / puede / pode	poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden.	oui	
+2	Ellos ___ (poder)	pueden	puedo / podemos / pode	poder (pouvoir) : puedo, puedes, puede, podemos, podéis, pueden.	oui	
+2	Yo ___ (dormir)	duermo	duerme / duermes / dormen	dormir (dormir) : duermo, duermes, duerme, dormimos, dormís, duermen.	oui	
+2	Tú ___ (dormir)	duermes	dormís / duerme / dormo	dormir (dormir) : duermo, duermes, duerme, dormimos, dormís, duermen.	oui	
+2	Él ___ (dormir)	duerme	dormimos / duermes / duermimos	dormir (dormir) : duermo, duermes, duerme, dormimos, dormís, duermen.	oui	
+2	Nosotros ___ (dormir)	dormimos	duermo / dormís / dormen	dormir (dormir) : duermo, duermes, duerme, dormimos, dormís, duermen.	oui	
+2	Vosotros ___ (dormir)	dormís	duermen / duerme / dormo	dormir (dormir) : duermo, duermes, duerme, dormimos, dormís, duermen.	oui	
+2	Ellos ___ (dormir)	duermen	dormís / duermes / dormes	dormir (dormir) : duermo, duermes, duerme, dormimos, dormís, duermen.	oui	
+2	Yo ___ (contar)	cuento	cuenta / cuentan / cuentáis	contar (compter, raconter) : cuento, cuentas, cuenta, contamos, contáis, cuentan.	oui	
+2	Tú ___ (contar)	cuentas	contamos / cuentan / contas	contar (compter, raconter) : cuento, cuentas, cuenta, contamos, contáis, cuentan.	oui	
+2	Él ___ (contar)	cuenta	contáis / cuento / conto	contar (compter, raconter) : cuento, cuentas, cuenta, contamos, contáis, cuentan.	oui	
+2	Nosotros ___ (contar)	contamos	cuenta / cuentan / cuentamos	contar (compter, raconter) : cuento, cuentas, cuenta, contamos, contáis, cuentan.	oui	
+2	Vosotros ___ (contar)	contáis	cuentas / contamos / cuentamos	contar (compter, raconter) : cuento, cuentas, cuenta, contamos, contáis, cuentan.	oui	
+2	Ellos ___ (contar)	cuentan	contáis / cuenta / contan	contar (compter, raconter) : cuento, cuentas, cuenta, contamos, contáis, cuentan.	oui	
+2	Yo ___ (volver)	vuelvo	volvéis / vuelves / vuelvéis	volver (revenir) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven.	oui	
+2	Tú ___ (volver)	vuelves	vuelve / vuelvo / volve	volver (revenir) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven.	oui	
+2	Él ___ (volver)	vuelve	volvemos / vuelvo / volve	volver (revenir) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven.	oui	
+2	Nosotros ___ (volver)	volvemos	vuelvo / vuelven / volves	volver (revenir) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven.	oui	
+2	Vosotros ___ (volver)	volvéis	vuelve / vuelven / vuelvemos	volver (revenir) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven.	oui	
+2	Ellos ___ (volver)	vuelven	volvemos / volvéis / vuelvemos	volver (revenir) : vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven.	oui	
+2	Yo ___ (encontrar)	encuentro	encontráis / encontramos / encuentráis	encontrar (trouver) : encuentro, encuentras, encuentra, encontramos, encontráis, encuentran.	oui	
+2	Tú ___ (encontrar)	encuentras	encontráis / encuentran / encontra	encontrar (trouver) : encuentro, encuentras, encuentra, encontramos, encontráis, encuentran.	oui	
+2	Él ___ (encontrar)	encuentra	encuentro / encuentran / encontra	encontrar (trouver) : encuentro, encuentras, encuentra, encontramos, encontráis, encuentran.	oui	
+2	Nosotros ___ (encontrar)	encontramos	encuentra / encuentras / encontras	encontrar (trouver) : encuentro, encuentras, encuentra, encontramos, encontráis, encuentran.	oui	
+2	Vosotros ___ (encontrar)	encontráis	encuentra / encuentro / encontro	encontrar (trouver) : encuentro, encuentras, encuentra, encontramos, encontráis, encuentran.	oui	
+2	Ellos ___ (encontrar)	encuentran	encontráis / encuentras / encuentramos	encontrar (trouver) : encuentro, encuentras, encuentra, encontramos, encontráis, encuentran.	oui	
+2	Yo ___ (almorzar)	almuerzo	almuerza / almuerzas / almorza	almorzar (déjeuner) : almuerzo, almuerzas, almuerza, almorzamos, almorzáis, almuerzan.	oui	
+2	Tú ___ (almorzar)	almuerzas	almuerza / almorzáis / almorza	almorzar (déjeuner) : almuerzo, almuerzas, almuerza, almorzamos, almorzáis, almuerzan.	oui	
+2	Él ___ (almorzar)	almuerza	almuerzan / almuerzas / almorzas	almorzar (déjeuner) : almuerzo, almuerzas, almuerza, almorzamos, almorzáis, almuerzan.	oui	
+2	Nosotros ___ (almorzar)	almorzamos	almuerzo / almorzáis / almuerzáis	almorzar (déjeuner) : almuerzo, almuerzas, almuerza, almorzamos, almorzáis, almuerzan.	oui	
+2	Vosotros ___ (almorzar)	almorzáis	almorzamos / almuerzan / almorzas	almorzar (déjeuner) : almuerzo, almuerzas, almuerza, almorzamos, almorzáis, almuerzan.	oui	
+2	Ellos ___ (almorzar)	almuerzan	almorzáis / almorzamos / almorzas	almorzar (déjeuner) : almuerzo, almuerzas, almuerza, almorzamos, almorzáis, almuerzan.	oui	
+2	Yo ___ (recordar)	recuerdo	recuerdan / recuerda / recuerdamos	recordar (se souvenir) : recuerdo, recuerdas, recuerda, recordamos, recordáis, recuerdan.	oui	
+2	Tú ___ (recordar)	recuerdas	recordamos / recuerdan / recuerdamos	recordar (se souvenir) : recuerdo, recuerdas, recuerda, recordamos, recordáis, recuerdan.	oui	
+2	Él ___ (recordar)	recuerda	recordáis / recuerdas / recordan	recordar (se souvenir) : recuerdo, recuerdas, recuerda, recordamos, recordáis, recuerdan.	oui	
+2	Nosotros ___ (recordar)	recordamos	recuerda / recuerdan / recuerdáis	recordar (se souvenir) : recuerdo, recuerdas, recuerda, recordamos, recordáis, recuerdan.	oui	
+2	Vosotros ___ (recordar)	recordáis	recuerda / recordamos / recuerdáis	recordar (se souvenir) : recuerdo, recuerdas, recuerda, recordamos, recordáis, recuerdan.	oui	
+2	Ellos ___ (recordar)	recuerdan	recordamos / recordáis / recuerdáis	recordar (se souvenir) : recuerdo, recuerdas, recuerda, recordamos, recordáis, recuerdan.	oui	
+2	Yo ___ (volar)	vuelo	vuela / volamos / vuelamos	volar (voler) : vuelo, vuelas, vuela, volamos, voláis, vuelan.	oui	
+2	Tú ___ (volar)	vuelas	vuelan / voláis / volo	volar (voler) : vuelo, vuelas, vuela, volamos, voláis, vuelan.	oui	
+2	Él ___ (volar)	vuela	vuelan / vuelo / volan	volar (voler) : vuelo, vuelas, vuela, volamos, voláis, vuelan.	oui	
+2	Nosotros ___ (volar)	volamos	vuelo / vuelan / volo	volar (voler) : vuelo, vuelas, vuela, volamos, voláis, vuelan.	oui	
+2	Vosotros ___ (volar)	voláis	vuelo / volamos / vueláis	volar (voler) : vuelo, vuelas, vuela, volamos, voláis, vuelan.	oui	
+2	Ellos ___ (volar)	vuelan	vuelo / vuela / vola	volar (voler) : vuelo, vuelas, vuela, volamos, voláis, vuelan.	oui	
+2	Yo ___ (jugar)	juego	juegan / juega / jugas	jugar (jouer) : juego, juegas, juega, jugamos, jugáis, juegan.	oui	
+2	Tú ___ (jugar)	juegas	jugamos / juega / jugas	jugar (jouer) : juego, juegas, juega, jugamos, jugáis, juegan.	oui	
+2	Él ___ (jugar)	juega	juegan / jugáis / jugo	jugar (jouer) : juego, juegas, juega, jugamos, jugáis, juegan.	oui	
+2	Nosotros ___ (jugar)	jugamos	juegan / juego / jugas	jugar (jouer) : juego, juegas, juega, jugamos, jugáis, juegan.	oui	
+2	Vosotros ___ (jugar)	jugáis	juego / jugamos / jugan	jugar (jouer) : juego, juegas, juega, jugamos, jugáis, juegan.	oui	
+2	Ellos ___ (jugar)	juegan	juegas / jugamos / juegáis	jugar (jouer) : juego, juegas, juega, jugamos, jugáis, juegan.	oui	
+2	Yo ___ (pedir)	pido	pedimos / pides / peden	pedir (demander (quelque chose)) : pido, pides, pide, pedimos, pedís, piden.	oui	
+2	Tú ___ (pedir)	pides	pedís / piden / pedo	pedir (demander (quelque chose)) : pido, pides, pide, pedimos, pedís, piden.	oui	
+2	Él ___ (pedir)	pide	pedimos / piden / pidimos	pedir (demander (quelque chose)) : pido, pides, pide, pedimos, pedís, piden.	oui	
+2	Nosotros ___ (pedir)	pedimos	pido / pedís / pidimos	pedir (demander (quelque chose)) : pido, pides, pide, pedimos, pedís, piden.	oui	
+2	Vosotros ___ (pedir)	pedís	piden / pides / pede	pedir (demander (quelque chose)) : pido, pides, pide, pedimos, pedís, piden.	oui	
+2	Ellos ___ (pedir)	piden	pide / pides / peden	pedir (demander (quelque chose)) : pido, pides, pide, pedimos, pedís, piden.	oui	
+2	Yo ___ (repetir)	repito	repites / repiten / repitís	repetir (répéter) : repito, repites, repite, repetimos, repetís, repiten.	oui	
+2	Tú ___ (repetir)	repites	repiten / repetimos / repete	repetir (répéter) : repito, repites, repite, repetimos, repetís, repiten.	oui	
+2	Él ___ (repetir)	repite	repetís / repito / repitís	repetir (répéter) : repito, repites, repite, repetimos, repetís, repiten.	oui	
+2	Nosotros ___ (repetir)	repetimos	repiten / repite / repete	repetir (répéter) : repito, repites, repite, repetimos, repetís, repiten.	oui	
+2	Vosotros ___ (repetir)	repetís	repite / repito / repetes	repetir (répéter) : repito, repites, repite, repetimos, repetís, repiten.	oui	
+2	Ellos ___ (repetir)	repiten	repites / repetimos / repeto	repetir (répéter) : repito, repites, repite, repetimos, repetís, repiten.	oui	
+2	Yo ___ (vestir)	visto	vistes / vestimos / veste	vestir (habiller) : visto, vistes, viste, vestimos, vestís, visten.	oui	
+2	Tú ___ (vestir)	vistes	vestís / viste / vestes	vestir (habiller) : visto, vistes, viste, vestimos, vestís, visten.	oui	
+2	Él ___ (vestir)	viste	vestimos / vistes / vesto	vestir (habiller) : visto, vistes, viste, vestimos, vestís, visten.	oui	
+2	Nosotros ___ (vestir)	vestimos	vestís / visten / vistimos	vestir (habiller) : visto, vistes, viste, vestimos, vestís, visten.	oui	
+2	Vosotros ___ (vestir)	vestís	visto / visten / veste	vestir (habiller) : visto, vistes, viste, vestimos, vestís, visten.	oui	
+2	Ellos ___ (vestir)	visten	vestimos / visto / vesten	vestir (habiller) : visto, vistes, viste, vestimos, vestís, visten.	oui	
+2	Yo ___ (servir)	sirvo	sirven / servís / serven	servir (servir) : sirvo, sirves, sirve, servimos, servís, sirven.	oui	
+2	Tú ___ (servir)	sirves	servís / sirven / serves	servir (servir) : sirvo, sirves, sirve, servimos, servís, sirven.	oui	
+2	Él ___ (servir)	sirve	sirven / servimos / serve	servir (servir) : sirvo, sirves, sirve, servimos, servís, sirven.	oui	
+2	Nosotros ___ (servir)	servimos	sirven / sirvo / serves	servir (servir) : sirvo, sirves, sirve, servimos, servís, sirven.	oui	
+2	Vosotros ___ (servir)	servís	sirven / sirvo / serves	servir (servir) : sirvo, sirves, sirve, servimos, servís, sirven.	oui	
+2	Ellos ___ (servir)	sirven	sirvo / servimos / servo	servir (servir) : sirvo, sirves, sirve, servimos, servís, sirven.	oui	
+2	Yo ___ (ser)	soy	sois / es / eres	ser (être) : soy, eres, es, somos, sois, son.	oui	
+2	Tú ___ (ser)	eres	somos / sois / son	ser (être) : soy, eres, es, somos, sois, son.	oui	
+2	Él ___ (ser)	es	son / somos / sois	ser (être) : soy, eres, es, somos, sois, son.	oui	
+2	Nosotros ___ (ser)	somos	son / sois / eres	ser (être) : soy, eres, es, somos, sois, son.	oui	
+2	Vosotros ___ (ser)	sois	son / soy / es	ser (être) : soy, eres, es, somos, sois, son.	oui	
+2	Ellos ___ (ser)	son	es / soy / somos	ser (être) : soy, eres, es, somos, sois, son.	oui	
+2	Yo ___ (estar)	estoy	estás / estáis / está	estar (être (lieu, état)) : estoy, estás, está, estamos, estáis, están.	oui	
+2	Tú ___ (estar)	estás	estamos / está / estáis	estar (être (lieu, état)) : estoy, estás, está, estamos, estáis, están.	oui	
+2	Él ___ (estar)	está	estamos / estoy / estáis	estar (être (lieu, état)) : estoy, estás, está, estamos, estáis, están.	oui	
+2	Nosotros ___ (estar)	estamos	están / está / estáis	estar (être (lieu, état)) : estoy, estás, está, estamos, estáis, están.	oui	
+2	Vosotros ___ (estar)	estáis	estamos / está / estás	estar (être (lieu, état)) : estoy, estás, está, estamos, estáis, están.	oui	
+2	Ellos ___ (estar)	están	estás / estoy / estáis	estar (être (lieu, état)) : estoy, estás, está, estamos, estáis, están.	oui	
+2	Yo ___ (ir)	voy	vais / vas / van	ir (aller) : voy, vas, va, vamos, vais, van.	oui	
+2	Tú ___ (ir)	vas	va / van / voy	ir (aller) : voy, vas, va, vamos, vais, van.	oui	
+2	Él ___ (ir)	va	vas / van / vamos	ir (aller) : voy, vas, va, vamos, vais, van.	oui	
+2	Nosotros ___ (ir)	vamos	van / vas / voy	ir (aller) : voy, vas, va, vamos, vais, van.	oui	
+2	Vosotros ___ (ir)	vais	voy / van / va	ir (aller) : voy, vas, va, vamos, vais, van.	oui	
+2	Ellos ___ (ir)	van	voy / vamos / vais	ir (aller) : voy, vas, va, vamos, vais, van.	oui	
+2	Yo ___ (tener)	tengo	tenemos / tenéis / tiene	tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen.	oui	
+2	Tú ___ (tener)	tienes	tiene / tenéis / tengo	tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen.	oui	
+2	Él ___ (tener)	tiene	tienes / tenemos / tengo	tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen.	oui	
+2	Nosotros ___ (tener)	tenemos	tienes / tengo / tienen	tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen.	oui	
+2	Vosotros ___ (tener)	tenéis	tienen / tengo / tiene	tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen.	oui	
+2	Ellos ___ (tener)	tienen	tenéis / tenemos / tienes	tener (avoir) : tengo, tienes, tiene, tenemos, tenéis, tienen.	oui	
+3	Yo ___ (venir)	vengo	vienen / vienes / venís	venir (venir) : vengo, vienes, viene, venimos, venís, vienen.	oui	
+3	Tú ___ (venir)	vienes	vienen / venís / vengo	venir (venir) : vengo, vienes, viene, venimos, venís, vienen.	oui	
+3	Él ___ (venir)	viene	venís / vengo / vienes	venir (venir) : vengo, vienes, viene, venimos, venís, vienen.	oui	
+3	Nosotros ___ (venir)	venimos	viene / vienen / vienes	venir (venir) : vengo, vienes, viene, venimos, venís, vienen.	oui	
+3	Vosotros ___ (venir)	venís	viene / vienes / vienen	venir (venir) : vengo, vienes, viene, venimos, venís, vienen.	oui	
+3	Ellos ___ (venir)	vienen	viene / venimos / venís	venir (venir) : vengo, vienes, viene, venimos, venís, vienen.	oui	
+2	Yo ___ (hacer)	hago	hacemos / hacen / hace	hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen.	oui	
+2	Tú ___ (hacer)	haces	hacéis / hace / hacemos	hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen.	oui	
+2	Él ___ (hacer)	hace	hago / haces / hacen	hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen.	oui	
+2	Nosotros ___ (hacer)	hacemos	hacen / hago / hace	hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen.	oui	
+2	Vosotros ___ (hacer)	hacéis	haces / hacemos / hago	hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen.	oui	
+2	Ellos ___ (hacer)	hacen	hago / hacéis / hace	hacer (faire) : hago, haces, hace, hacemos, hacéis, hacen.	oui	
+3	Yo ___ (poner)	pongo	ponemos / ponen / pones	poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen.	oui	
+3	Tú ___ (poner)	pones	pone / ponen / pongo	poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen.	oui	
+3	Él ___ (poner)	pone	ponen / pones / ponéis	poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen.	oui	
+3	Nosotros ___ (poner)	ponemos	pones / pongo / ponéis	poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen.	oui	
+3	Vosotros ___ (poner)	ponéis	pongo / pone / ponemos	poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen.	oui	
+3	Ellos ___ (poner)	ponen	pones / ponemos / pongo	poner (mettre) : pongo, pones, pone, ponemos, ponéis, ponen.	oui	
+3	Yo ___ (salir)	salgo	salimos / sales / salen	salir (sortir) : salgo, sales, sale, salimos, salís, salen.	oui	
+3	Tú ___ (salir)	sales	salimos / salgo / salen	salir (sortir) : salgo, sales, sale, salimos, salís, salen.	oui	
+3	Él ___ (salir)	sale	sales / salen / salgo	salir (sortir) : salgo, sales, sale, salimos, salís, salen.	oui	
+3	Nosotros ___ (salir)	salimos	sale / salen / salgo	salir (sortir) : salgo, sales, sale, salimos, salís, salen.	oui	
+3	Vosotros ___ (salir)	salís	salgo / salen / salimos	salir (sortir) : salgo, sales, sale, salimos, salís, salen.	oui	
+3	Ellos ___ (salir)	salen	sale / sales / salís	salir (sortir) : salgo, sales, sale, salimos, salís, salen.	oui	
+3	Yo ___ (traer)	traigo	traes / trae / traen	traer (apporter) : traigo, traes, trae, traemos, traéis, traen.	oui	
+3	Tú ___ (traer)	traes	traigo / traéis / traemos	traer (apporter) : traigo, traes, trae, traemos, traéis, traen.	oui	
+3	Él ___ (traer)	trae	traigo / traen / traes	traer (apporter) : traigo, traes, trae, traemos, traéis, traen.	oui	
+3	Nosotros ___ (traer)	traemos	traigo / traéis / traes	traer (apporter) : traigo, traes, trae, traemos, traéis, traen.	oui	
+3	Vosotros ___ (traer)	traéis	trae / traemos / traigo	traer (apporter) : traigo, traes, trae, traemos, traéis, traen.	oui	
+3	Ellos ___ (traer)	traen	traigo / traemos / trae	traer (apporter) : traigo, traes, trae, traemos, traéis, traen.	oui	
+3	Yo ___ (decir)	digo	dice / dices / decís	decir (dire) : digo, dices, dice, decimos, decís, dicen.	oui	
+3	Tú ___ (decir)	dices	dicen / decís / digo	decir (dire) : digo, dices, dice, decimos, decís, dicen.	oui	
+3	Él ___ (decir)	dice	digo / dicen / decís	decir (dire) : digo, dices, dice, decimos, decís, dicen.	oui	
+3	Nosotros ___ (decir)	decimos	dicen / digo / dice	decir (dire) : digo, dices, dice, decimos, decís, dicen.	oui	
+3	Vosotros ___ (decir)	decís	dicen / digo / dice	decir (dire) : digo, dices, dice, decimos, decís, dicen.	oui	
+3	Ellos ___ (decir)	dicen	digo / decimos / decís	decir (dire) : digo, dices, dice, decimos, decís, dicen.	oui	
+3	Yo ___ (oír)	oigo	oyen / oímos / oye	oír (entendre) : oigo, oyes, oye, oímos, oís, oyen.	oui	
+3	Tú ___ (oír)	oyes	oye / oyen / oís	oír (entendre) : oigo, oyes, oye, oímos, oís, oyen.	oui	
+3	Él ___ (oír)	oye	oyen / oigo / oís	oír (entendre) : oigo, oyes, oye, oímos, oís, oyen.	oui	
+3	Nosotros ___ (oír)	oímos	oyes / oyen / oís	oír (entendre) : oigo, oyes, oye, oímos, oís, oyen.	oui	
+3	Vosotros ___ (oír)	oís	oyen / oye / oyes	oír (entendre) : oigo, oyes, oye, oímos, oís, oyen.	oui	
+3	Ellos ___ (oír)	oyen	oyes / oís / oigo	oír (entendre) : oigo, oyes, oye, oímos, oís, oyen.	oui	
+3	Yo ___ (ver)	veo	veis / ves / ve	ver (voir) : veo, ves, ve, vemos, veis, ven.	oui	
+3	Tú ___ (ver)	ves	ve / vemos / veo	ver (voir) : veo, ves, ve, vemos, veis, ven.	oui	
+3	Él ___ (ver)	ve	ves / veo / veis	ver (voir) : veo, ves, ve, vemos, veis, ven.	oui	
+3	Nosotros ___ (ver)	vemos	ven / veis / ves	ver (voir) : veo, ves, ve, vemos, veis, ven.	oui	
+3	Vosotros ___ (ver)	veis	vemos / ves / ve	ver (voir) : veo, ves, ve, vemos, veis, ven.	oui	
+3	Ellos ___ (ver)	ven	vemos / ves / ve	ver (voir) : veo, ves, ve, vemos, veis, ven.	oui	
+3	Yo ___ (dar)	doy	damos / das / da	dar (donner) : doy, das, da, damos, dais, dan.	oui	
+3	Tú ___ (dar)	das	dais / damos / doy	dar (donner) : doy, das, da, damos, dais, dan.	oui	
+3	Él ___ (dar)	da	dan / das / damos	dar (donner) : doy, das, da, damos, dais, dan.	oui	
+3	Nosotros ___ (dar)	damos	das / dais / dan	dar (donner) : doy, das, da, damos, dais, dan.	oui	
+3	Vosotros ___ (dar)	dais	da / dan / das	dar (donner) : doy, das, da, damos, dais, dan.	oui	
+3	Ellos ___ (dar)	dan	damos / doy / das	dar (donner) : doy, das, da, damos, dais, dan.	oui	
+3	Yo ___ (saber)	sé	sabes / sabemos / sabéis	saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben.	oui	
+3	Tú ___ (saber)	sabes	sabemos / saben / sé	saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben.	oui	
+3	Él ___ (saber)	sabe	sabemos / sabes / saben	saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben.	oui	
+3	Nosotros ___ (saber)	sabemos	saben / sabes / sabe	saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben.	oui	
+3	Vosotros ___ (saber)	sabéis	saben / sabemos / sé	saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben.	oui	
+3	Ellos ___ (saber)	saben	sabéis / sabemos / sabe	saber (savoir) : sé, sabes, sabe, sabemos, sabéis, saben.	oui	
+3	Yo ___ (conocer)	conozco	conoces / conoce / conocemos	conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen.	oui	
+3	Tú ___ (conocer)	conoces	conoce / conocen / conocemos	conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen.	oui	
+3	Él ___ (conocer)	conoce	conoces / conocemos / conozco	conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen.	oui	
+3	Nosotros ___ (conocer)	conocemos	conoce / conocéis / conocen	conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen.	oui	
+3	Vosotros ___ (conocer)	conocéis	conoce / conoces / conocemos	conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen.	oui	
+3	Ellos ___ (conocer)	conocen	conozco / conoces / conocéis	conocer (connaître) : conozco, conoces, conoce, conocemos, conocéis, conocen.	oui	
+2	Yo ___ (levantarse)	me levanto	te levanto / te levantas / nos levantamos	levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan.	oui	
+2	Tú ___ (levantarse)	te levantas	se levantas / se levanta / nos levantamos	levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan.	oui	
+2	Él ___ (levantarse)	se levanta	nos levanta / nos levantamos / me levanto	levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan.	oui	
+2	Nosotros ___ (levantarse)	nos levantamos	os levantamos / se levantan / te levantas	levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan.	oui	
+2	Vosotros ___ (levantarse)	os levantáis	se levantáis / se levantan / te levantas	levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan.	oui	
+2	Ellos ___ (levantarse)	se levantan	me levantan / nos levantamos / se levanta	levantarse (se lever) : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan.	oui	
+2	Yo ___ (llamarse)	me llamo	te llamo / os llamáis / se llama	llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman.	oui	
+2	Tú ___ (llamarse)	te llamas	se llamas / os llamáis / me llamo	llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman.	oui	
+2	Él ___ (llamarse)	se llama	nos llama / se llaman / me llamo	llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman.	oui	
+2	Nosotros ___ (llamarse)	nos llamamos	os llamamos / os llamáis / me llamo	llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman.	oui	
+2	Vosotros ___ (llamarse)	os llamáis	se llamáis / nos llamamos / se llaman	llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman.	oui	
+2	Ellos ___ (llamarse)	se llaman	me llaman / nos llamamos / te llamas	llamarse (s'appeler) : me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman.	oui	
+2	Yo ___ (ducharse)	me ducho	te ducho / se ducha / nos duchamos	ducharse (se doucher) : me ducho, te duchas, se ducha, nos duchamos, os ducháis, se duchan.	oui	
+2	Tú ___ (ducharse)	te duchas	se duchas / os ducháis / se ducha	ducharse (se doucher) : me ducho, te duchas, se ducha, nos duchamos, os ducháis, se duchan.	oui	
+2	Él ___ (ducharse)	se ducha	nos ducha / nos duchamos / te duchas	ducharse (se doucher) : me ducho, te duchas, se ducha, nos duchamos, os ducháis, se duchan.	oui	
+2	Nosotros ___ (ducharse)	nos duchamos	os duchamos / se duchan / me ducho	ducharse (se doucher) : me ducho, te duchas, se ducha, nos duchamos, os ducháis, se duchan.	oui	
+2	Vosotros ___ (ducharse)	os ducháis	se ducháis / nos duchamos / te duchas	ducharse (se doucher) : me ducho, te duchas, se ducha, nos duchamos, os ducháis, se duchan.	oui	
+2	Ellos ___ (ducharse)	se duchan	me duchan / os ducháis / nos duchamos	ducharse (se doucher) : me ducho, te duchas, se ducha, nos duchamos, os ducháis, se duchan.	oui	
+2	Yo ___ (lavarse)	me lavo	te lavo / se lava / se lavan	lavarse (se laver) : me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.	oui	
+2	Tú ___ (lavarse)	te lavas	se lavas / nos lavamos / se lavan	lavarse (se laver) : me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.	oui	
+2	Él ___ (lavarse)	se lava	nos lava / se lavan / nos lavamos	lavarse (se laver) : me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.	oui	
+2	Nosotros ___ (lavarse)	nos lavamos	os lavamos / se lava / os laváis	lavarse (se laver) : me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.	oui	
+2	Vosotros ___ (lavarse)	os laváis	se laváis / se lava / me lavo	lavarse (se laver) : me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.	oui	
+2	Ellos ___ (lavarse)	se lavan	me lavan / os laváis / se lava	lavarse (se laver) : me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.	oui	
+2	Yo ___ (peinarse)	me peino	te peino / te peinas / se peinan	peinarse (se coiffer) : me peino, te peinas, se peina, nos peinamos, os peináis, se peinan.	oui	
+2	Tú ___ (peinarse)	te peinas	se peinas / se peina / se peinan	peinarse (se coiffer) : me peino, te peinas, se peina, nos peinamos, os peináis, se peinan.	oui	
+2	Él ___ (peinarse)	se peina	nos peina / me peino / nos peinamos	peinarse (se coiffer) : me peino, te peinas, se peina, nos peinamos, os peináis, se peinan.	oui	
+2	Nosotros ___ (peinarse)	nos peinamos	os peinamos / se peinan / se peina	peinarse (se coiffer) : me peino, te peinas, se peina, nos peinamos, os peináis, se peinan.	oui	
+2	Vosotros ___ (peinarse)	os peináis	se peináis / nos peinamos / se peinan	peinarse (se coiffer) : me peino, te peinas, se peina, nos peinamos, os peináis, se peinan.	oui	
+2	Ellos ___ (peinarse)	se peinan	me peinan / se peina / os peináis	peinarse (se coiffer) : me peino, te peinas, se peina, nos peinamos, os peináis, se peinan.	oui	
+2	Yo ___ (acostarse)	me acuesto	te acuesto / os acostáis / te acuestas	acostarse (se coucher) : me acuesto, te acuestas, se acuesta, nos acostamos, os acostáis, se acuestan.	oui	
+2	Tú ___ (acostarse)	te acuestas	se acuestas / os acostáis / se acuesta	acostarse (se coucher) : me acuesto, te acuestas, se acuesta, nos acostamos, os acostáis, se acuestan.	oui	
+2	Él ___ (acostarse)	se acuesta	nos acuesta / nos acostamos / os acostáis	acostarse (se coucher) : me acuesto, te acuestas, se acuesta, nos acostamos, os acostáis, se acuestan.	oui	
+2	Nosotros ___ (acostarse)	nos acostamos	os acostamos / se acuestan / os acostáis	acostarse (se coucher) : me acuesto, te acuestas, se acuesta, nos acostamos, os acostáis, se acuestan.	oui	
+2	Vosotros ___ (acostarse)	os acostáis	se acostáis / te acuestas / se acuestan	acostarse (se coucher) : me acuesto, te acuestas, se acuesta, nos acostamos, os acostáis, se acuestan.	oui	
+2	Ellos ___ (acostarse)	se acuestan	me acuestan / se acuesta / te acuestas	acostarse (se coucher) : me acuesto, te acuestas, se acuesta, nos acostamos, os acostáis, se acuestan.	oui	
+2	Yo ___ (despertarse)	me despierto	te despierto / os despertáis / te despiertas	despertarse (se réveiller) : me despierto, te despiertas, se despierta, nos despertamos, os despertáis, se despiertan.	oui	
+2	Tú ___ (despertarse)	te despiertas	se despiertas / me despierto / nos despertamos	despertarse (se réveiller) : me despierto, te despiertas, se despierta, nos despertamos, os despertáis, se despiertan.	oui	
+2	Él ___ (despertarse)	se despierta	nos despierta / os despertáis / nos despertamos	despertarse (se réveiller) : me despierto, te despiertas, se despierta, nos despertamos, os despertáis, se despiertan.	oui	
+2	Nosotros ___ (despertarse)	nos despertamos	os despertamos / se despierta / me despierto	despertarse (se réveiller) : me despierto, te despiertas, se despierta, nos despertamos, os despertáis, se despiertan.	oui	
+2	Vosotros ___ (despertarse)	os despertáis	se despertáis / me despierto / nos despertamos	despertarse (se réveiller) : me despierto, te despiertas, se despierta, nos despertamos, os despertáis, se despiertan.	oui	
+2	Ellos ___ (despertarse)	se despiertan	me despiertan / se despierta / nos despertamos	despertarse (se réveiller) : me despierto, te despiertas, se despierta, nos despertamos, os despertáis, se despiertan.	oui	
+2	Yo ___ (vestirse)	me visto	te visto / se visten / te vistes	vestirse (s'habiller) : me visto, te vistes, se viste, nos vestimos, os vestís, se visten.	oui	
+2	Tú ___ (vestirse)	te vistes	se vistes / se viste / me visto	vestirse (s'habiller) : me visto, te vistes, se viste, nos vestimos, os vestís, se visten.	oui	
+2	Él ___ (vestirse)	se viste	nos viste / nos vestimos / os vestís	vestirse (s'habiller) : me visto, te vistes, se viste, nos vestimos, os vestís, se visten.	oui	
+2	Nosotros ___ (vestirse)	nos vestimos	os vestimos / os vestís / te vistes	vestirse (s'habiller) : me visto, te vistes, se viste, nos vestimos, os vestís, se visten.	oui	
+2	Vosotros ___ (vestirse)	os vestís	se vestís / se visten / me visto	vestirse (s'habiller) : me visto, te vistes, se viste, nos vestimos, os vestís, se visten.	oui	
+2	Ellos ___ (vestirse)	se visten	me visten / se viste / nos vestimos	vestirse (s'habiller) : me visto, te vistes, se viste, nos vestimos, os vestís, se visten.	oui	
+2	Yo ___ (sentarse)	me siento	te siento / os sentáis / se sientan	sentarse (s'asseoir) : me siento, te sientas, se sienta, nos sentamos, os sentáis, se sientan.	oui	
+2	Tú ___ (sentarse)	te sientas	se sientas / se sientan / me siento	sentarse (s'asseoir) : me siento, te sientas, se sienta, nos sentamos, os sentáis, se sientan.	oui	
+2	Él ___ (sentarse)	se sienta	nos sienta / os sentáis / me siento	sentarse (s'asseoir) : me siento, te sientas, se sienta, nos sentamos, os sentáis, se sientan.	oui	
+2	Nosotros ___ (sentarse)	nos sentamos	os sentamos / me siento / se sientan	sentarse (s'asseoir) : me siento, te sientas, se sienta, nos sentamos, os sentáis, se sientan.	oui	
+2	Vosotros ___ (sentarse)	os sentáis	se sentáis / me siento / nos sentamos	sentarse (s'asseoir) : me siento, te sientas, se sienta, nos sentamos, os sentáis, se sientan.	oui	
+2	Ellos ___ (sentarse)	se sientan	me sientan / nos sentamos / me siento	sentarse (s'asseoir) : me siento, te sientas, se sienta, nos sentamos, os sentáis, se sientan.	oui	
+1	¿Cuál es el infinitivo de « hablas » ?	hablar	empezar / entender / cantar	hablar : parler.	oui	
+1	¿Cuál es el infinitivo de « cantas » ?	cantar	saber / beber / preguntar	cantar : chanter.	oui	
+1	¿Cuál es el infinitivo de « bailas » ?	bailar	aprender / hacer / escribir	bailar : danser.	oui	
+1	¿Cuál es el infinitivo de « estudias » ?	estudiar	necesitar / preferir / pensar	estudiar : étudier.	oui	
+1	¿Cuál es el infinitivo de « trabajas » ?	trabajar	vender / vestir / estar	trabajar : travailler.	oui	
+1	¿Cuál es el infinitivo de « escuchas » ?	escuchar	visitar / recibir / saber	escuchar : écouter.	oui	
+1	¿Cuál es el infinitivo de « miras » ?	mirar	responder / repetir / volver	mirar : regarder.	oui	
+1	¿Cuál es el infinitivo de « compras » ?	comprar	cocinar / bailar / merendar	comprar : acheter.	oui	
+1	¿Cuál es el infinitivo de « cocinas » ?	cocinar	contar / encontrar / poder	cocinar : cuisiner.	oui	
+1	¿Cuál es el infinitivo de « dibujas » ?	dibujar	desayunar / decir / responder	dibujar : dessiner.	oui	
+1	¿Cuál es el infinitivo de « nadas » ?	nadar	merendar / responder / estudiar	nadar : nager.	oui	
+1	¿Cuál es el infinitivo de « viajas » ?	viajar	decir / compartir / vivir	viajar : voyager.	oui	
+1	¿Cuál es el infinitivo de « llegas » ?	llegar	escribir / cocinar / entender	llegar : arriver.	oui	
+1	¿Cuál es el infinitivo de « llevas » ?	llevar	correr / venir / recordar	llevar : porter.	oui	
+1	¿Cuál es el infinitivo de « tomas » ?	tomar	escribir / comprender / comprar	tomar : prendre.	oui	
+1	¿Cuál es el infinitivo de « desayunas » ?	desayunar	recordar / sentir / conocer	desayunar : petit-déjeuner.	oui	
+1	¿Cuál es el infinitivo de « cenas » ?	cenar	usar / visitar / comer	cenar : dîner.	oui	
+1	¿Cuál es el infinitivo de « ayudas » ?	ayudar	vender / aprender / hablar	ayudar : aider.	oui	
+1	¿Cuál es el infinitivo de « preguntas » ?	preguntar	correr / conocer / descansar	preguntar : demander.	oui	
+1	¿Cuál es el infinitivo de « contestas » ?	contestar	volar / salir / usar	contestar : répondre.	oui	
+1	¿Cuál es el infinitivo de « necesitas » ?	necesitar	cantar / viajar / merendar	necesitar : avoir besoin.	oui	
+1	¿Cuál es el infinitivo de « usas » ?	usar	cenar / poder / traer	usar : utiliser.	oui	
+1	¿Cuál es el infinitivo de « visitas » ?	visitar	repetir / mirar / comprar	visitar : visiter.	oui	
+1	¿Cuál es el infinitivo de « descansas » ?	descansar	ayudar / vestir / llevar	descansar : se reposer.	oui	
+1	¿Cuál es el infinitivo de « comes » ?	comer	volar / entender / estar	comer : manger.	oui	
+1	¿Cuál es el infinitivo de « bebes » ?	beber	preguntar / perder / desayunar	beber : boire.	oui	
+1	¿Cuál es el infinitivo de « aprendes » ?	aprender	preferir / comer / compartir	aprender : apprendre.	oui	
+1	¿Cuál es el infinitivo de « comprendes » ?	comprender	llevar / compartir / comprar	comprender : comprendre.	oui	
+1	¿Cuál es el infinitivo de « lees » ?	leer	estar / beber / perder	leer : lire.	oui	
+1	¿Cuál es el infinitivo de « corres » ?	correr	sentir / merendar / venir	correr : courir.	oui	
+1	¿Cuál es el infinitivo de « vendes » ?	vender	conocer / volver / necesitar	vender : vendre.	oui	
+1	¿Cuál es el infinitivo de « crees » ?	creer	correr / estar / preguntar	creer : croire.	oui	
+1	¿Cuál es el infinitivo de « respondes » ?	responder	hacer / escribir / tener	responder : répondre.	oui	
+1	¿Cuál es el infinitivo de « vives » ?	vivir	almorzar / cerrar / subir	vivir : vivre.	oui	
+1	¿Cuál es el infinitivo de « escribes » ?	escribir	ir / vender / salir	escribir : écrire.	oui	
+1	¿Cuál es el infinitivo de « abres » ?	abrir	merendar / venir / recordar	abrir : ouvrir.	oui	
+1	¿Cuál es el infinitivo de « subes » ?	subir	sentir / tener / ver	subir : monter.	oui	
+1	¿Cuál es el infinitivo de « recibes » ?	recibir	estudiar / escuchar / vender	recibir : recevoir.	oui	
+1	¿Cuál es el infinitivo de « compartes » ?	compartir	creer / venir / ser	compartir : partager.	oui	
+2	¿Cuál es el infinitivo de « piensas » ?	pensar	leer / vestir / comer	pensar : penser.	oui	
+2	¿Cuál es el infinitivo de « empiezas » ?	empezar	viajar / abrir / creer	empezar : commencer.	oui	
+2	¿Cuál es el infinitivo de « cierras » ?	cerrar	jugar / dar / empezar	cerrar : fermer.	oui	
+2	¿Cuál es el infinitivo de « entiendes » ?	entender	encontrar / compartir / mirar	entender : comprendre.	oui	
+2	¿Cuál es el infinitivo de « quieres » ?	querer	tener / empezar / visitar	querer : vouloir.	oui	
+2	¿Cuál es el infinitivo de « pierdes » ?	perder	llegar / saber / cocinar	perder : perdre.	oui	
+2	¿Cuál es el infinitivo de « prefieres » ?	preferir	dibujar / saber / correr	preferir : préférer.	oui	
+2	¿Cuál es el infinitivo de « sientes » ?	sentir	escuchar / encontrar / llevar	sentir : sentir.	oui	
+2	¿Cuál es el infinitivo de « meriendas » ?	merendar	llegar / dar / beber	merendar : goûter.	oui	
+2	¿Cuál es el infinitivo de « puedes » ?	poder	preferir / vender / dormir	poder : pouvoir.	oui	
+2	¿Cuál es el infinitivo de « duermes » ?	dormir	abrir / vivir / mirar	dormir : dormir.	oui	
+2	¿Cuál es el infinitivo de « cuentas » ?	contar	decir / ir / hacer	contar : compter, raconter.	oui	
+2	¿Cuál es el infinitivo de « vuelves » ?	volver	recibir / tener / trabajar	volver : revenir.	oui	
+2	¿Cuál es el infinitivo de « encuentras » ?	encontrar	dar / pensar / estudiar	encontrar : trouver.	oui	
+2	¿Cuál es el infinitivo de « almuerzas » ?	almorzar	conocer / dibujar / aprender	almorzar : déjeuner.	oui	
+2	¿Cuál es el infinitivo de « recuerdas » ?	recordar	desayunar / repetir / tener	recordar : se souvenir.	oui	
+2	¿Cuál es el infinitivo de « vuelas » ?	volar	venir / estudiar / entender	volar : voler.	oui	
+2	¿Cuál es el infinitivo de « juegas » ?	jugar	comprender / dormir / visitar	jugar : jouer.	oui	
+2	¿Cuál es el infinitivo de « pides » ?	pedir	cantar / cerrar / conocer	pedir : demander (quelque chose).	oui	
+2	¿Cuál es el infinitivo de « repites » ?	repetir	llegar / comer / pensar	repetir : répéter.	oui	
+2	¿Cuál es el infinitivo de « vistes » ?	vestir	cantar / ver / ir	vestir : habiller.	oui	
+2	¿Cuál es el infinitivo de « sirves » ?	servir	almorzar / correr / abrir	servir : servir.	oui	
+2	¿Cuál es el infinitivo de « eres » ?	ser	compartir / dar / repetir	ser : être.	oui	
+2	¿Cuál es el infinitivo de « estás » ?	estar	compartir / creer / ayudar	estar : être (lieu, état).	oui	
+2	¿Cuál es el infinitivo de « vas » ?	ir	aprender / querer / almorzar	ir : aller.	oui	
+2	¿Cuál es el infinitivo de « tienes » ?	tener	ayudar / contar / visitar	tener : avoir.	oui	
+3	¿Cuál es el infinitivo de « vienes » ?	venir	subir / dormir / viajar	venir : venir.	oui	
+2	¿Cuál es el infinitivo de « haces » ?	hacer	comprar / sentir / jugar	hacer : faire.	oui	
+3	¿Cuál es el infinitivo de « pones » ?	poner	tener / preferir / almorzar	poner : mettre.	oui	
+3	¿Cuál es el infinitivo de « sales » ?	salir	oír / ser / comprender	salir : sortir.	oui	
+3	¿Cuál es el infinitivo de « traes » ?	traer	subir / oír / mirar	traer : apporter.	oui	
+3	¿Cuál es el infinitivo de « dices » ?	decir	usar / beber / trabajar	decir : dire.	oui	
+3	¿Cuál es el infinitivo de « oyes » ?	oír	preferir / recordar / trabajar	oír : entendre.	oui	
+3	¿Cuál es el infinitivo de « ves » ?	ver	contar / repetir / compartir	ver : voir.	oui	
+3	¿Cuál es el infinitivo de « das » ?	dar	escuchar / correr / comer	dar : donner.	oui	
+3	¿Cuál es el infinitivo de « sabes » ?	saber	querer / estudiar / recibir	saber : savoir.	oui	
+3	¿Cuál es el infinitivo de « conoces » ?	conocer	salir / compartir / subir	conocer : connaître.	oui	
+2	Estoy ___ (hablar)	hablando	hablendo / hablyendo / hablarndo	Gérondif de hablar : hablando.	oui	
+2	Estoy ___ (cantar)	cantando	cantiendo / cantendo / cantarndo	Gérondif de cantar : cantando.	oui	
+2	Estoy ___ (bailar)	bailando	bailarndo / bailendo / bailyendo	Gérondif de bailar : bailando.	oui	
+2	Estoy ___ (estudiar)	estudiando	estudiado / estudiarndo / estudiiendo	Gérondif de estudiar : estudiando.	oui	
+2	Estoy ___ (trabajar)	trabajando	trabajado / trabajendo / trabajyendo	Gérondif de trabajar : trabajando.	oui	
+2	Estoy ___ (escuchar)	escuchando	escuchendo / escuchyendo / escuchiendo	Gérondif de escuchar : escuchando.	oui	
+2	Estoy ___ (mirar)	mirando	mirendo / miryendo / miriendo	Gérondif de mirar : mirando.	oui	
+2	Estoy ___ (comprar)	comprando	comprarndo / comprendo / comprado	Gérondif de comprar : comprando.	oui	
+2	Estoy ___ (cocinar)	cocinando	cociniendo / cocinado / cocinyendo	Gérondif de cocinar : cocinando.	oui	
+2	Estoy ___ (dibujar)	dibujando	dibujendo / dibujarndo / dibujyendo	Gérondif de dibujar : dibujando.	oui	
+2	Estoy ___ (nadar)	nadando	nadyendo / nadarndo / nadado	Gérondif de nadar : nadando.	oui	
+2	Estoy ___ (viajar)	viajando	viajyendo / viajado / viajendo	Gérondif de viajar : viajando.	oui	
+2	Estoy ___ (llegar)	llegando	llegendo / llegarndo / llegyendo	Gérondif de llegar : llegando.	oui	
+2	Estoy ___ (llevar)	llevando	lleviendo / llevarndo / llevado	Gérondif de llevar : llevando.	oui	
+2	Estoy ___ (tomar)	tomando	tomado / tomendo / tomyendo	Gérondif de tomar : tomando.	oui	
+2	Estoy ___ (desayunar)	desayunando	desayuniendo / desayunarndo / desayunendo	Gérondif de desayunar : desayunando.	oui	
+2	Estoy ___ (cenar)	cenando	cenyendo / cenendo / cenado	Gérondif de cenar : cenando.	oui	
+2	Estoy ___ (ayudar)	ayudando	ayudendo / ayudiendo / ayudyendo	Gérondif de ayudar : ayudando.	oui	
+2	Estoy ___ (preguntar)	preguntando	preguntyendo / preguntado / preguntiendo	Gérondif de preguntar : preguntando.	oui	
+2	Estoy ___ (contestar)	contestando	contestarndo / contestiendo / contestendo	Gérondif de contestar : contestando.	oui	
+2	Estoy ___ (necesitar)	necesitando	necesitado / necesitendo / necesityendo	Gérondif de necesitar : necesitando.	oui	
+2	Estoy ___ (usar)	usando	usiendo / usendo / usarndo	Gérondif de usar : usando.	oui	
+2	Estoy ___ (visitar)	visitando	visityendo / visitado / visitiendo	Gérondif de visitar : visitando.	oui	
+2	Estoy ___ (descansar)	descansando	descansado / descansyendo / descansendo	Gérondif de descansar : descansando.	oui	
+3	Estoy ___ (dormir)	durmiendo	dormendo / dormiendo / dormando	Gérondif de dormir : durmiendo.	oui	
+3	Estoy ___ (leer)	leyendo	leiendo / leendo / leado	Gérondif de leer : leyendo.	oui	
+3	Estoy ___ (pedir)	pidiendo	pediendo / pedyendo / pedirndo	Gérondif de pedir : pidiendo.	oui	
+2	Estoy ___ (hacer)	haciendo	hacendo / hacado / hacerndo	Gérondif de hacer : haciendo.	oui	
+2	Estoy ___ (poner)	poniendo	ponendo / ponado / ponerndo	Gérondif de poner : poniendo.	oui	
+3	Estoy ___ (decir)	diciendo	decendo / decando / decyendo	Gérondif de decir : diciendo.	oui	

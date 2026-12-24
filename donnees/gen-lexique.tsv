@@ -1,0 +1,1152 @@
+niveau	question	bonne_reponse	pieges	explication	actif	texte
+1	¿Qué significa « hola » ?	salut	de rien / enchanté / le prénom	hola : salut. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « salut » en espagnol ? (saluer, se présenter)	hola	la dirección / adiós / el apellido	salut : hola.	oui	
+1	¿Qué significa « adiós » ?	au revoir	l'anniversaire / s'il te plaît / pardon	adiós : au revoir. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « au revoir » en espagnol ? (saluer, se présenter)	adiós	buenos días / hasta mañana / la dirección	au revoir : adiós.	oui	
+1	¿Qué significa « buenos días » ?	bonjour (le matin)	enchanté / l'âge / le nom de famille	buenos días : bonjour (le matin). Thème : saluer, se présenter.	oui	
+2	Comment dit-on « bonjour (le matin) » en espagnol ? (saluer, se présenter)	buenos días	por favor / el nombre / de nada	bonjour (le matin) : buenos días.	oui	
+1	¿Qué significa « buenas tardes » ?	bonjour (l'après-midi)	bonne nuit / s'il te plaît / salut	buenas tardes : bonjour (l'après-midi). Thème : saluer, se présenter.	oui	
+2	Comment dit-on « bonjour (l'après-midi) » en espagnol ? (saluer, se présenter)	buenas tardes	gracias / el apellido / hasta luego	bonjour (l'après-midi) : buenas tardes.	oui	
+1	¿Qué significa « buenas noches » ?	bonne nuit	à demain / le prénom / bonjour (le matin)	buenas noches : bonne nuit. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « bonne nuit » en espagnol ? (saluer, se présenter)	buenas noches	buenos días / hasta luego / lo siento	bonne nuit : buenas noches.	oui	
+1	¿Qué significa « hasta luego » ?	à tout à l'heure	l'anniversaire / bonne nuit / bonjour (le matin)	hasta luego : à tout à l'heure. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « à tout à l'heure » en espagnol ? (saluer, se présenter)	hasta luego	hola / la dirección / buenas tardes	à tout à l'heure : hasta luego.	oui	
+1	¿Qué significa « hasta mañana » ?	à demain	merci / à tout à l'heure / le nom de famille	hasta mañana : à demain. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « à demain » en espagnol ? (saluer, se présenter)	hasta mañana	hasta luego / lo siento / la dirección	à demain : hasta mañana.	oui	
+1	¿Qué significa « gracias » ?	merci	à demain / l'adresse / bonjour (le matin)	gracias : merci. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « merci » en espagnol ? (saluer, se présenter)	gracias	hasta mañana / el nombre / buenas noches	merci : gracias.	oui	
+1	¿Qué significa « por favor » ?	s'il te plaît	salut / enchanté / à demain	por favor : s'il te plaît. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « s'il te plaît » en espagnol ? (saluer, se présenter)	por favor	hasta luego / buenas noches / la edad	s'il te plaît : por favor.	oui	
+1	¿Qué significa « de nada » ?	de rien	bonjour (le matin) / pardon / bonne nuit	de nada : de rien. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « de rien » en espagnol ? (saluer, se présenter)	de nada	hola / perdón / adiós	de rien : de nada.	oui	
+1	¿Qué significa « lo siento » ?	je suis désolé	de rien / enchanté / le nom de famille	lo siento : je suis désolé. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « je suis désolé » en espagnol ? (saluer, se présenter)	lo siento	de nada / la edad / encantado	je suis désolé : lo siento.	oui	
+1	¿Qué significa « perdón » ?	pardon	je suis désolé / à tout à l'heure / merci	perdón : pardon. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « pardon » en espagnol ? (saluer, se présenter)	perdón	la edad / hasta luego / hola	pardon : perdón.	oui	
+1	¿Qué significa « encantado » ?	enchanté	s'il te plaît / salut / pardon	encantado : enchanté. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « enchanté » en espagnol ? (saluer, se présenter)	encantado	perdón / el nombre / hola	enchanté : encantado.	oui	
+1	¿Qué significa « el nombre » ?	le prénom	le nom de famille / pardon / à demain	el nombre : le prénom. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « le prénom » en espagnol ? (saluer, se présenter)	el nombre	hola / el cumpleaños / la dirección	le prénom : el nombre.	oui	
+1	¿Qué significa « el apellido » ?	le nom de famille	à tout à l'heure / à demain / au revoir	el apellido : le nom de famille. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « le nom de famille » en espagnol ? (saluer, se présenter)	el apellido	gracias / el cumpleaños / hasta luego	le nom de famille : el apellido.	oui	
+1	¿Qué significa « el cumpleaños » ?	l'anniversaire	l'adresse / pardon / le nom de famille	el cumpleaños : l'anniversaire. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « l'anniversaire » en espagnol ? (saluer, se présenter)	el cumpleaños	la dirección / por favor / encantado	l'anniversaire : el cumpleaños.	oui	
+1	¿Qué significa « la edad » ?	l'âge	le nom de famille / bonjour (l'après-midi) / de rien	la edad : l'âge. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « l'âge » en espagnol ? (saluer, se présenter)	la edad	perdón / de nada / hola	l'âge : la edad.	oui	
+1	¿Qué significa « la dirección » ?	l'adresse	le prénom / bonjour (le matin) / bonjour (l'après-midi)	la dirección : l'adresse. Thème : saluer, se présenter.	oui	
+2	Comment dit-on « l'adresse » en espagnol ? (saluer, se présenter)	la dirección	lo siento / perdón / el apellido	l'adresse : la dirección.	oui	
+2	Busca el intruso: buenas noches, lo siento, por favor, los guantes	los guantes	buenas noches / lo siento / por favor	Les trois autres : saluer, se présenter.	oui	
+2	Busca el intruso: los calcetines, hasta luego, buenas noches, buenos días	los calcetines	hasta luego / buenos días / buenas noches	Les trois autres : saluer, se présenter.	oui	
+2	Busca el intruso: adiós, encantado, el abrigo, la dirección	el abrigo	la dirección / encantado / adiós	Les trois autres : saluer, se présenter.	oui	
+2	Busca el intruso: la edad, buenas noches, el sombrero, adiós	el sombrero	buenas noches / adiós / la edad	Les trois autres : saluer, se présenter.	oui	
+2	Busca el intruso: hasta luego, el nombre, las sandalias, buenas tardes	las sandalias	el nombre / buenas tardes / hasta luego	Les trois autres : saluer, se présenter.	oui	
+2	Busca el intruso: buenas noches, el apellido, las gafas, de nada	las gafas	de nada / buenas noches / el apellido	Les trois autres : saluer, se présenter.	oui	
+1	¿Qué significa « el padre » ?	le père	la cousine / les parents / la fille (de ses parents)	el padre : le père. Thème : la famille.	oui	
+2	Comment dit-on « le père » en espagnol ? (la famille)	el padre	el primo / los padres / la abuela	le père : el padre.	oui	
+1	¿Qué significa « la madre » ?	la mère	la fille (de ses parents) / le fils / la grand-mère	la madre : la mère. Thème : la famille.	oui	
+2	Comment dit-on « la mère » en espagnol ? (la famille)	la madre	el abuelo / los padres / el marido	la mère : la madre.	oui	
+1	¿Qué significa « el hermano » ?	le frère	la cousine / le grand-père / la mère	el hermano : le frère. Thème : la famille.	oui	
+2	Comment dit-on « le frère » en espagnol ? (la famille)	el hermano	los padres / la tía / el bebé	le frère : el hermano.	oui	
+1	¿Qué significa « la hermana » ?	la sœur	le bébé / le petit-fils / la mère	la hermana : la sœur. Thème : la famille.	oui	
+2	Comment dit-on « la sœur » en espagnol ? (la famille)	la hermana	el nieto / la madre / el sobrino	la sœur : la hermana.	oui	
+1	¿Qué significa « el hijo » ?	le fils	le cousin / le petit-fils / la tante	el hijo : le fils. Thème : la famille.	oui	
+2	Comment dit-on « le fils » en espagnol ? (la famille)	el hijo	la tía / los padres / la hija	le fils : el hijo.	oui	
+1	¿Qué significa « la hija » ?	la fille (de ses parents)	le cousin / la cousine / les parents	la hija : la fille (de ses parents). Thème : la famille.	oui	
+2	Comment dit-on « la fille (de ses parents) » en espagnol ? (la famille)	la hija	el abuelo / el padre / el tío	la fille (de ses parents) : la hija.	oui	
+1	¿Qué significa « el abuelo » ?	le grand-père	la tante / la cousine / les parents	el abuelo : le grand-père. Thème : la famille.	oui	
+2	Comment dit-on « le grand-père » en espagnol ? (la famille)	el abuelo	la tía / la mujer / el hijo	le grand-père : el abuelo.	oui	
+1	¿Qué significa « la abuela » ?	la grand-mère	le bébé / le petit-fils / la fille (de ses parents)	la abuela : la grand-mère. Thème : la famille.	oui	
+2	Comment dit-on « la grand-mère » en espagnol ? (la famille)	la abuela	la tía / el nieto / los padres	la grand-mère : la abuela.	oui	
+1	¿Qué significa « el tío » ?	l'oncle	le mari / le petit-fils / la femme	el tío : l'oncle. Thème : la famille.	oui	
+2	Comment dit-on « l'oncle » en espagnol ? (la famille)	el tío	la hija / la mujer / el bebé	l'oncle : el tío.	oui	
+1	¿Qué significa « la tía » ?	la tante	la cousine / le fils / l'oncle	la tía : la tante. Thème : la famille.	oui	
+2	Comment dit-on « la tante » en espagnol ? (la famille)	la tía	la hija / el abuelo / el marido	la tante : la tía.	oui	
+1	¿Qué significa « el primo » ?	le cousin	le petit-fils / les parents / le fils	el primo : le cousin. Thème : la famille.	oui	
+2	Comment dit-on « le cousin » en espagnol ? (la famille)	el primo	el hermano / el marido / el bebé	le cousin : el primo.	oui	
+1	¿Qué significa « la prima » ?	la cousine	le bébé / le mari / le fils	la prima : la cousine. Thème : la famille.	oui	
+2	Comment dit-on « la cousine » en espagnol ? (la famille)	la prima	el tío / el padre / la hermana	la cousine : la prima.	oui	
+1	¿Qué significa « el nieto » ?	le petit-fils	la fille (de ses parents) / la femme / la tante	el nieto : le petit-fils. Thème : la famille.	oui	
+2	Comment dit-on « le petit-fils » en espagnol ? (la famille)	el nieto	la hija / la abuela / el sobrino	le petit-fils : el nieto.	oui	
+1	¿Qué significa « el sobrino » ?	le neveu	la fille (de ses parents) / la mère / la grand-mère	el sobrino : le neveu. Thème : la famille.	oui	
+2	Comment dit-on « le neveu » en espagnol ? (la famille)	el sobrino	la abuela / la hija / el padre	le neveu : el sobrino.	oui	
+1	¿Qué significa « el marido » ?	le mari	le fils / la sœur / la fille (de ses parents)	el marido : le mari. Thème : la famille.	oui	
+2	Comment dit-on « le mari » en espagnol ? (la famille)	el marido	la hija / los padres / la hermana	le mari : el marido.	oui	
+1	¿Qué significa « la mujer » ?	la femme	la mère / le neveu / la grand-mère	la mujer : la femme. Thème : la famille.	oui	
+2	Comment dit-on « la femme » en espagnol ? (la famille)	la mujer	la prima / el nieto / el primo	la femme : la mujer.	oui	
+1	¿Qué significa « los padres » ?	les parents	le frère / le grand-père / la sœur	los padres : les parents. Thème : la famille.	oui	
+2	Comment dit-on « les parents » en espagnol ? (la famille)	los padres	la prima / el padre / la hija	les parents : los padres.	oui	
+1	¿Qué significa « el bebé » ?	le bébé	le petit-fils / l'oncle / le neveu	el bebé : le bébé. Thème : la famille.	oui	
+2	Comment dit-on « le bébé » en espagnol ? (la famille)	el bebé	el sobrino / la hermana / la prima	le bébé : el bebé.	oui	
+2	Busca el intruso: la madre, el bebé, la prima, los guantes	los guantes	el bebé / la prima / la madre	Les trois autres : la famille.	oui	
+2	Busca el intruso: las sandalias, el hijo, la prima, la tía	las sandalias	la tía / la prima / el hijo	Les trois autres : la famille.	oui	
+2	Busca el intruso: el bañador, el hijo, el nieto, la hija	el bañador	el hijo / la hija / el nieto	Les trois autres : la famille.	oui	
+2	Busca el intruso: el nieto, los pantalones, la prima, el padre	los pantalones	la prima / el padre / el nieto	Les trois autres : la famille.	oui	
+2	Busca el intruso: el abrigo, el sobrino, los padres, el nieto	el abrigo	el nieto / el sobrino / los padres	Les trois autres : la famille.	oui	
+2	Busca el intruso: los calcetines, la hija, el tío, el nieto	los calcetines	el nieto / la hija / el tío	Les trois autres : la famille.	oui	
+1	¿Qué significa « el instituto » ?	le collège	le taille-crayon / la gomme / la feuille	el instituto : le collège. Thème : l'école.	oui	
+2	Comment dit-on « le collège » en espagnol ? (l'école)	el instituto	la goma / el compañero / la hoja	le collège : el instituto.	oui	
+1	¿Qué significa « la clase » ?	la classe	le collège / l'élève / la récréation	la clase : la classe. Thème : l'école.	oui	
+2	Comment dit-on « la classe » en espagnol ? (l'école)	la clase	la silla / el cuaderno / el bolígrafo	la classe : la clase.	oui	
+1	¿Qué significa « el aula » ?	la salle de classe	la gomme / la classe / la cantine, la salle à manger	el aula : la salle de classe. Thème : l'école.	oui	
+2	Comment dit-on « la salle de classe » en espagnol ? (l'école)	el aula	el compañero / la biblioteca / la regla	la salle de classe : el aula.	oui	
+1	¿Qué significa « el profesor » ?	le professeur	le collège / la feuille / le tableau	el profesor : le professeur. Thème : l'école.	oui	
+2	Comment dit-on « le professeur » en espagnol ? (l'école)	el profesor	la pizarra / el lápiz / el bolígrafo	le professeur : el profesor.	oui	
+1	¿Qué significa « el alumno » ?	l'élève	la feuille / la cantine, la salle à manger / la classe	el alumno : l'élève. Thème : l'école.	oui	
+2	Comment dit-on « l'élève » en espagnol ? (l'école)	el alumno	el bolígrafo / la hoja / el lápiz	l'élève : el alumno.	oui	
+1	¿Qué significa « el compañero » ?	le camarade	l'élève / le contrôle / la gomme	el compañero : le camarade. Thème : l'école.	oui	
+2	Comment dit-on « le camarade » en espagnol ? (l'école)	el compañero	la goma / la hoja / la silla	le camarade : el compañero.	oui	
+1	¿Qué significa « la mochila » ?	le sac à dos	la feuille / le livre / la table	la mochila : le sac à dos. Thème : l'école.	oui	
+2	Comment dit-on « le sac à dos » en espagnol ? (l'école)	la mochila	la silla / el examen / el profesor	le sac à dos : la mochila.	oui	
+1	¿Qué significa « el estuche » ?	la trousse	le collège / la note / l'élève	el estuche : la trousse. Thème : l'école.	oui	
+2	Comment dit-on « la trousse » en espagnol ? (l'école)	el estuche	la goma / la pizarra / los deberes	la trousse : el estuche.	oui	
+1	¿Qué significa « el bolígrafo » ?	le stylo	le taille-crayon / la chaise / la gomme	el bolígrafo : le stylo. Thème : l'école.	oui	
+2	Comment dit-on « le stylo » en espagnol ? (l'école)	el bolígrafo	el examen / el libro / el instituto	le stylo : el bolígrafo.	oui	
+1	¿Qué significa « el lápiz » ?	le crayon	le cahier / les ciseaux / la récréation	el lápiz : le crayon. Thème : l'école.	oui	
+2	Comment dit-on « le crayon » en espagnol ? (l'école)	el lápiz	el examen / la biblioteca / el rotulador	le crayon : el lápiz.	oui	
+1	¿Qué significa « la goma » ?	la gomme	l'élève / la classe / le collège	la goma : la gomme. Thème : l'école.	oui	
+2	Comment dit-on « la gomme » en espagnol ? (l'école)	la goma	el bolígrafo / la pizarra / el cuaderno	la gomme : la goma.	oui	
+1	¿Qué significa « el sacapuntas » ?	le taille-crayon	la récréation / le professeur / le tableau	el sacapuntas : le taille-crayon. Thème : l'école.	oui	
+2	Comment dit-on « le taille-crayon » en espagnol ? (l'école)	el sacapuntas	la mochila / el instituto / el pegamento	le taille-crayon : el sacapuntas.	oui	
+1	¿Qué significa « las tijeras » ?	les ciseaux	la note / la cantine, la salle à manger / la colle	las tijeras : les ciseaux. Thème : l'école.	oui	
+2	Comment dit-on « les ciseaux » en espagnol ? (l'école)	las tijeras	la silla / el rotulador / los deberes	les ciseaux : las tijeras.	oui	
+1	¿Qué significa « la regla » ?	la règle	les devoirs / la table / la feuille	la regla : la règle. Thème : l'école.	oui	
+2	Comment dit-on « la règle » en espagnol ? (l'école)	la regla	la biblioteca / las tijeras / la hoja	la règle : la regla.	oui	
+1	¿Qué significa « el pegamento » ?	la colle	les ciseaux / la récréation / le contrôle	el pegamento : la colle. Thème : l'école.	oui	
+2	Comment dit-on « la colle » en espagnol ? (l'école)	el pegamento	la mochila / el lápiz / el cuaderno	la colle : el pegamento.	oui	
+1	¿Qué significa « el cuaderno » ?	le cahier	la bibliothèque / la note / la salle de classe	el cuaderno : le cahier. Thème : l'école.	oui	
+2	Comment dit-on « le cahier » en espagnol ? (l'école)	el cuaderno	el lápiz / la biblioteca / el instituto	le cahier : el cuaderno.	oui	
+1	¿Qué significa « la hoja » ?	la feuille	les devoirs / la note / la règle	la hoja : la feuille. Thème : l'école.	oui	
+2	Comment dit-on « la feuille » en espagnol ? (l'école)	la hoja	el rotulador / el lápiz / la mesa	la feuille : la hoja.	oui	
+1	¿Qué significa « el libro » ?	le livre	la note / le cahier / le crayon	el libro : le livre. Thème : l'école.	oui	
+2	Comment dit-on « le livre » en espagnol ? (l'école)	el libro	el alumno / el compañero / el cuaderno	le livre : el libro.	oui	
+1	¿Qué significa « la pizarra » ?	le tableau	les devoirs / le livre / le cahier	la pizarra : le tableau. Thème : l'école.	oui	
+2	Comment dit-on « le tableau » en espagnol ? (l'école)	la pizarra	la goma / el libro / el alumno	le tableau : la pizarra.	oui	
+1	¿Qué significa « el rotulador » ?	le feutre	la règle / le tableau / le livre	el rotulador : le feutre. Thème : l'école.	oui	
+2	Comment dit-on « le feutre » en espagnol ? (l'école)	el rotulador	el comedor / la clase / el aula	le feutre : el rotulador.	oui	
+1	¿Qué significa « la silla » ?	la chaise	le contrôle / la trousse / le stylo	la silla : la chaise. Thème : l'école.	oui	
+2	Comment dit-on « la chaise » en espagnol ? (l'école)	la silla	la biblioteca / el aula / el comedor	la chaise : la silla.	oui	
+1	¿Qué significa « la mesa » ?	la table	la salle de classe / la récréation / le collège	la mesa : la table. Thème : l'école.	oui	
+2	Comment dit-on « la table » en espagnol ? (l'école)	la mesa	la goma / el examen / la regla	la table : la mesa.	oui	
+1	¿Qué significa « el recreo » ?	la récréation	la salle de classe / les ciseaux / les devoirs	el recreo : la récréation. Thème : l'école.	oui	
+2	Comment dit-on « la récréation » en espagnol ? (l'école)	el recreo	el cuaderno / la clase / el profesor	la récréation : el recreo.	oui	
+1	¿Qué significa « los deberes » ?	les devoirs	la bibliothèque / le professeur / la trousse	los deberes : les devoirs. Thème : l'école.	oui	
+2	Comment dit-on « les devoirs » en espagnol ? (l'école)	los deberes	el rotulador / la silla / la biblioteca	les devoirs : los deberes.	oui	
+1	¿Qué significa « el examen » ?	le contrôle	le professeur / la récréation / l'élève	el examen : le contrôle. Thème : l'école.	oui	
+2	Comment dit-on « le contrôle » en espagnol ? (l'école)	el examen	el lápiz / el recreo / el pegamento	le contrôle : el examen.	oui	
+1	¿Qué significa « la nota » ?	la note	l'élève / le camarade / le feutre	la nota : la note. Thème : l'école.	oui	
+2	Comment dit-on « la note » en espagnol ? (l'école)	la nota	el compañero / la regla / el comedor	la note : la nota.	oui	
+1	¿Qué significa « el comedor » ?	la cantine, la salle à manger	le camarade / la salle de classe / le feutre	el comedor : la cantine, la salle à manger. Thème : l'école.	oui	
+2	Comment dit-on « la cantine, la salle à manger » en espagnol ? (l'école)	el comedor	la mochila / la clase / el libro	la cantine, la salle à manger : el comedor.	oui	
+1	¿Qué significa « la biblioteca » ?	la bibliothèque	le professeur / la table / les ciseaux	la biblioteca : la bibliothèque. Thème : l'école.	oui	
+2	Comment dit-on « la bibliothèque » en espagnol ? (l'école)	la biblioteca	los deberes / el aula / el bolígrafo	la bibliothèque : la biblioteca.	oui	
+2	Busca el intruso: la pizarra, la clase, las botas, el profesor	las botas	la clase / la pizarra / el profesor	Les trois autres : l'école.	oui	
+2	Busca el intruso: el sombrero, la mesa, el rotulador, la goma	el sombrero	la goma / la mesa / el rotulador	Les trois autres : l'école.	oui	
+2	Busca el intruso: el lápiz, los vaqueros, el alumno, el recreo	los vaqueros	el alumno / el recreo / el lápiz	Les trois autres : l'école.	oui	
+2	Busca el intruso: el estuche, la chaqueta, el aula, el libro	la chaqueta	el aula / el libro / el estuche	Les trois autres : l'école.	oui	
+2	Busca el intruso: el sacapuntas, la biblioteca, el pegamento, las botas	las botas	la biblioteca / el sacapuntas / el pegamento	Les trois autres : l'école.	oui	
+2	Busca el intruso: el aula, la camisa, la pizarra, la mesa	la camisa	el aula / la pizarra / la mesa	Les trois autres : l'école.	oui	
+1	¿Qué significa « las matemáticas » ?	les mathématiques	le dessin / le sport à l'école / la langue (matière)	las matemáticas : les mathématiques. Thème : les matières.	oui	
+2	Comment dit-on « les mathématiques » en espagnol ? (les matières)	las matemáticas	la música / la geografía / el dibujo	les mathématiques : las matemáticas.	oui	
+1	¿Qué significa « la historia » ?	l'histoire	la technologie / les mathématiques / l'anglais	la historia : l'histoire. Thème : les matières.	oui	
+2	Comment dit-on « l'histoire » en espagnol ? (les matières)	la historia	el dibujo / las matemáticas / la tecnología	l'histoire : la historia.	oui	
+1	¿Qué significa « la geografía » ?	la géographie	les sciences / le dessin / la musique	la geografía : la géographie. Thème : les matières.	oui	
+2	Comment dit-on « la géographie » en espagnol ? (les matières)	la geografía	la lengua / la historia / las matemáticas	la géographie : la geografía.	oui	
+1	¿Qué significa « las ciencias » ?	les sciences	le sport à l'école / la langue (matière) / l'histoire	las ciencias : les sciences. Thème : les matières.	oui	
+2	Comment dit-on « les sciences » en espagnol ? (les matières)	las ciencias	el dibujo / la música / la tecnología	les sciences : las ciencias.	oui	
+1	¿Qué significa « la lengua » ?	la langue (matière)	les sciences / l'anglais / la géographie	la lengua : la langue (matière). Thème : les matières.	oui	
+2	Comment dit-on « la langue (matière) » en espagnol ? (les matières)	la lengua	la música / el dibujo / las ciencias	la langue (matière) : la lengua.	oui	
+1	¿Qué significa « el inglés » ?	l'anglais	la géographie / la musique / le sport à l'école	el inglés : l'anglais. Thème : les matières.	oui	
+2	Comment dit-on « l'anglais » en espagnol ? (les matières)	el inglés	la lengua / el dibujo / la educación física	l'anglais : el inglés.	oui	
+1	¿Qué significa « la música » ?	la musique	l'anglais / les mathématiques / la langue (matière)	la música : la musique. Thème : les matières.	oui	
+2	Comment dit-on « la musique » en espagnol ? (les matières)	la música	las ciencias / la geografía / la tecnología	la musique : la música.	oui	
+1	¿Qué significa « el dibujo » ?	le dessin	l'histoire / la technologie / les mathématiques	el dibujo : le dessin. Thème : les matières.	oui	
+2	Comment dit-on « le dessin » en espagnol ? (les matières)	el dibujo	las matemáticas / la geografía / la historia	le dessin : el dibujo.	oui	
+1	¿Qué significa « la educación física » ?	le sport à l'école	les sciences / les mathématiques / la technologie	la educación física : le sport à l'école. Thème : les matières.	oui	
+2	Comment dit-on « le sport à l'école » en espagnol ? (les matières)	la educación física	el dibujo / el inglés / las matemáticas	le sport à l'école : la educación física.	oui	
+1	¿Qué significa « la tecnología » ?	la technologie	la musique / le dessin / la géographie	la tecnología : la technologie. Thème : les matières.	oui	
+2	Comment dit-on « la technologie » en espagnol ? (les matières)	la tecnología	la música / el inglés / las ciencias	la technologie : la tecnología.	oui	
+2	Busca el intruso: la historia, el dibujo, los vaqueros, las ciencias	los vaqueros	el dibujo / la historia / las ciencias	Les trois autres : les matières.	oui	
+2	Busca el intruso: la lengua, el dibujo, la geografía, los pantalones	los pantalones	el dibujo / la geografía / la lengua	Les trois autres : les matières.	oui	
+2	Busca el intruso: la tecnología, el dibujo, las matemáticas, las zapatillas	las zapatillas	las matemáticas / el dibujo / la tecnología	Les trois autres : les matières.	oui	
+1	¿Qué significa « la casa » ?	la maison	l'horloge, la montre / la lampe / le miroir	la casa : la maison. Thème : la maison.	oui	
+2	Comment dit-on « la maison » en espagnol ? (la maison)	la casa	el cuarto de baño / el dormitorio / el reloj	la maison : la casa.	oui	
+1	¿Qué significa « el piso » ?	l'appartement	le toit / la fenêtre / la lampe	el piso : l'appartement. Thème : la maison.	oui	
+2	Comment dit-on « l'appartement » en espagnol ? (la maison)	el piso	el reloj / la escalera / el pasillo	l'appartement : el piso.	oui	
+1	¿Qué significa « la cocina » ?	la cuisine	l'appartement / le jardin / la télévision	la cocina : la cuisine. Thème : la maison.	oui	
+2	Comment dit-on « la cuisine » en espagnol ? (la maison)	la cocina	la casa / la ducha / la escalera	la cuisine : la cocina.	oui	
+1	¿Qué significa « el salón » ?	le salon	l'horloge, la montre / la cuisine / l'étagère	el salón : le salon. Thème : la maison.	oui	
+2	Comment dit-on « le salon » en espagnol ? (la maison)	el salón	el armario / la televisión / la cama	le salon : el salón.	oui	
+1	¿Qué significa « el dormitorio » ?	la chambre	l'horloge, la montre / la fenêtre / le couloir	el dormitorio : la chambre. Thème : la maison.	oui	
+2	Comment dit-on « la chambre » en espagnol ? (la maison)	el dormitorio	la lámpara / la cama / la ventana	la chambre : el dormitorio.	oui	
+1	¿Qué significa « el cuarto de baño » ?	la salle de bain	la cuisine / la télévision / la lampe	el cuarto de baño : la salle de bain. Thème : la maison.	oui	
+2	Comment dit-on « la salle de bain » en espagnol ? (la maison)	el cuarto de baño	el pasillo / la escalera / el reloj	la salle de bain : el cuarto de baño.	oui	
+1	¿Qué significa « el pasillo » ?	le couloir	le jardin / l'appartement / le tapis	el pasillo : le couloir. Thème : la maison.	oui	
+2	Comment dit-on « le couloir » en espagnol ? (la maison)	el pasillo	la estantería / el sofá / la puerta	le couloir : el pasillo.	oui	
+1	¿Qué significa « el jardín » ?	le jardin	la maison / la lampe / l'appartement	el jardín : le jardin. Thème : la maison.	oui	
+2	Comment dit-on « le jardin » en espagnol ? (la maison)	el jardín	la lámpara / el reloj / el sofá	le jardin : el jardín.	oui	
+1	¿Qué significa « la escalera » ?	l'escalier	la salle de bain / l'appartement / le four	la escalera : l'escalier. Thème : la maison.	oui	
+2	Comment dit-on « l'escalier » en espagnol ? (la maison)	la escalera	la nevera / la ducha / la cama	l'escalier : la escalera.	oui	
+1	¿Qué significa « la puerta » ?	la porte	le salon / la télévision / la cuisine	la puerta : la porte. Thème : la maison.	oui	
+2	Comment dit-on « la porte » en espagnol ? (la maison)	la puerta	el jardín / el espejo / la cocina	la porte : la puerta.	oui	
+1	¿Qué significa « la ventana » ?	la fenêtre	le miroir / l'appartement / l'horloge, la montre	la ventana : la fenêtre. Thème : la maison.	oui	
+2	Comment dit-on « la fenêtre » en espagnol ? (la maison)	la ventana	el jardín / la alfombra / el piso	la fenêtre : la ventana.	oui	
+1	¿Qué significa « el tejado » ?	le toit	le miroir / l'armoire / l'appartement	el tejado : le toit. Thème : la maison.	oui	
+2	Comment dit-on « le toit » en espagnol ? (la maison)	el tejado	el piso / la escalera / el sofá	le toit : el tejado.	oui	
+1	¿Qué significa « la cama » ?	le lit	la lampe / la porte / le tapis	la cama : le lit. Thème : la maison.	oui	
+2	Comment dit-on « le lit » en espagnol ? (la maison)	la cama	el piso / el pasillo / el cuarto de baño	le lit : la cama.	oui	
+1	¿Qué significa « el armario » ?	l'armoire	la télévision / le réfrigérateur / le tapis	el armario : l'armoire. Thème : la maison.	oui	
+2	Comment dit-on « l'armoire » en espagnol ? (la maison)	el armario	la cama / el pasillo / el horno	l'armoire : el armario.	oui	
+1	¿Qué significa « el sofá » ?	le canapé	le jardin / la cuisine / la fenêtre	el sofá : le canapé. Thème : la maison.	oui	
+2	Comment dit-on « le canapé » en espagnol ? (la maison)	el sofá	el salón / la cocina / el horno	le canapé : el sofá.	oui	
+1	¿Qué significa « la lámpara » ?	la lampe	la salle de bain / l'étagère / la cuisine	la lámpara : la lampe. Thème : la maison.	oui	
+2	Comment dit-on « la lampe » en espagnol ? (la maison)	la lámpara	el pasillo / la estantería / la casa	la lampe : la lámpara.	oui	
+1	¿Qué significa « el espejo » ?	le miroir	le canapé / le four / le toit	el espejo : le miroir. Thème : la maison.	oui	
+2	Comment dit-on « le miroir » en espagnol ? (la maison)	el espejo	la lámpara / el armario / la ducha	le miroir : el espejo.	oui	
+1	¿Qué significa « la nevera » ?	le réfrigérateur	le lit / le miroir / le tapis	la nevera : le réfrigérateur. Thème : la maison.	oui	
+2	Comment dit-on « le réfrigérateur » en espagnol ? (la maison)	la nevera	el dormitorio / la casa / la puerta	le réfrigérateur : la nevera.	oui	
+1	¿Qué significa « el horno » ?	le four	la télévision / le canapé / le jardin	el horno : le four. Thème : la maison.	oui	
+2	Comment dit-on « le four » en espagnol ? (la maison)	el horno	la nevera / el salón / el dormitorio	le four : el horno.	oui	
+1	¿Qué significa « la ducha » ?	la douche	la porte / la lampe / la cuisine	la ducha : la douche. Thème : la maison.	oui	
+2	Comment dit-on « la douche » en espagnol ? (la maison)	la ducha	la escalera / la cama / la ventana	la douche : la ducha.	oui	
+1	¿Qué significa « la estantería » ?	l'étagère	la chambre / le réfrigérateur / la cuisine	la estantería : l'étagère. Thème : la maison.	oui	
+2	Comment dit-on « l'étagère » en espagnol ? (la maison)	la estantería	la lámpara / el jardín / la televisión	l'étagère : la estantería.	oui	
+1	¿Qué significa « la alfombra » ?	le tapis	la cuisine / l'armoire / le four	la alfombra : le tapis. Thème : la maison.	oui	
+2	Comment dit-on « le tapis » en espagnol ? (la maison)	la alfombra	el reloj / el jardín / la escalera	le tapis : la alfombra.	oui	
+1	¿Qué significa « el reloj » ?	l'horloge, la montre	l'appartement / la lampe / la télévision	el reloj : l'horloge, la montre. Thème : la maison.	oui	
+2	Comment dit-on « l'horloge, la montre » en espagnol ? (la maison)	el reloj	el jardín / el piso / la televisión	l'horloge, la montre : el reloj.	oui	
+1	¿Qué significa « la televisión » ?	la télévision	le couloir / la porte / le toit	la televisión : la télévision. Thème : la maison.	oui	
+2	Comment dit-on « la télévision » en espagnol ? (la maison)	la televisión	el salón / la cocina / el armario	la télévision : la televisión.	oui	
+2	Busca el intruso: la nevera, la camiseta, la ventana, la cama	la camiseta	la ventana / la cama / la nevera	Les trois autres : la maison.	oui	
+2	Busca el intruso: el sofá, el reloj, el pijama, el dormitorio	el pijama	el sofá / el dormitorio / el reloj	Les trois autres : la maison.	oui	
+2	Busca el intruso: el salón, los guantes, la escalera, la cama	los guantes	la escalera / el salón / la cama	Les trois autres : la maison.	oui	
+2	Busca el intruso: la escalera, el dormitorio, el cuarto de baño, el sombrero	el sombrero	el cuarto de baño / el dormitorio / la escalera	Les trois autres : la maison.	oui	
+2	Busca el intruso: la nevera, la camiseta, la casa, la televisión	la camiseta	la nevera / la televisión / la casa	Les trois autres : la maison.	oui	
+2	Busca el intruso: la escalera, la ducha, la camiseta, el armario	la camiseta	el armario / la escalera / la ducha	Les trois autres : la maison.	oui	
+1	¿Qué significa « la camiseta » ?	le tee-shirt	les bottes / le manteau / les baskets	la camiseta : le tee-shirt. Thème : les vêtements.	oui	
+2	Comment dit-on « le tee-shirt » en espagnol ? (les vêtements)	la camiseta	las botas / la camisa / el vestido	le tee-shirt : la camiseta.	oui	
+1	¿Qué significa « la camisa » ?	la chemise	les lunettes / le pyjama / la robe	la camisa : la chemise. Thème : les vêtements.	oui	
+2	Comment dit-on « la chemise » en espagnol ? (les vêtements)	la camisa	los vaqueros / los calcetines / los guantes	la chemise : la camisa.	oui	
+1	¿Qué significa « el jersey » ?	le pull	le pyjama / la robe / la jupe	el jersey : le pull. Thème : les vêtements.	oui	
+2	Comment dit-on « le pull » en espagnol ? (les vêtements)	el jersey	el sombrero / la gorra / el pijama	le pull : el jersey.	oui	
+1	¿Qué significa « los pantalones » ?	le pantalon	le jean / les baskets / le pyjama	los pantalones : le pantalon. Thème : les vêtements.	oui	
+2	Comment dit-on « le pantalon » en espagnol ? (les vêtements)	los pantalones	el sombrero / la chaqueta / el chándal	le pantalon : los pantalones.	oui	
+1	¿Qué significa « los vaqueros » ?	le jean	le pyjama / la casquette / la robe	los vaqueros : le jean. Thème : les vêtements.	oui	
+2	Comment dit-on « le jean » en espagnol ? (les vêtements)	los vaqueros	el sombrero / la camisa / el vestido	le jean : los vaqueros.	oui	
+1	¿Qué significa « la falda » ?	la jupe	le maillot de bain / l'écharpe / le pyjama	la falda : la jupe. Thème : les vêtements.	oui	
+2	Comment dit-on « la jupe » en espagnol ? (les vêtements)	la falda	el pijama / la camiseta / los pantalones	la jupe : la falda.	oui	
+1	¿Qué significa « el vestido » ?	la robe	le jean / la casquette / la chemise	el vestido : la robe. Thème : les vêtements.	oui	
+2	Comment dit-on « la robe » en espagnol ? (les vêtements)	el vestido	el abrigo / la camiseta / la camisa	la robe : el vestido.	oui	
+1	¿Qué significa « el abrigo » ?	le manteau	les lunettes / la veste / l'écharpe	el abrigo : le manteau. Thème : les vêtements.	oui	
+2	Comment dit-on « le manteau » en espagnol ? (les vêtements)	el abrigo	las botas / las sandalias / el sombrero	le manteau : el abrigo.	oui	
+1	¿Qué significa « la chaqueta » ?	la veste	la robe / le survêtement / les chaussettes	la chaqueta : la veste. Thème : les vêtements.	oui	
+2	Comment dit-on « la veste » en espagnol ? (les vêtements)	la chaqueta	el vestido / los zapatos / el bañador	la veste : la chaqueta.	oui	
+1	¿Qué significa « los calcetines » ?	les chaussettes	les gants / les bottes / le manteau	los calcetines : les chaussettes. Thème : les vêtements.	oui	
+2	Comment dit-on « les chaussettes » en espagnol ? (les vêtements)	los calcetines	las botas / el chándal / el abrigo	les chaussettes : los calcetines.	oui	
+1	¿Qué significa « los zapatos » ?	les chaussures	la chemise / le pyjama / l'écharpe	los zapatos : les chaussures. Thème : les vêtements.	oui	
+2	Comment dit-on « les chaussures » en espagnol ? (les vêtements)	los zapatos	las sandalias / las botas / los vaqueros	les chaussures : los zapatos.	oui	
+1	¿Qué significa « las zapatillas » ?	les baskets	le jean / le manteau / l'écharpe	las zapatillas : les baskets. Thème : les vêtements.	oui	
+2	Comment dit-on « les baskets » en espagnol ? (les vêtements)	las zapatillas	las sandalias / la camisa / los pantalones	les baskets : las zapatillas.	oui	
+1	¿Qué significa « las botas » ?	les bottes	la jupe / les sandales / le pantalon	las botas : les bottes. Thème : les vêtements.	oui	
+2	Comment dit-on « les bottes » en espagnol ? (les vêtements)	las botas	los calcetines / el vestido / los zapatos	les bottes : las botas.	oui	
+1	¿Qué significa « las sandalias » ?	les sandales	l'écharpe / le survêtement / le maillot de bain	las sandalias : les sandales. Thème : les vêtements.	oui	
+2	Comment dit-on « les sandales » en espagnol ? (les vêtements)	las sandalias	el pijama / el jersey / el vestido	les sandales : las sandalias.	oui	
+1	¿Qué significa « la gorra » ?	la casquette	les bottes / le tee-shirt / le pantalon	la gorra : la casquette. Thème : les vêtements.	oui	
+2	Comment dit-on « la casquette » en espagnol ? (les vêtements)	la gorra	los guantes / el pijama / las gafas	la casquette : la gorra.	oui	
+1	¿Qué significa « el sombrero » ?	le chapeau	le pyjama / la jupe / les bottes	el sombrero : le chapeau. Thème : les vêtements.	oui	
+2	Comment dit-on « le chapeau » en espagnol ? (les vêtements)	el sombrero	la camiseta / los zapatos / el chándal	le chapeau : el sombrero.	oui	
+1	¿Qué significa « la bufanda » ?	l'écharpe	le pyjama / les chaussettes / les gants	la bufanda : l'écharpe. Thème : les vêtements.	oui	
+2	Comment dit-on « l'écharpe » en espagnol ? (les vêtements)	la bufanda	las botas / los guantes / el sombrero	l'écharpe : la bufanda.	oui	
+1	¿Qué significa « los guantes » ?	les gants	le maillot de bain / les bottes / la casquette	los guantes : les gants. Thème : les vêtements.	oui	
+2	Comment dit-on « les gants » en espagnol ? (les vêtements)	los guantes	las gafas / el bañador / la camisa	les gants : los guantes.	oui	
+1	¿Qué significa « el bañador » ?	le maillot de bain	les gants / le jean / les sandales	el bañador : le maillot de bain. Thème : les vêtements.	oui	
+2	Comment dit-on « le maillot de bain » en espagnol ? (les vêtements)	el bañador	las zapatillas / las gafas / la camiseta	le maillot de bain : el bañador.	oui	
+1	¿Qué significa « las gafas » ?	les lunettes	l'écharpe / la robe / les chaussettes	las gafas : les lunettes. Thème : les vêtements.	oui	
+2	Comment dit-on « les lunettes » en espagnol ? (les vêtements)	las gafas	los calcetines / el jersey / la camiseta	les lunettes : las gafas.	oui	
+1	¿Qué significa « el pijama » ?	le pyjama	le pull / les baskets / le maillot de bain	el pijama : le pyjama. Thème : les vêtements.	oui	
+2	Comment dit-on « le pyjama » en espagnol ? (les vêtements)	el pijama	las sandalias / los calcetines / la camiseta	le pyjama : el pijama.	oui	
+1	¿Qué significa « el chándal » ?	le survêtement	la veste / le manteau / le pull	el chándal : le survêtement. Thème : les vêtements.	oui	
+2	Comment dit-on « le survêtement » en espagnol ? (les vêtements)	el chándal	la camisa / el jersey / los calcetines	le survêtement : el chándal.	oui	
+2	Busca el intruso: el ratón, los guantes, las zapatillas, las gafas	el ratón	las zapatillas / las gafas / los guantes	Les trois autres : les vêtements.	oui	
+2	Busca el intruso: el león, el abrigo, los zapatos, los guantes	el león	el abrigo / los zapatos / los guantes	Les trois autres : les vêtements.	oui	
+2	Busca el intruso: la bufanda, el pijama, el ratón, la falda	el ratón	la falda / el pijama / la bufanda	Les trois autres : les vêtements.	oui	
+2	Busca el intruso: las zapatillas, el pájaro, el abrigo, los guantes	el pájaro	los guantes / las zapatillas / el abrigo	Les trois autres : les vêtements.	oui	
+2	Busca el intruso: el conejo, las gafas, la falda, el jersey	el conejo	las gafas / el jersey / la falda	Les trois autres : les vêtements.	oui	
+2	Busca el intruso: la mariposa, el pijama, el bañador, los guantes	la mariposa	el bañador / el pijama / los guantes	Les trois autres : les vêtements.	oui	
+1	¿Qué significa « rojo » ?	rouge	violet / orange / noir	rojo : rouge. Thème : les couleurs.	oui	
+2	Comment dit-on « rouge » en espagnol ? (les couleurs)	rojo	blanco / marrón / celeste	rouge : rojo.	oui	
+1	¿Qué significa « azul » ?	bleu	jaune / rose / gris	azul : bleu. Thème : les couleurs.	oui	
+2	Comment dit-on « bleu » en espagnol ? (les couleurs)	azul	verde / marrón / rojo	bleu : azul.	oui	
+1	¿Qué significa « amarillo » ?	jaune	vert / bleu / blanc	amarillo : jaune. Thème : les couleurs.	oui	
+2	Comment dit-on « jaune » en espagnol ? (les couleurs)	amarillo	rosa / naranja / verde	jaune : amarillo.	oui	
+1	¿Qué significa « verde » ?	vert	marron / noir / gris	verde : vert. Thème : les couleurs.	oui	
+2	Comment dit-on « vert » en espagnol ? (les couleurs)	verde	rosa / azul / gris	vert : verde.	oui	
+1	¿Qué significa « negro » ?	noir	bleu / rouge / violet	negro : noir. Thème : les couleurs.	oui	
+2	Comment dit-on « noir » en espagnol ? (les couleurs)	negro	amarillo / naranja / azul	noir : negro.	oui	
+1	¿Qué significa « blanco » ?	blanc	gris / vert / violet	blanco : blanc. Thème : les couleurs.	oui	
+2	Comment dit-on « blanc » en espagnol ? (les couleurs)	blanco	celeste / marrón / verde	blanc : blanco.	oui	
+1	¿Qué significa « gris » ?	gris	rose / violet / bleu	gris : gris. Thème : les couleurs.	oui	
+2	Comment dit-on « gris » en espagnol ? (les couleurs)	gris	rojo / verde / amarillo	gris : gris.	oui	
+1	¿Qué significa « marrón » ?	marron	bleu / bleu ciel / blanc	marrón : marron. Thème : les couleurs.	oui	
+2	Comment dit-on « marron » en espagnol ? (les couleurs)	marrón	amarillo / blanco / azul	marron : marrón.	oui	
+1	¿Qué significa « morado » ?	violet	rose / marron / blanc	morado : violet. Thème : les couleurs.	oui	
+2	Comment dit-on « violet » en espagnol ? (les couleurs)	morado	amarillo / naranja / azul	violet : morado.	oui	
+1	¿Qué significa « naranja » ?	orange	blanc / bleu / rose	naranja : orange. Thème : les couleurs.	oui	
+2	Comment dit-on « orange » en espagnol ? (les couleurs)	naranja	verde / celeste / blanco	orange : naranja.	oui	
+1	¿Qué significa « rosa » ?	rose	blanc / jaune / marron	rosa : rose. Thème : les couleurs.	oui	
+2	Comment dit-on « rose » en espagnol ? (les couleurs)	rosa	celeste / azul / verde	rose : rosa.	oui	
+1	¿Qué significa « celeste » ?	bleu ciel	gris / violet / marron	celeste : bleu ciel. Thème : les couleurs.	oui	
+2	Comment dit-on « bleu ciel » en espagnol ? (les couleurs)	celeste	gris / rojo / azul	bleu ciel : celeste.	oui	
+2	Busca el intruso: naranja, blanco, amarillo, el chándal	el chándal	naranja / blanco / amarillo	Les trois autres : les couleurs.	oui	
+2	Busca el intruso: celeste, los calcetines, azul, marrón	los calcetines	celeste / azul / marrón	Les trois autres : les couleurs.	oui	
+2	Busca el intruso: verde, las botas, blanco, celeste	las botas	celeste / verde / blanco	Les trois autres : les couleurs.	oui	
+2	Busca el intruso: negro, naranja, azul, las sandalias	las sandalias	naranja / azul / negro	Les trois autres : les couleurs.	oui	
+1	¿Qué significa « la cabeza » ?	la tête	le cou / la jambe / le nez	la cabeza : la tête. Thème : le corps.	oui	
+2	Comment dit-on « la tête » en espagnol ? (le corps)	la cabeza	el hombro / los ojos / el pie	la tête : la cabeza.	oui	
+1	¿Qué significa « el pelo » ?	les cheveux	l'épaule / le nez / l'estomac	el pelo : les cheveux. Thème : le corps.	oui	
+2	Comment dit-on « les cheveux » en espagnol ? (le corps)	el pelo	el pie / la pierna / los ojos	les cheveux : el pelo.	oui	
+1	¿Qué significa « la cara » ?	le visage	le dos / le cou / les cheveux	la cara : le visage. Thème : le corps.	oui	
+2	Comment dit-on « le visage » en espagnol ? (le corps)	la cara	la rodilla / el dedo / los ojos	le visage : la cara.	oui	
+1	¿Qué significa « los ojos » ?	les yeux	le visage / la tête / la jambe	los ojos : les yeux. Thème : le corps.	oui	
+2	Comment dit-on « les yeux » en espagnol ? (le corps)	los ojos	la boca / el dedo / la espalda	les yeux : los ojos.	oui	
+1	¿Qué significa « la nariz » ?	le nez	la tête / l'estomac / la bouche	la nariz : le nez. Thème : le corps.	oui	
+2	Comment dit-on « le nez » en espagnol ? (le corps)	la nariz	la rodilla / la espalda / la pierna	le nez : la nariz.	oui	
+1	¿Qué significa « la boca » ?	la bouche	l'estomac / le visage / la tête	la boca : la bouche. Thème : le corps.	oui	
+2	Comment dit-on « la bouche » en espagnol ? (le corps)	la boca	los dientes / el estómago / la espalda	la bouche : la boca.	oui	
+1	¿Qué significa « las orejas » ?	les oreilles	le genou / la tête / le cou	las orejas : les oreilles. Thème : le corps.	oui	
+2	Comment dit-on « les oreilles » en espagnol ? (le corps)	las orejas	el estómago / la cara / la nariz	les oreilles : las orejas.	oui	
+1	¿Qué significa « los dientes » ?	les dents	le pied / la tête / l'estomac	los dientes : les dents. Thème : le corps.	oui	
+2	Comment dit-on « les dents » en espagnol ? (le corps)	los dientes	la boca / la espalda / el pie	les dents : los dientes.	oui	
+1	¿Qué significa « el cuello » ?	le cou	l'estomac / la jambe / le pied	el cuello : le cou. Thème : le corps.	oui	
+2	Comment dit-on « le cou » en espagnol ? (le corps)	el cuello	el pelo / las orejas / la cabeza	le cou : el cuello.	oui	
+1	¿Qué significa « el hombro » ?	l'épaule	la jambe / l'estomac / le dos	el hombro : l'épaule. Thème : le corps.	oui	
+2	Comment dit-on « l'épaule » en espagnol ? (le corps)	el hombro	la pierna / la espalda / la cabeza	l'épaule : el hombro.	oui	
+1	¿Qué significa « el brazo » ?	le bras	la bouche / la main / le visage	el brazo : le bras. Thème : le corps.	oui	
+2	Comment dit-on « le bras » en espagnol ? (le corps)	el brazo	el hombro / las orejas / el pie	le bras : el brazo.	oui	
+1	¿Qué significa « la mano » ?	la main	le visage / le doigt / les yeux	la mano : la main. Thème : le corps.	oui	
+2	Comment dit-on « la main » en espagnol ? (le corps)	la mano	la espalda / la pierna / los ojos	la main : la mano.	oui	
+1	¿Qué significa « el dedo » ?	le doigt	le cou / le nez / les dents	el dedo : le doigt. Thème : le corps.	oui	
+2	Comment dit-on « le doigt » en espagnol ? (le corps)	el dedo	la mano / el hombro / la cabeza	le doigt : el dedo.	oui	
+1	¿Qué significa « la espalda » ?	le dos	les yeux / la bouche / le doigt	la espalda : le dos. Thème : le corps.	oui	
+2	Comment dit-on « le dos » en espagnol ? (le corps)	la espalda	la rodilla / la cara / el pelo	le dos : la espalda.	oui	
+1	¿Qué significa « la pierna » ?	la jambe	le doigt / les cheveux / le genou	la pierna : la jambe. Thème : le corps.	oui	
+2	Comment dit-on « la jambe » en espagnol ? (le corps)	la pierna	la espalda / la nariz / los ojos	la jambe : la pierna.	oui	
+1	¿Qué significa « la rodilla » ?	le genou	la tête / le pied / la bouche	la rodilla : le genou. Thème : le corps.	oui	
+2	Comment dit-on « le genou » en espagnol ? (le corps)	la rodilla	la pierna / la nariz / los dientes	le genou : la rodilla.	oui	
+1	¿Qué significa « el pie » ?	le pied	les dents / le visage / la jambe	el pie : le pied. Thème : le corps.	oui	
+2	Comment dit-on « le pied » en espagnol ? (le corps)	el pie	la mano / la cabeza / la rodilla	le pied : el pie.	oui	
+1	¿Qué significa « el estómago » ?	l'estomac	la bouche / le dos / les cheveux	el estómago : l'estomac. Thème : le corps.	oui	
+2	Comment dit-on « l'estomac » en espagnol ? (le corps)	el estómago	el cuello / la nariz / el dedo	l'estomac : el estómago.	oui	
+2	Busca el intruso: las orejas, los vaqueros, la mano, el brazo	los vaqueros	la mano / el brazo / las orejas	Les trois autres : le corps.	oui	
+2	Busca el intruso: el dedo, el estómago, las zapatillas, los ojos	las zapatillas	los ojos / el estómago / el dedo	Les trois autres : le corps.	oui	
+2	Busca el intruso: los dientes, el cuello, la nariz, la camiseta	la camiseta	los dientes / la nariz / el cuello	Les trois autres : le corps.	oui	
+2	Busca el intruso: los dientes, la camiseta, la rodilla, el pelo	la camiseta	los dientes / la rodilla / el pelo	Les trois autres : le corps.	oui	
+2	Busca el intruso: los dientes, el pie, la camisa, el hombro	la camisa	el pie / los dientes / el hombro	Les trois autres : le corps.	oui	
+2	Busca el intruso: la cabeza, la pierna, la gorra, el hombro	la gorra	la cabeza / el hombro / la pierna	Les trois autres : le corps.	oui	
+1	¿Qué significa « alto » ?	grand (de taille)	travailleur / timide / raide (cheveux)	alto : grand (de taille). Thème : le physique et le caractère.	oui	
+2	Comment dit-on « grand (de taille) » en espagnol ? (le physique et le caractère)	alto	tacaño / trabajador / perezoso	grand (de taille) : alto.	oui	
+1	¿Qué significa « bajo » ?	petit (de taille)	vieux / beau / roux	bajo : petit (de taille). Thème : le physique et le caractère.	oui	
+2	Comment dit-on « petit (de taille) » en espagnol ? (le physique et le caractère)	bajo	trabajador / generoso / gordo	petit (de taille) : bajo.	oui	
+1	¿Qué significa « delgado » ?	mince	intelligent / antipathique / petit (de taille)	delgado : mince. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « mince » en espagnol ? (le physique et le caractère)	delgado	valiente / calvo / tímido	mince : delgado.	oui	
+1	¿Qué significa « gordo » ?	gros	paresseux / vieux / blond	gordo : gros. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « gros » en espagnol ? (le physique et le caractère)	gordo	tímido / guapo / hablador	gros : gordo.	oui	
+1	¿Qué significa « rubio » ?	blond	jeune / sympathique / brun	rubio : blond. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « blond » en espagnol ? (le physique et le caractère)	rubio	antipático / joven / delgado	blond : rubio.	oui	
+1	¿Qué significa « moreno » ?	brun	drôle / grand (de taille) / travailleur	moreno : brun. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « brun » en espagnol ? (le physique et le caractère)	moreno	trabajador / calvo / antipático	brun : moreno.	oui	
+1	¿Qué significa « pelirrojo » ?	roux	petit (de taille) / courageux / mince	pelirrojo : roux. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « roux » en espagnol ? (le physique et le caractère)	pelirrojo	gordo / feo / rubio	roux : pelirrojo.	oui	
+1	¿Qué significa « calvo » ?	chauve	jeune / laid / raide (cheveux)	calvo : chauve. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « chauve » en espagnol ? (le physique et le caractère)	calvo	liso / gracioso / rubio	chauve : calvo.	oui	
+1	¿Qué significa « rizado » ?	frisé	courageux / gros / raide (cheveux)	rizado : frisé. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « frisé » en espagnol ? (le physique et le caractère)	rizado	liso / alto / inteligente	frisé : rizado.	oui	
+1	¿Qué significa « liso » ?	raide (cheveux)	frisé / vieux / brun	liso : raide (cheveux). Thème : le physique et le caractère.	oui	
+2	Comment dit-on « raide (cheveux) » en espagnol ? (le physique et le caractère)	liso	inteligente / calvo / tacaño	raide (cheveux) : liso.	oui	
+1	¿Qué significa « guapo » ?	beau	frisé / travailleur / antipathique	guapo : beau. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « beau » en espagnol ? (le physique et le caractère)	guapo	moreno / perezoso / rubio	beau : guapo.	oui	
+1	¿Qué significa « feo » ?	laid	travailleur / petit (de taille) / courageux	feo : laid. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « laid » en espagnol ? (le physique et le caractère)	feo	joven / hablador / gordo	laid : feo.	oui	
+1	¿Qué significa « joven » ?	jeune	grand (de taille) / antipathique / petit (de taille)	joven : jeune. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « jeune » en espagnol ? (le physique et le caractère)	joven	tacaño / perezoso / gracioso	jeune : joven.	oui	
+1	¿Qué significa « viejo » ?	vieux	généreux / intelligent / petit (de taille)	viejo : vieux. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « vieux » en espagnol ? (le physique et le caractère)	viejo	alto / trabajador / simpático	vieux : viejo.	oui	
+1	¿Qué significa « simpático » ?	sympathique	gros / vieux / courageux	simpático : sympathique. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « sympathique » en espagnol ? (le physique et le caractère)	simpático	tímido / perezoso / antipático	sympathique : simpático.	oui	
+1	¿Qué significa « antipático » ?	antipathique	paresseux / travailleur / chauve	antipático : antipathique. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « antipathique » en espagnol ? (le physique et le caractère)	antipático	hablador / tacaño / gordo	antipathique : antipático.	oui	
+1	¿Qué significa « gracioso » ?	drôle	radin / mince / courageux	gracioso : drôle. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « drôle » en espagnol ? (le physique et le caractère)	gracioso	generoso / trabajador / delgado	drôle : gracioso.	oui	
+1	¿Qué significa « tímido » ?	timide	petit (de taille) / mince / radin	tímido : timide. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « timide » en espagnol ? (le physique et le caractère)	tímido	simpático / liso / inteligente	timide : tímido.	oui	
+1	¿Qué significa « hablador » ?	bavard	drôle / timide / courageux	hablador : bavard. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « bavard » en espagnol ? (le physique et le caractère)	hablador	delgado / inteligente / generoso	bavard : hablador.	oui	
+1	¿Qué significa « trabajador » ?	travailleur	frisé / gros / jeune	trabajador : travailleur. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « travailleur » en espagnol ? (le physique et le caractère)	trabajador	tranquilo / liso / rizado	travailleur : trabajador.	oui	
+1	¿Qué significa « perezoso » ?	paresseux	sympathique / raide (cheveux) / grand (de taille)	perezoso : paresseux. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « paresseux » en espagnol ? (le physique et le caractère)	perezoso	tranquilo / guapo / gracioso	paresseux : perezoso.	oui	
+1	¿Qué significa « inteligente » ?	intelligent	généreux / antipathique / sympathique	inteligente : intelligent. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « intelligent » en espagnol ? (le physique et le caractère)	inteligente	joven / rubio / perezoso	intelligent : inteligente.	oui	
+1	¿Qué significa « generoso » ?	généreux	roux / frisé / beau	generoso : généreux. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « généreux » en espagnol ? (le physique et le caractère)	generoso	trabajador / pelirrojo / simpático	généreux : generoso.	oui	
+1	¿Qué significa « tacaño » ?	radin	mince / blond / laid	tacaño : radin. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « radin » en espagnol ? (le physique et le caractère)	tacaño	delgado / perezoso / viejo	radin : tacaño.	oui	
+1	¿Qué significa « valiente » ?	courageux	sympathique / travailleur / drôle	valiente : courageux. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « courageux » en espagnol ? (le physique et le caractère)	valiente	perezoso / joven / moreno	courageux : valiente.	oui	
+1	¿Qué significa « tranquilo » ?	calme	roux / blond / antipathique	tranquilo : calme. Thème : le physique et le caractère.	oui	
+2	Comment dit-on « calme » en espagnol ? (le physique et le caractère)	tranquilo	moreno / inteligente / gracioso	calme : tranquilo.	oui	
+2	Busca el intruso: hablador, la camiseta, feo, simpático	la camiseta	simpático / hablador / feo	Les trois autres : le physique et le caractère.	oui	
+2	Busca el intruso: tímido, pelirrojo, gracioso, los guantes	los guantes	gracioso / tímido / pelirrojo	Les trois autres : le physique et le caractère.	oui	
+2	Busca el intruso: rizado, los zapatos, tímido, tranquilo	los zapatos	tímido / tranquilo / rizado	Les trois autres : le physique et le caractère.	oui	
+2	Busca el intruso: feo, viejo, rizado, la bufanda	la bufanda	rizado / viejo / feo	Les trois autres : le physique et le caractère.	oui	
+2	Busca el intruso: generoso, los zapatos, valiente, gordo	los zapatos	generoso / valiente / gordo	Les trois autres : le physique et le caractère.	oui	
+2	Busca el intruso: valiente, tímido, las botas, bajo	las botas	bajo / valiente / tímido	Les trois autres : le physique et le caractère.	oui	
+1	¿Qué significa « contento » ?	content	fâché / surpris / malade	contento : content. Thème : les sentiments.	oui	
+2	Comment dit-on « content » en espagnol ? (les sentiments)	contento	preocupado / enfadado / cansado	content : contento.	oui	
+1	¿Qué significa « triste » ?	triste	fâché / nerveux / inquiet	triste : triste. Thème : les sentiments.	oui	
+2	Comment dit-on « triste » en espagnol ? (les sentiments)	triste	preocupado / sorprendido / enfermo	triste : triste.	oui	
+1	¿Qué significa « enfadado » ?	fâché	surpris / triste / content	enfadado : fâché. Thème : les sentiments.	oui	
+2	Comment dit-on « fâché » en espagnol ? (les sentiments)	enfadado	nervioso / triste / enfermo	fâché : enfadado.	oui	
+1	¿Qué significa « cansado » ?	fatigué	content / triste / surpris	cansado : fatigué. Thème : les sentiments.	oui	
+2	Comment dit-on « fatigué » en espagnol ? (les sentiments)	cansado	asustado / sorprendido / contento	fatigué : cansado.	oui	
+1	¿Qué significa « aburrido » ?	qui s'ennuie	malade / surpris / content	aburrido : qui s'ennuie. Thème : les sentiments.	oui	
+2	Comment dit-on « qui s'ennuie » en espagnol ? (les sentiments)	aburrido	cansado / sorprendido / contento	qui s'ennuie : aburrido.	oui	
+1	¿Qué significa « nervioso » ?	nerveux	effrayé / qui s'ennuie / inquiet	nervioso : nerveux. Thème : les sentiments.	oui	
+2	Comment dit-on « nerveux » en espagnol ? (les sentiments)	nervioso	triste / preocupado / enfadado	nerveux : nervioso.	oui	
+1	¿Qué significa « preocupado » ?	inquiet	triste / malade / fatigué	preocupado : inquiet. Thème : les sentiments.	oui	
+2	Comment dit-on « inquiet » en espagnol ? (les sentiments)	preocupado	triste / enfadado / sorprendido	inquiet : preocupado.	oui	
+1	¿Qué significa « sorprendido » ?	surpris	fatigué / triste / qui s'ennuie	sorprendido : surpris. Thème : les sentiments.	oui	
+2	Comment dit-on « surpris » en espagnol ? (les sentiments)	sorprendido	asustado / triste / contento	surpris : sorprendido.	oui	
+1	¿Qué significa « enfermo » ?	malade	effrayé / inquiet / fatigué	enfermo : malade. Thème : les sentiments.	oui	
+2	Comment dit-on « malade » en espagnol ? (les sentiments)	enfermo	triste / aburrido / enfadado	malade : enfermo.	oui	
+1	¿Qué significa « asustado » ?	effrayé	malade / surpris / inquiet	asustado : effrayé. Thème : les sentiments.	oui	
+2	Comment dit-on « effrayé » en espagnol ? (les sentiments)	asustado	preocupado / contento / triste	effrayé : asustado.	oui	
+2	Busca el intruso: enfadado, enfermo, el chándal, preocupado	el chándal	enfermo / enfadado / preocupado	Les trois autres : les sentiments.	oui	
+2	Busca el intruso: el pijama, aburrido, contento, enfadado	el pijama	enfadado / aburrido / contento	Les trois autres : les sentiments.	oui	
+2	Busca el intruso: la gorra, enfadado, aburrido, asustado	la gorra	aburrido / enfadado / asustado	Les trois autres : les sentiments.	oui	
+1	¿Qué significa « el pan » ?	le pain	la tomate / l'huile / le jambon	el pan : le pain. Thème : les aliments.	oui	
+2	Comment dit-on « le pain » en espagnol ? (les aliments)	el pan	la sal / la cebolla / la sopa	le pain : el pan.	oui	
+1	¿Qué significa « la leche » ?	le lait	la laitue / les légumes / le poisson (à manger)	la leche : le lait. Thème : les aliments.	oui	
+2	Comment dit-on « le lait » en espagnol ? (les aliments)	la leche	la sal / la manzana / el aceite	le lait : la leche.	oui	
+1	¿Qué significa « el queso » ?	le fromage	les légumes / le beurre / le jambon	el queso : le fromage. Thème : les aliments.	oui	
+2	Comment dit-on « le fromage » en espagnol ? (les aliments)	el queso	la fresa / la manzana / la pera	le fromage : el queso.	oui	
+1	¿Qué significa « el huevo » ?	l'œuf	la viande / les biscuits / le jus	el huevo : l'œuf. Thème : les aliments.	oui	
+2	Comment dit-on « l'œuf » en espagnol ? (les aliments)	el huevo	el arroz / la zanahoria / la leche	l'œuf : el huevo.	oui	
+1	¿Qué significa « la carne » ?	la viande	le melon / l'eau / le beurre	la carne : la viande. Thème : les aliments.	oui	
+2	Comment dit-on « la viande » en espagnol ? (les aliments)	la carne	el helado / el bocadillo / la naranja	la viande : la carne.	oui	
+1	¿Qué significa « el pollo » ?	le poulet	le melon / l'œuf / l'orange (fruit)	el pollo : le poulet. Thème : les aliments.	oui	
+2	Comment dit-on « le poulet » en espagnol ? (les aliments)	el pollo	la sopa / el bocadillo / la piña	le poulet : el pollo.	oui	
+1	¿Qué significa « el pescado » ?	le poisson (à manger)	l'orange (fruit) / l'ananas / les raisins	el pescado : le poisson (à manger). Thème : les aliments.	oui	
+2	Comment dit-on « le poisson (à manger) » en espagnol ? (les aliments)	el pescado	la sopa / la naranja / el tomate	le poisson (à manger) : el pescado.	oui	
+1	¿Qué significa « el jamón » ?	le jambon	le fromage / le pain / la glace	el jamón : le jambon. Thème : les aliments.	oui	
+2	Comment dit-on « le jambon » en espagnol ? (les aliments)	el jamón	las verduras / la fresa / la piña	le jambon : el jamón.	oui	
+1	¿Qué significa « el arroz » ?	le riz	l'orange (fruit) / l'ananas / l'huile	el arroz : le riz. Thème : les aliments.	oui	
+2	Comment dit-on « le riz » en espagnol ? (les aliments)	el arroz	el melón / el bocadillo / el pastel	le riz : el arroz.	oui	
+1	¿Qué significa « la sopa » ?	la soupe	la pastèque / le pain / les légumes	la sopa : la soupe. Thème : les aliments.	oui	
+2	Comment dit-on « la soupe » en espagnol ? (les aliments)	la sopa	el agua / el helado / el pan	la soupe : la sopa.	oui	
+1	¿Qué significa « la ensalada » ?	la salade	les biscuits / le beurre / l'huile	la ensalada : la salade. Thème : les aliments.	oui	
+2	Comment dit-on « la salade » en espagnol ? (les aliments)	la ensalada	las uvas / el queso / la cebolla	la salade : la ensalada.	oui	
+1	¿Qué significa « las verduras » ?	les légumes	les biscuits / le pain / le beurre	las verduras : les légumes. Thème : les aliments.	oui	
+2	Comment dit-on « les légumes » en espagnol ? (les aliments)	las verduras	el jamón / el tomate / la ensalada	les légumes : las verduras.	oui	
+1	¿Qué significa « la patata » ?	la pomme de terre	la salade / le gâteau / la laitue	la patata : la pomme de terre. Thème : les aliments.	oui	
+2	Comment dit-on « la pomme de terre » en espagnol ? (les aliments)	la patata	el melocotón / el pescado / el limón	la pomme de terre : la patata.	oui	
+1	¿Qué significa « el tomate » ?	la tomate	l'ananas / l'oignon / la banane	el tomate : la tomate. Thème : les aliments.	oui	
+2	Comment dit-on « la tomate » en espagnol ? (les aliments)	el tomate	el pan / la zanahoria / la lechuga	la tomate : el tomate.	oui	
+1	¿Qué significa « la zanahoria » ?	la carotte	la viande / le gâteau / les raisins	la zanahoria : la carotte. Thème : les aliments.	oui	
+2	Comment dit-on « la carotte » en espagnol ? (les aliments)	la zanahoria	el azúcar / la fresa / la cebolla	la carotte : la zanahoria.	oui	
+1	¿Qué significa « la cebolla » ?	l'oignon	le poisson (à manger) / les raisins / le jus	la cebolla : l'oignon. Thème : les aliments.	oui	
+2	Comment dit-on « l'oignon » en espagnol ? (les aliments)	la cebolla	el zumo / la sal / el huevo	l'oignon : la cebolla.	oui	
+1	¿Qué significa « la lechuga » ?	la laitue	la pomme / le sandwich / le pain	la lechuga : la laitue. Thème : les aliments.	oui	
+2	Comment dit-on « la laitue » en espagnol ? (les aliments)	la lechuga	la sopa / el azúcar / el huevo	la laitue : la lechuga.	oui	
+1	¿Qué significa « la manzana » ?	la pomme	l'huile / le pain / la pomme de terre	la manzana : la pomme. Thème : les aliments.	oui	
+2	Comment dit-on « la pomme » en espagnol ? (les aliments)	la manzana	la patata / el pescado / las verduras	la pomme : la manzana.	oui	
+1	¿Qué significa « el plátano » ?	la banane	l'huile / le sel / le beurre	el plátano : la banane. Thème : les aliments.	oui	
+2	Comment dit-on « la banane » en espagnol ? (les aliments)	el plátano	la mantequilla / la naranja / el bocadillo	la banane : el plátano.	oui	
+1	¿Qué significa « la naranja » ?	l'orange (fruit)	la viande / le lait / l'huile	la naranja : l'orange (fruit). Thème : les aliments.	oui	
+2	Comment dit-on « l'orange (fruit) » en espagnol ? (les aliments)	la naranja	el tomate / la leche / la sal	l'orange (fruit) : la naranja.	oui	
+1	¿Qué significa « la fresa » ?	la fraise	le gâteau / la pomme de terre / la viande	la fresa : la fraise. Thème : les aliments.	oui	
+2	Comment dit-on « la fraise » en espagnol ? (les aliments)	la fresa	el melón / la patata / el pescado	la fraise : la fresa.	oui	
+1	¿Qué significa « la sandía » ?	la pastèque	les biscuits / les raisins / le poulet	la sandía : la pastèque. Thème : les aliments.	oui	
+2	Comment dit-on « la pastèque » en espagnol ? (les aliments)	la sandía	las verduras / la zanahoria / el melocotón	la pastèque : la sandía.	oui	
+1	¿Qué significa « el melón » ?	le melon	le pain / le fromage / le sucre	el melón : le melon. Thème : les aliments.	oui	
+2	Comment dit-on « le melon » en espagnol ? (les aliments)	el melón	el huevo / la naranja / la patata	le melon : el melón.	oui	
+1	¿Qué significa « la pera » ?	la poire	le citron / la pêche / la salade	la pera : la poire. Thème : les aliments.	oui	
+2	Comment dit-on « la poire » en espagnol ? (les aliments)	la pera	el jamón / el limón / la patata	la poire : la pera.	oui	
+1	¿Qué significa « las uvas » ?	les raisins	la tomate / le riz / la pêche	las uvas : les raisins. Thème : les aliments.	oui	
+2	Comment dit-on « les raisins » en espagnol ? (les aliments)	las uvas	la sal / la sopa / la piña	les raisins : las uvas.	oui	
+1	¿Qué significa « el limón » ?	le citron	le lait / la pomme / l'huile	el limón : le citron. Thème : les aliments.	oui	
+2	Comment dit-on « le citron » en espagnol ? (les aliments)	el limón	el bocadillo / la patata / la manzana	le citron : el limón.	oui	
+1	¿Qué significa « el melocotón » ?	la pêche	le poulet / la carotte / le sucre	el melocotón : la pêche. Thème : les aliments.	oui	
+2	Comment dit-on « la pêche » en espagnol ? (les aliments)	el melocotón	la piña / el zumo / la sal	la pêche : el melocotón.	oui	
+1	¿Qué significa « la piña » ?	l'ananas	la pomme de terre / la fraise / la laitue	la piña : l'ananas. Thème : les aliments.	oui	
+2	Comment dit-on « l'ananas » en espagnol ? (les aliments)	la piña	el queso / la patata / las galletas	l'ananas : la piña.	oui	
+1	¿Qué significa « el azúcar » ?	le sucre	la salade / la poire / le poisson (à manger)	el azúcar : le sucre. Thème : les aliments.	oui	
+2	Comment dit-on « le sucre » en espagnol ? (les aliments)	el azúcar	la piña / la pera / la sopa	le sucre : el azúcar.	oui	
+1	¿Qué significa « la sal » ?	le sel	la banane / les légumes / le pain	la sal : le sel. Thème : les aliments.	oui	
+2	Comment dit-on « le sel » en espagnol ? (les aliments)	la sal	las galletas / la sopa / la piña	le sel : la sal.	oui	
+1	¿Qué significa « el aceite » ?	l'huile	le poisson (à manger) / le pain / le jus	el aceite : l'huile. Thème : les aliments.	oui	
+2	Comment dit-on « l'huile » en espagnol ? (les aliments)	el aceite	la sal / la fresa / el pollo	l'huile : el aceite.	oui	
+1	¿Qué significa « la mantequilla » ?	le beurre	la glace / la soupe / la poire	la mantequilla : le beurre. Thème : les aliments.	oui	
+2	Comment dit-on « le beurre » en espagnol ? (les aliments)	la mantequilla	el pan / el huevo / la pera	le beurre : la mantequilla.	oui	
+1	¿Qué significa « el helado » ?	la glace	l'huile / la laitue / l'eau	el helado : la glace. Thème : les aliments.	oui	
+2	Comment dit-on « la glace » en espagnol ? (les aliments)	el helado	el azúcar / la sandía / las galletas	la glace : el helado.	oui	
+1	¿Qué significa « el pastel » ?	le gâteau	la pêche / la salade / le citron	el pastel : le gâteau. Thème : les aliments.	oui	
+2	Comment dit-on « le gâteau » en espagnol ? (les aliments)	el pastel	la piña / el zumo / el azúcar	le gâteau : el pastel.	oui	
+1	¿Qué significa « el bocadillo » ?	le sandwich	le lait / la carotte / l'huile	el bocadillo : le sandwich. Thème : les aliments.	oui	
+2	Comment dit-on « le sandwich » en espagnol ? (les aliments)	el bocadillo	el plátano / el pescado / el helado	le sandwich : el bocadillo.	oui	
+1	¿Qué significa « las galletas » ?	les biscuits	la viande / le sandwich / l'huile	las galletas : les biscuits. Thème : les aliments.	oui	
+2	Comment dit-on « les biscuits » en espagnol ? (les aliments)	las galletas	la zanahoria / el pollo / la fresa	les biscuits : las galletas.	oui	
+1	¿Qué significa « el zumo » ?	le jus	le poisson (à manger) / le poulet / la fraise	el zumo : le jus. Thème : les aliments.	oui	
+2	Comment dit-on « le jus » en espagnol ? (les aliments)	el zumo	el melocotón / las verduras / la fresa	le jus : el zumo.	oui	
+1	¿Qué significa « el agua » ?	l'eau	le melon / le fromage / l'orange (fruit)	el agua : l'eau. Thème : les aliments.	oui	
+2	Comment dit-on « l'eau » en espagnol ? (les aliments)	el agua	el jamón / el pastel / el pollo	l'eau : el agua.	oui	
+2	Busca el intruso: la bufanda, el pollo, el queso, la mantequilla	la bufanda	el pollo / el queso / la mantequilla	Les trois autres : les aliments.	oui	
+2	Busca el intruso: las gafas, la manzana, la sopa, la piña	las gafas	la sopa / la piña / la manzana	Les trois autres : les aliments.	oui	
+2	Busca el intruso: el plátano, el pollo, el agua, los calcetines	los calcetines	el plátano / el pollo / el agua	Les trois autres : les aliments.	oui	
+2	Busca el intruso: el pijama, el pescado, la ensalada, el melón	el pijama	el pescado / la ensalada / el melón	Les trois autres : les aliments.	oui	
+2	Busca el intruso: el melón, el pescado, la sal, los zapatos	los zapatos	el melón / el pescado / la sal	Les trois autres : les aliments.	oui	
+2	Busca el intruso: la zanahoria, el huevo, los calcetines, el azúcar	los calcetines	el azúcar / el huevo / la zanahoria	Les trois autres : les aliments.	oui	
+1	¿Qué significa « el desayuno » ?	le petit-déjeuner	la cuillère / la bouteille / le goûter	el desayuno : le petit-déjeuner. Thème : à table.	oui	
+2	Comment dit-on « le petit-déjeuner » en espagnol ? (à table)	el desayuno	la cuchara / la servilleta / el cuchillo	le petit-déjeuner : el desayuno.	oui	
+1	¿Qué significa « el almuerzo » ?	le déjeuner	la fourchette / l'assiette / la bouteille	el almuerzo : le déjeuner. Thème : à table.	oui	
+2	Comment dit-on « le déjeuner » en espagnol ? (à table)	el almuerzo	el tenedor / la merienda / la cena	le déjeuner : el almuerzo.	oui	
+1	¿Qué significa « la merienda » ?	le goûter	le déjeuner / le couteau / la tasse	la merienda : le goûter. Thème : à table.	oui	
+2	Comment dit-on « le goûter » en espagnol ? (à table)	la merienda	el desayuno / el vaso / la taza	le goûter : la merienda.	oui	
+1	¿Qué significa « la cena » ?	le dîner	la fourchette / la serviette de table / le déjeuner	la cena : le dîner. Thème : à table.	oui	
+2	Comment dit-on « le dîner » en espagnol ? (à table)	la cena	la merienda / el desayuno / el cuchillo	le dîner : la cena.	oui	
+1	¿Qué significa « el plato » ?	l'assiette	le goûter / le verre / le petit-déjeuner	el plato : l'assiette. Thème : à table.	oui	
+2	Comment dit-on « l'assiette » en espagnol ? (à table)	el plato	la servilleta / el almuerzo / el desayuno	l'assiette : el plato.	oui	
+1	¿Qué significa « el vaso » ?	le verre	le déjeuner / la bouteille / l'assiette	el vaso : le verre. Thème : à table.	oui	
+2	Comment dit-on « le verre » en espagnol ? (à table)	el vaso	la botella / el plato / la servilleta	le verre : el vaso.	oui	
+1	¿Qué significa « la taza » ?	la tasse	la fourchette / le dîner / le petit-déjeuner	la taza : la tasse. Thème : à table.	oui	
+2	Comment dit-on « la tasse » en espagnol ? (à table)	la taza	el tenedor / el cuchillo / el plato	la tasse : la taza.	oui	
+1	¿Qué significa « el tenedor » ?	la fourchette	le goûter / le verre / la cuillère	el tenedor : la fourchette. Thème : à table.	oui	
+2	Comment dit-on « la fourchette » en espagnol ? (à table)	el tenedor	la cuchara / la servilleta / la taza	la fourchette : el tenedor.	oui	
+1	¿Qué significa « el cuchillo » ?	le couteau	la fourchette / la serviette de table / la bouteille	el cuchillo : le couteau. Thème : à table.	oui	
+2	Comment dit-on « le couteau » en espagnol ? (à table)	el cuchillo	el desayuno / la merienda / el vaso	le couteau : el cuchillo.	oui	
+1	¿Qué significa « la cuchara » ?	la cuillère	la fourchette / le verre / le déjeuner	la cuchara : la cuillère. Thème : à table.	oui	
+2	Comment dit-on « la cuillère » en espagnol ? (à table)	la cuchara	el almuerzo / el tenedor / el plato	la cuillère : la cuchara.	oui	
+1	¿Qué significa « la servilleta » ?	la serviette de table	le verre / la bouteille / le déjeuner	la servilleta : la serviette de table. Thème : à table.	oui	
+2	Comment dit-on « la serviette de table » en espagnol ? (à table)	la servilleta	la taza / la botella / el tenedor	la serviette de table : la servilleta.	oui	
+1	¿Qué significa « la botella » ?	la bouteille	l'assiette / le goûter / la cuillère	la botella : la bouteille. Thème : à table.	oui	
+2	Comment dit-on « la bouteille » en espagnol ? (à table)	la botella	el cuchillo / el tenedor / el vaso	la bouteille : la botella.	oui	
+2	Busca el intruso: el plato, la servilleta, la merienda, las sandalias	las sandalias	el plato / la merienda / la servilleta	Les trois autres : à table.	oui	
+2	Busca el intruso: los vaqueros, la cuchara, la cena, el plato	los vaqueros	el plato / la cena / la cuchara	Les trois autres : à table.	oui	
+2	Busca el intruso: la taza, el desayuno, el vestido, el plato	el vestido	el plato / la taza / el desayuno	Les trois autres : à table.	oui	
+2	Busca el intruso: la botella, el chándal, el tenedor, la cuchara	el chándal	la botella / el tenedor / la cuchara	Les trois autres : à table.	oui	
+1	¿Qué significa « el perro » ?	le chien	la poule / la grenouille / le canard	el perro : le chien. Thème : les animaux.	oui	
+2	Comment dit-on « le chien » en espagnol ? (les animaux)	el perro	el ratón / el gato / el conejo	le chien : el perro.	oui	
+1	¿Qué significa « el gato » ?	le chat	le cheval / le singe / le lapin	el gato : le chat. Thème : les animaux.	oui	
+2	Comment dit-on « le chat » en espagnol ? (les animaux)	el gato	el cerdo / el mono / el oso	le chat : el gato.	oui	
+1	¿Qué significa « el conejo » ?	le lapin	le cheval / le chat / la vache	el conejo : le lapin. Thème : les animaux.	oui	
+2	Comment dit-on « le lapin » en espagnol ? (les animaux)	el conejo	la gallina / la vaca / el pato	le lapin : el conejo.	oui	
+1	¿Qué significa « el pájaro » ?	l'oiseau	l'éléphant / le chien / le chat	el pájaro : l'oiseau. Thème : les animaux.	oui	
+2	Comment dit-on « l'oiseau » en espagnol ? (les animaux)	el pájaro	la mariposa / el pez / el caballo	l'oiseau : el pájaro.	oui	
+1	¿Qué significa « el pez » ?	le poisson (vivant)	l'oiseau / le papillon / le mouton	el pez : le poisson (vivant). Thème : les animaux.	oui	
+2	Comment dit-on « le poisson (vivant) » en espagnol ? (les animaux)	el pez	el pájaro / la vaca / el conejo	le poisson (vivant) : el pez.	oui	
+1	¿Qué significa « la tortuga » ?	la tortue	la baleine / l'oiseau / le serpent	la tortuga : la tortue. Thème : les animaux.	oui	
+2	Comment dit-on « la tortue » en espagnol ? (les animaux)	la tortuga	el pato / la gallina / el cerdo	la tortue : la tortuga.	oui	
+1	¿Qué significa « el ratón » ?	la souris	le tigre / la tortue / le cochon	el ratón : la souris. Thème : les animaux.	oui	
+2	Comment dit-on « la souris » en espagnol ? (les animaux)	el ratón	la oveja / el conejo / el león	la souris : el ratón.	oui	
+1	¿Qué significa « el caballo » ?	le cheval	la tortue / la vache / le singe	el caballo : le cheval. Thème : les animaux.	oui	
+2	Comment dit-on « le cheval » en espagnol ? (les animaux)	el caballo	el perro / la oveja / el mono	le cheval : el caballo.	oui	
+1	¿Qué significa « la vaca » ?	la vache	le cheval / le chat / le loup	la vaca : la vache. Thème : les animaux.	oui	
+2	Comment dit-on « la vache » en espagnol ? (les animaux)	la vaca	el ratón / el león / el loro	la vache : la vaca.	oui	
+1	¿Qué significa « el cerdo » ?	le cochon	le serpent / l'oiseau / le mouton	el cerdo : le cochon. Thème : les animaux.	oui	
+2	Comment dit-on « le cochon » en espagnol ? (les animaux)	el cerdo	el mono / el gato / la mariposa	le cochon : el cerdo.	oui	
+1	¿Qué significa « la oveja » ?	le mouton	la vache / le chien / l'éléphant	la oveja : le mouton. Thème : les animaux.	oui	
+2	Comment dit-on « le mouton » en espagnol ? (les animaux)	la oveja	el pez / el pájaro / el conejo	le mouton : la oveja.	oui	
+1	¿Qué significa « la gallina » ?	la poule	le cheval / le mouton / le canard	la gallina : la poule. Thème : les animaux.	oui	
+2	Comment dit-on « la poule » en espagnol ? (les animaux)	la gallina	el caballo / la rana / el mono	la poule : la gallina.	oui	
+1	¿Qué significa « el pato » ?	le canard	le chien / le papillon / le serpent	el pato : le canard. Thème : les animaux.	oui	
+2	Comment dit-on « le canard » en espagnol ? (les animaux)	el pato	la oveja / el oso / el león	le canard : el pato.	oui	
+1	¿Qué significa « el león » ?	le lion	la poule / le mouton / la vache	el león : le lion. Thème : les animaux.	oui	
+2	Comment dit-on « le lion » en espagnol ? (les animaux)	el león	la ballena / el ratón / la serpiente	le lion : el león.	oui	
+1	¿Qué significa « el tigre » ?	le tigre	le cochon / l'éléphant / le poisson (vivant)	el tigre : le tigre. Thème : les animaux.	oui	
+2	Comment dit-on « le tigre » en espagnol ? (les animaux)	el tigre	el loro / el perro / la serpiente	le tigre : el tigre.	oui	
+1	¿Qué significa « el elefante » ?	l'éléphant	le serpent / la souris / le cheval	el elefante : l'éléphant. Thème : les animaux.	oui	
+2	Comment dit-on « l'éléphant » en espagnol ? (les animaux)	el elefante	el perro / la serpiente / el cerdo	l'éléphant : el elefante.	oui	
+1	¿Qué significa « el mono » ?	le singe	le lapin / le cheval / la souris	el mono : le singe. Thème : les animaux.	oui	
+2	Comment dit-on « le singe » en espagnol ? (les animaux)	el mono	el pato / el loro / la ballena	le singe : el mono.	oui	
+1	¿Qué significa « el oso » ?	l'ours	le serpent / la souris / le cochon	el oso : l'ours. Thème : les animaux.	oui	
+2	Comment dit-on « l'ours » en espagnol ? (les animaux)	el oso	el pez / el ratón / la tortuga	l'ours : el oso.	oui	
+1	¿Qué significa « el lobo » ?	le loup	l'oiseau / la grenouille / le serpent	el lobo : le loup. Thème : les animaux.	oui	
+2	Comment dit-on « le loup » en espagnol ? (les animaux)	el lobo	la rana / la mariposa / el elefante	le loup : el lobo.	oui	
+1	¿Qué significa « la serpiente » ?	le serpent	le cheval / le tigre / la baleine	la serpiente : le serpent. Thème : les animaux.	oui	
+2	Comment dit-on « le serpent » en espagnol ? (les animaux)	la serpiente	el cerdo / la mariposa / la vaca	le serpent : la serpiente.	oui	
+1	¿Qué significa « la rana » ?	la grenouille	le lapin / le serpent / la tortue	la rana : la grenouille. Thème : les animaux.	oui	
+2	Comment dit-on « la grenouille » en espagnol ? (les animaux)	la rana	el lobo / el tigre / el oso	la grenouille : la rana.	oui	
+1	¿Qué significa « la ballena » ?	la baleine	la grenouille / l'oiseau / le perroquet	la ballena : la baleine. Thème : les animaux.	oui	
+2	Comment dit-on « la baleine » en espagnol ? (les animaux)	la ballena	la rana / la gallina / el lobo	la baleine : la ballena.	oui	
+1	¿Qué significa « el loro » ?	le perroquet	l'éléphant / le singe / le chien	el loro : le perroquet. Thème : les animaux.	oui	
+2	Comment dit-on « le perroquet » en espagnol ? (les animaux)	el loro	el cerdo / el perro / el oso	le perroquet : el loro.	oui	
+1	¿Qué significa « la mariposa » ?	le papillon	la tortue / le serpent / la grenouille	la mariposa : le papillon. Thème : les animaux.	oui	
+2	Comment dit-on « le papillon » en espagnol ? (les animaux)	la mariposa	el cerdo / el pato / la vaca	le papillon : la mariposa.	oui	
+2	Busca el intruso: la serpiente, el elefante, los zapatos, la rana	los zapatos	el elefante / la serpiente / la rana	Les trois autres : les animaux.	oui	
+2	Busca el intruso: la camiseta, la mariposa, el pájaro, la serpiente	la camiseta	la mariposa / el pájaro / la serpiente	Les trois autres : les animaux.	oui	
+2	Busca el intruso: el loro, la vaca, la falda, el ratón	la falda	el ratón / la vaca / el loro	Les trois autres : les animaux.	oui	
+2	Busca el intruso: la gallina, la rana, el cerdo, los pantalones	los pantalones	la rana / la gallina / el cerdo	Les trois autres : les animaux.	oui	
+2	Busca el intruso: el jersey, el tigre, la vaca, el pato	el jersey	el pato / el tigre / la vaca	Les trois autres : les animaux.	oui	
+2	Busca el intruso: el pato, la ballena, el sombrero, la mariposa	el sombrero	el pato / la ballena / la mariposa	Les trois autres : les animaux.	oui	
+1	¿Qué significa « la calle » ?	la rue	la gare / le pont / le stade	la calle : la rue. Thème : la ville.	oui	
+2	Comment dit-on « la rue » en espagnol ? (la ville)	la calle	el hospital / la estación / el puente	la rue : la calle.	oui	
+1	¿Qué significa « la plaza » ?	la place	le musée / la pharmacie / le supermarché	la plaza : la place. Thème : la ville.	oui	
+2	Comment dit-on « la place » en espagnol ? (la ville)	la plaza	correos / el puente / el museo	la place : la plaza.	oui	
+1	¿Qué significa « el parque » ?	le parc	la boulangerie / le feu tricolore / le théâtre	el parque : le parc. Thème : la ville.	oui	
+2	Comment dit-on « le parc » en espagnol ? (la ville)	el parque	el banco / correos / el puente	le parc : el parque.	oui	
+1	¿Qué significa « el colegio » ?	l'école	la place / la piscine / le théâtre	el colegio : l'école. Thème : la ville.	oui	
+2	Comment dit-on « l'école » en espagnol ? (la ville)	el colegio	el supermercado / la tienda / la estación	l'école : el colegio.	oui	
+1	¿Qué significa « el ayuntamiento » ?	la mairie	le musée / le marché / le magasin	el ayuntamiento : la mairie. Thème : la ville.	oui	
+2	Comment dit-on « la mairie » en espagnol ? (la ville)	el ayuntamiento	la tienda / el mercado / la playa	la mairie : el ayuntamiento.	oui	
+1	¿Qué significa « la iglesia » ?	l'église	la banque / le théâtre / l'hôpital	la iglesia : l'église. Thème : la ville.	oui	
+2	Comment dit-on « l'église » en espagnol ? (la ville)	la iglesia	el semáforo / el teatro / el ayuntamiento	l'église : la iglesia.	oui	
+1	¿Qué significa « el museo » ?	le musée	le parc / l'école / le marché	el museo : le musée. Thème : la ville.	oui	
+2	Comment dit-on « le musée » en espagnol ? (la ville)	el museo	la playa / el mercado / el aeropuerto	le musée : el museo.	oui	
+1	¿Qué significa « el cine » ?	le cinéma	la plage / la rue / le pont	el cine : le cinéma. Thème : la ville.	oui	
+2	Comment dit-on « le cinéma » en espagnol ? (la ville)	el cine	el ayuntamiento / la calle / la tienda	le cinéma : el cine.	oui	
+1	¿Qué significa « el teatro » ?	le théâtre	le feu tricolore / la poste / le pont	el teatro : le théâtre. Thème : la ville.	oui	
+2	Comment dit-on « le théâtre » en espagnol ? (la ville)	el teatro	el semáforo / el ayuntamiento / el colegio	le théâtre : el teatro.	oui	
+1	¿Qué significa « el estadio » ?	le stade	la place / le parc / le supermarché	el estadio : le stade. Thème : la ville.	oui	
+2	Comment dit-on « le stade » en espagnol ? (la ville)	el estadio	el mercado / la iglesia / el colegio	le stade : el estadio.	oui	
+1	¿Qué significa « la piscina » ?	la piscine	la rue / l'hôpital / le supermarché	la piscina : la piscine. Thème : la ville.	oui	
+2	Comment dit-on « la piscine » en espagnol ? (la ville)	la piscina	el aeropuerto / el puente / la estación	la piscine : la piscina.	oui	
+1	¿Qué significa « el hospital » ?	l'hôpital	la plage / la piscine / le feu tricolore	el hospital : l'hôpital. Thème : la ville.	oui	
+2	Comment dit-on « l'hôpital » en espagnol ? (la ville)	el hospital	el cine / la iglesia / la tienda	l'hôpital : el hospital.	oui	
+1	¿Qué significa « la farmacia » ?	la pharmacie	la gare / le magasin / le pont	la farmacia : la pharmacie. Thème : la ville.	oui	
+2	Comment dit-on « la pharmacie » en espagnol ? (la ville)	la farmacia	el aeropuerto / la piscina / la plaza	la pharmacie : la farmacia.	oui	
+1	¿Qué significa « la panadería » ?	la boulangerie	la banque / la piscine / la rue	la panadería : la boulangerie. Thème : la ville.	oui	
+2	Comment dit-on « la boulangerie » en espagnol ? (la ville)	la panadería	la tienda / la plaza / el museo	la boulangerie : la panadería.	oui	
+1	¿Qué significa « el supermercado » ?	le supermarché	le musée / l'aéroport / le théâtre	el supermercado : le supermarché. Thème : la ville.	oui	
+2	Comment dit-on « le supermarché » en espagnol ? (la ville)	el supermercado	el teatro / el estadio / el cine	le supermarché : el supermercado.	oui	
+1	¿Qué significa « el mercado » ?	le marché	le pont / le cinéma / le supermarché	el mercado : le marché. Thème : la ville.	oui	
+2	Comment dit-on « le marché » en espagnol ? (la ville)	el mercado	el puente / el parque / el banco	le marché : el mercado.	oui	
+1	¿Qué significa « la tienda » ?	le magasin	le marché / le cinéma / la piscine	la tienda : le magasin. Thème : la ville.	oui	
+2	Comment dit-on « le magasin » en espagnol ? (la ville)	la tienda	la panadería / el teatro / el museo	le magasin : la tienda.	oui	
+1	¿Qué significa « la estación » ?	la gare	l'hôpital / la boulangerie / la rue	la estación : la gare. Thème : la ville.	oui	
+2	Comment dit-on « la gare » en espagnol ? (la ville)	la estación	la piscina / el colegio / el ayuntamiento	la gare : la estación.	oui	
+1	¿Qué significa « el aeropuerto » ?	l'aéroport	le cinéma / la piscine / le stade	el aeropuerto : l'aéroport. Thème : la ville.	oui	
+2	Comment dit-on « l'aéroport » en espagnol ? (la ville)	el aeropuerto	el cine / el hospital / el estadio	l'aéroport : el aeropuerto.	oui	
+1	¿Qué significa « el banco » ?	la banque	l'école / la plage / la gare	el banco : la banque. Thème : la ville.	oui	
+2	Comment dit-on « la banque » en espagnol ? (la ville)	el banco	el mercado / el teatro / el colegio	la banque : el banco.	oui	
+1	¿Qué significa « correos » ?	la poste	la gare / le magasin / la plage	correos : la poste. Thème : la ville.	oui	
+2	Comment dit-on « la poste » en espagnol ? (la ville)	correos	el teatro / la plaza / el ayuntamiento	la poste : correos.	oui	
+1	¿Qué significa « la playa » ?	la plage	le pont / l'école / le supermarché	la playa : la plage. Thème : la ville.	oui	
+2	Comment dit-on « la plage » en espagnol ? (la ville)	la playa	el estadio / el ayuntamiento / la estación	la plage : la playa.	oui	
+1	¿Qué significa « el puente » ?	le pont	le cinéma / la piscine / l'église	el puente : le pont. Thème : la ville.	oui	
+2	Comment dit-on « le pont » en espagnol ? (la ville)	el puente	la plaza / la panadería / correos	le pont : el puente.	oui	
+1	¿Qué significa « el semáforo » ?	le feu tricolore	la boulangerie / la pharmacie / la rue	el semáforo : le feu tricolore. Thème : la ville.	oui	
+2	Comment dit-on « le feu tricolore » en espagnol ? (la ville)	el semáforo	el colegio / el teatro / la tienda	le feu tricolore : el semáforo.	oui	
+2	Busca el intruso: el puente, el jersey, la farmacia, el semáforo	el jersey	el puente / la farmacia / el semáforo	Les trois autres : la ville.	oui	
+2	Busca el intruso: el supermercado, el pijama, el ayuntamiento, la estación	el pijama	la estación / el supermercado / el ayuntamiento	Les trois autres : la ville.	oui	
+2	Busca el intruso: la camiseta, la panadería, la tienda, el parque	la camiseta	el parque / la panadería / la tienda	Les trois autres : la ville.	oui	
+2	Busca el intruso: el estadio, el jersey, el colegio, la tienda	el jersey	el colegio / el estadio / la tienda	Les trois autres : la ville.	oui	
+2	Busca el intruso: la bufanda, correos, el aeropuerto, el cine	la bufanda	el aeropuerto / el cine / correos	Les trois autres : la ville.	oui	
+2	Busca el intruso: la tienda, los vaqueros, el museo, el hospital	los vaqueros	la tienda / el hospital / el museo	Les trois autres : la ville.	oui	
+1	¿Qué significa « el coche » ?	la voiture	le métro / le bus / à gauche	el coche : la voiture. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « la voiture » en espagnol ? (les transports et le chemin)	el coche	a pie / la moto / todo recto	la voiture : el coche.	oui	
+1	¿Qué significa « el autobús » ?	le bus	le bateau / la moto / à pied	el autobús : le bus. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « le bus » en espagnol ? (les transports et le chemin)	el autobús	la bicicleta / el barco / cerca	le bus : el autobús.	oui	
+1	¿Qué significa « el tren » ?	le train	près / à pied / loin	el tren : le train. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « le train » en espagnol ? (les transports et le chemin)	el tren	la bicicleta / el autobús / lejos	le train : el tren.	oui	
+1	¿Qué significa « el avión » ?	l'avion	le bus / à droite / près	el avión : l'avion. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « l'avion » en espagnol ? (les transports et le chemin)	el avión	todo recto / la bicicleta / girar	l'avion : el avión.	oui	
+1	¿Qué significa « el barco » ?	le bateau	le métro / la voiture / à gauche	el barco : le bateau. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « le bateau » en espagnol ? (les transports et le chemin)	el barco	lejos / a pie / el coche	le bateau : el barco.	oui	
+1	¿Qué significa « la bicicleta » ?	le vélo	à gauche / le train / la voiture	la bicicleta : le vélo. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « le vélo » en espagnol ? (les transports et le chemin)	la bicicleta	el avión / el metro / todo recto	le vélo : la bicicleta.	oui	
+1	¿Qué significa « la moto » ?	la moto	près / loin / à droite	la moto : la moto. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « la moto » en espagnol ? (les transports et le chemin)	la moto	el tren / el avión / la bicicleta	la moto : la moto.	oui	
+1	¿Qué significa « el metro » ?	le métro	l'avion / à gauche / le bus	el metro : le métro. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « le métro » en espagnol ? (les transports et le chemin)	el metro	cruzar / todo recto / la moto	le métro : el metro.	oui	
+1	¿Qué significa « a pie » ?	à pied	le train / l'avion / le métro	a pie : à pied. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « à pied » en espagnol ? (les transports et le chemin)	a pie	lejos / a la izquierda / el metro	à pied : a pie.	oui	
+1	¿Qué significa « todo recto » ?	tout droit	à droite / traverser / le train	todo recto : tout droit. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « tout droit » en espagnol ? (les transports et le chemin)	todo recto	el metro / el tren / la bicicleta	tout droit : todo recto.	oui	
+1	¿Qué significa « a la derecha » ?	à droite	le métro / le bus / loin	a la derecha : à droite. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « à droite » en espagnol ? (les transports et le chemin)	a la derecha	el barco / el autobús / el metro	à droite : a la derecha.	oui	
+1	¿Qué significa « a la izquierda » ?	à gauche	le vélo / à droite / loin	a la izquierda : à gauche. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « à gauche » en espagnol ? (les transports et le chemin)	a la izquierda	cerca / todo recto / girar	à gauche : a la izquierda.	oui	
+1	¿Qué significa « girar » ?	tourner	l'avion / le bus / à pied	girar : tourner. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « tourner » en espagnol ? (les transports et le chemin)	girar	el barco / a la derecha / cerca	tourner : girar.	oui	
+1	¿Qué significa « cruzar » ?	traverser	le vélo / le bateau / à droite	cruzar : traverser. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « traverser » en espagnol ? (les transports et le chemin)	cruzar	a pie / el coche / a la izquierda	traverser : cruzar.	oui	
+1	¿Qué significa « cerca » ?	près	le vélo / loin / traverser	cerca : près. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « près » en espagnol ? (les transports et le chemin)	cerca	girar / el tren / el avión	près : cerca.	oui	
+1	¿Qué significa « lejos » ?	loin	la moto / à pied / près	lejos : loin. Thème : les transports et le chemin.	oui	
+2	Comment dit-on « loin » en espagnol ? (les transports et le chemin)	lejos	la bicicleta / todo recto / el barco	loin : lejos.	oui	
+2	Busca el intruso: la moto, lejos, cruzar, el abrigo	el abrigo	cruzar / la moto / lejos	Les trois autres : les transports et le chemin.	oui	
+2	Busca el intruso: el vestido, girar, lejos, el autobús	el vestido	el autobús / lejos / girar	Les trois autres : les transports et le chemin.	oui	
+2	Busca el intruso: el abrigo, cruzar, la bicicleta, el avión	el abrigo	cruzar / el avión / la bicicleta	Les trois autres : les transports et le chemin.	oui	
+2	Busca el intruso: la falda, el avión, la bicicleta, a la derecha	la falda	a la derecha / el avión / la bicicleta	Les trois autres : les transports et le chemin.	oui	
+2	Busca el intruso: lejos, la bicicleta, el tren, el abrigo	el abrigo	lejos / la bicicleta / el tren	Les trois autres : les transports et le chemin.	oui	
+1	¿Qué significa « el sol » ?	le soleil	le ciel / la fleur / la rivière	el sol : le soleil. Thème : la nature et la météo.	oui	
+2	Comment dit-on « le soleil » en espagnol ? (la nature et la météo)	el sol	el arcoíris / el cielo / el desierto	le soleil : el sol.	oui	
+1	¿Qué significa « la luna » ?	la lune	la pluie / la mer / l'île	la luna : la lune. Thème : la nature et la météo.	oui	
+2	Comment dit-on « la lune » en espagnol ? (la nature et la météo)	la luna	la flor / la nieve / el desierto	la lune : la luna.	oui	
+1	¿Qué significa « la estrella » ?	l'étoile	le vent / la montagne / l'arbre	la estrella : l'étoile. Thème : la nature et la météo.	oui	
+2	Comment dit-on « l'étoile » en espagnol ? (la nature et la météo)	la estrella	la niebla / el sol / el viento	l'étoile : la estrella.	oui	
+1	¿Qué significa « el cielo » ?	le ciel	le nuage / la forêt / la neige	el cielo : le ciel. Thème : la nature et la météo.	oui	
+2	Comment dit-on « le ciel » en espagnol ? (la nature et la météo)	el cielo	la isla / el sol / el mar	le ciel : el cielo.	oui	
+1	¿Qué significa « la nube » ?	le nuage	le brouillard / le soleil / la campagne	la nube : le nuage. Thème : la nature et la météo.	oui	
+2	Comment dit-on « le nuage » en espagnol ? (la nature et la météo)	la nube	el campo / el río / el bosque	le nuage : la nube.	oui	
+1	¿Qué significa « la lluvia » ?	la pluie	le ciel / l'île / l'orage	la lluvia : la pluie. Thème : la nature et la météo.	oui	
+2	Comment dit-on « la pluie » en espagnol ? (la nature et la météo)	la lluvia	la nieve / el mar / el arcoíris	la pluie : la lluvia.	oui	
+1	¿Qué significa « la nieve » ?	la neige	le vent / la montagne / la pluie	la nieve : la neige. Thème : la nature et la météo.	oui	
+2	Comment dit-on « la neige » en espagnol ? (la nature et la météo)	la nieve	la nube / la flor / el arcoíris	la neige : la nieve.	oui	
+1	¿Qué significa « el viento » ?	le vent	la montagne / l'arbre / la mer	el viento : le vent. Thème : la nature et la météo.	oui	
+2	Comment dit-on « le vent » en espagnol ? (la nature et la météo)	el viento	la niebla / el mar / el campo	le vent : el viento.	oui	
+1	¿Qué significa « la tormenta » ?	l'orage	la lune / l'arc-en-ciel / la montagne	la tormenta : l'orage. Thème : la nature et la météo.	oui	
+2	Comment dit-on « l'orage » en espagnol ? (la nature et la météo)	la tormenta	la flor / el campo / el viento	l'orage : la tormenta.	oui	
+1	¿Qué significa « la niebla » ?	le brouillard	l'orage / l'étoile / le ciel	la niebla : le brouillard. Thème : la nature et la météo.	oui	
+2	Comment dit-on « le brouillard » en espagnol ? (la nature et la météo)	la niebla	la estrella / el cielo / el bosque	le brouillard : la niebla.	oui	
+1	¿Qué significa « el arcoíris » ?	l'arc-en-ciel	le ciel / la rivière / le nuage	el arcoíris : l'arc-en-ciel. Thème : la nature et la météo.	oui	
+2	Comment dit-on « l'arc-en-ciel » en espagnol ? (la nature et la météo)	el arcoíris	la flor / el bosque / la luna	l'arc-en-ciel : el arcoíris.	oui	
+1	¿Qué significa « el mar » ?	la mer	la fleur / la rivière / l'arc-en-ciel	el mar : la mer. Thème : la nature et la météo.	oui	
+2	Comment dit-on « la mer » en espagnol ? (la nature et la météo)	el mar	el desierto / la tormenta / el cielo	la mer : el mar.	oui	
+1	¿Qué significa « el río » ?	la rivière	l'île / la campagne / la neige	el río : la rivière. Thème : la nature et la météo.	oui	
+2	Comment dit-on « la rivière » en espagnol ? (la nature et la météo)	el río	el desierto / el cielo / la flor	la rivière : el río.	oui	
+1	¿Qué significa « la montaña » ?	la montagne	le nuage / l'étoile / la mer	la montaña : la montagne. Thème : la nature et la météo.	oui	
+2	Comment dit-on « la montagne » en espagnol ? (la nature et la météo)	la montaña	la niebla / la nube / el viento	la montagne : la montaña.	oui	
+1	¿Qué significa « el bosque » ?	la forêt	la lune / la rivière / le ciel	el bosque : la forêt. Thème : la nature et la météo.	oui	
+2	Comment dit-on « la forêt » en espagnol ? (la nature et la météo)	el bosque	la nube / el árbol / la estrella	la forêt : el bosque.	oui	
+1	¿Qué significa « el árbol » ?	l'arbre	la neige / la forêt / l'étoile	el árbol : l'arbre. Thème : la nature et la météo.	oui	
+2	Comment dit-on « l'arbre » en espagnol ? (la nature et la météo)	el árbol	la tormenta / el sol / el cielo	l'arbre : el árbol.	oui	
+1	¿Qué significa « la flor » ?	la fleur	le désert / l'île / la neige	la flor : la fleur. Thème : la nature et la météo.	oui	
+2	Comment dit-on « la fleur » en espagnol ? (la nature et la météo)	la flor	el desierto / el viento / la montaña	la fleur : la flor.	oui	
+1	¿Qué significa « la isla » ?	l'île	la fleur / l'arbre / le brouillard	la isla : l'île. Thème : la nature et la météo.	oui	
+2	Comment dit-on « l'île » en espagnol ? (la nature et la météo)	la isla	el cielo / el viento / la nube	l'île : la isla.	oui	
+1	¿Qué significa « el campo » ?	la campagne	l'île / l'arbre / la mer	el campo : la campagne. Thème : la nature et la météo.	oui	
+2	Comment dit-on « la campagne » en espagnol ? (la nature et la météo)	el campo	el árbol / el sol / la nube	la campagne : el campo.	oui	
+1	¿Qué significa « el desierto » ?	le désert	la montagne / l'orage / le nuage	el desierto : le désert. Thème : la nature et la météo.	oui	
+2	Comment dit-on « le désert » en espagnol ? (la nature et la météo)	el desierto	la luna / el río / el campo	le désert : el desierto.	oui	
+2	Busca el intruso: el bañador, el mar, la lluvia, la montaña	el bañador	la montaña / la lluvia / el mar	Les trois autres : la nature et la météo.	oui	
+2	Busca el intruso: las zapatillas, el arcoíris, el viento, la montaña	las zapatillas	la montaña / el viento / el arcoíris	Les trois autres : la nature et la météo.	oui	
+2	Busca el intruso: el vestido, el sol, la isla, el desierto	el vestido	el sol / la isla / el desierto	Les trois autres : la nature et la météo.	oui	
+2	Busca el intruso: la chaqueta, la montaña, el arcoíris, la estrella	la chaqueta	la montaña / la estrella / el arcoíris	Les trois autres : la nature et la météo.	oui	
+2	Busca el intruso: la estrella, los vaqueros, el desierto, la flor	los vaqueros	la estrella / el desierto / la flor	Les trois autres : la nature et la météo.	oui	
+2	Busca el intruso: el viento, el mar, las gafas, el río	las gafas	el mar / el río / el viento	Les trois autres : la nature et la météo.	oui	
+1	¿Qué significa « lunes » ?	lundi	le week-end / l'hiver / avril	lunes : lundi. Thème : le calendrier.	oui	
+2	Comment dit-on « lundi » en espagnol ? (le calendrier)	lunes	marzo / miércoles / mañana	lundi : lunes.	oui	
+1	¿Qué significa « martes » ?	mardi	août / le week-end / la semaine	martes : mardi. Thème : le calendrier.	oui	
+2	Comment dit-on « mardi » en espagnol ? (le calendrier)	martes	la primavera / julio / febrero	mardi : martes.	oui	
+1	¿Qué significa « miércoles » ?	mercredi	l'année / l'été / mai	miércoles : mercredi. Thème : le calendrier.	oui	
+2	Comment dit-on « mercredi » en espagnol ? (le calendrier)	miércoles	sábado / la primavera / el verano	mercredi : miércoles.	oui	
+1	¿Qué significa « jueves » ?	jeudi	samedi / lundi / janvier	jueves : jeudi. Thème : le calendrier.	oui	
+2	Comment dit-on « jeudi » en espagnol ? (le calendrier)	jueves	septiembre / el otoño / enero	jeudi : jueves.	oui	
+1	¿Qué significa « viernes » ?	vendredi	mardi / le mois / lundi	viernes : vendredi. Thème : le calendrier.	oui	
+2	Comment dit-on « vendredi » en espagnol ? (le calendrier)	viernes	el invierno / junio / la semana	vendredi : viernes.	oui	
+1	¿Qué significa « sábado » ?	samedi	mars / octobre / mercredi	sábado : samedi. Thème : le calendrier.	oui	
+2	Comment dit-on « samedi » en espagnol ? (le calendrier)	sábado	septiembre / diciembre / miércoles	samedi : sábado.	oui	
+1	¿Qué significa « domingo » ?	dimanche	l'hiver / l'année / mai	domingo : dimanche. Thème : le calendrier.	oui	
+2	Comment dit-on « dimanche » en espagnol ? (le calendrier)	domingo	sábado / la primavera / la semana	dimanche : domingo.	oui	
+1	¿Qué significa « enero » ?	janvier	novembre / mardi / la semaine	enero : janvier. Thème : le calendrier.	oui	
+2	Comment dit-on « janvier » en espagnol ? (le calendrier)	enero	el fin de semana / la primavera / miércoles	janvier : enero.	oui	
+1	¿Qué significa « febrero » ?	février	l'automne / lundi / le printemps	febrero : février. Thème : le calendrier.	oui	
+2	Comment dit-on « février » en espagnol ? (le calendrier)	febrero	mayo / el mes / jueves	février : febrero.	oui	
+1	¿Qué significa « marzo » ?	mars	le mois / jeudi / octobre	marzo : mars. Thème : le calendrier.	oui	
+2	Comment dit-on « mars » en espagnol ? (le calendrier)	marzo	el año / el fin de semana / el mes	mars : marzo.	oui	
+1	¿Qué significa « abril » ?	avril	l'année / lundi / décembre	abril : avril. Thème : le calendrier.	oui	
+2	Comment dit-on « avril » en espagnol ? (le calendrier)	abril	el fin de semana / enero / el verano	avril : abril.	oui	
+1	¿Qué significa « mayo » ?	mai	septembre / l'année / lundi	mayo : mai. Thème : le calendrier.	oui	
+2	Comment dit-on « mai » en espagnol ? (le calendrier)	mayo	hoy / enero / julio	mai : mayo.	oui	
+1	¿Qué significa « junio » ?	juin	mai / jeudi / mardi	junio : juin. Thème : le calendrier.	oui	
+2	Comment dit-on « juin » en espagnol ? (le calendrier)	junio	ayer / jueves / hoy	juin : junio.	oui	
+1	¿Qué significa « julio » ?	juillet	dimanche / octobre / avril	julio : juillet. Thème : le calendrier.	oui	
+2	Comment dit-on « juillet » en espagnol ? (le calendrier)	julio	febrero / enero / mayo	juillet : julio.	oui	
+1	¿Qué significa « agosto » ?	août	le printemps / septembre / dimanche	agosto : août. Thème : le calendrier.	oui	
+2	Comment dit-on « août » en espagnol ? (le calendrier)	agosto	enero / domingo / sábado	août : agosto.	oui	
+1	¿Qué significa « septiembre » ?	septembre	le week-end / dimanche / jeudi	septiembre : septembre. Thème : le calendrier.	oui	
+2	Comment dit-on « septembre » en espagnol ? (le calendrier)	septiembre	mañana / la primavera / junio	septembre : septiembre.	oui	
+1	¿Qué significa « octubre » ?	octobre	l'automne / septembre / lundi	octubre : octobre. Thème : le calendrier.	oui	
+2	Comment dit-on « octobre » en espagnol ? (le calendrier)	octubre	el invierno / el fin de semana / febrero	octobre : octubre.	oui	
+1	¿Qué significa « noviembre » ?	novembre	l'été / septembre / dimanche	noviembre : novembre. Thème : le calendrier.	oui	
+2	Comment dit-on « novembre » en espagnol ? (le calendrier)	noviembre	lunes / enero / diciembre	novembre : noviembre.	oui	
+1	¿Qué significa « diciembre » ?	décembre	demain / juillet / le week-end	diciembre : décembre. Thème : le calendrier.	oui	
+2	Comment dit-on « décembre » en espagnol ? (le calendrier)	diciembre	viernes / junio / el año	décembre : diciembre.	oui	
+1	¿Qué significa « la primavera » ?	le printemps	février / samedi / avril	la primavera : le printemps. Thème : le calendrier.	oui	
+2	Comment dit-on « le printemps » en espagnol ? (le calendrier)	la primavera	noviembre / jueves / hoy	le printemps : la primavera.	oui	
+1	¿Qué significa « el verano » ?	l'été	avril / février / dimanche	el verano : l'été. Thème : le calendrier.	oui	
+2	Comment dit-on « l'été » en espagnol ? (le calendrier)	el verano	mayo / el otoño / el mes	l'été : el verano.	oui	
+1	¿Qué significa « el otoño » ?	l'automne	novembre / l'hiver / aujourd'hui	el otoño : l'automne. Thème : le calendrier.	oui	
+2	Comment dit-on « l'automne » en espagnol ? (le calendrier)	el otoño	mayo / sábado / ayer	l'automne : el otoño.	oui	
+1	¿Qué significa « el invierno » ?	l'hiver	juillet / demain / samedi	el invierno : l'hiver. Thème : le calendrier.	oui	
+2	Comment dit-on « l'hiver » en espagnol ? (le calendrier)	el invierno	septiembre / enero / la semana	l'hiver : el invierno.	oui	
+1	¿Qué significa « hoy » ?	aujourd'hui	avril / mardi / samedi	hoy : aujourd'hui. Thème : le calendrier.	oui	
+2	Comment dit-on « aujourd'hui » en espagnol ? (le calendrier)	hoy	el otoño / octubre / noviembre	aujourd'hui : hoy.	oui	
+1	¿Qué significa « mañana » ?	demain	mars / février / la semaine	mañana : demain. Thème : le calendrier.	oui	
+2	Comment dit-on « demain » en espagnol ? (le calendrier)	mañana	viernes / jueves / agosto	demain : mañana.	oui	
+1	¿Qué significa « ayer » ?	hier	mercredi / jeudi / octobre	ayer : hier. Thème : le calendrier.	oui	
+2	Comment dit-on « hier » en espagnol ? (le calendrier)	ayer	viernes / febrero / hoy	hier : ayer.	oui	
+1	¿Qué significa « la semana » ?	la semaine	demain / mai / février	la semana : la semaine. Thème : le calendrier.	oui	
+2	Comment dit-on « la semaine » en espagnol ? (le calendrier)	la semana	martes / el año / agosto	la semaine : la semana.	oui	
+1	¿Qué significa « el mes » ?	le mois	l'année / janvier / l'automne	el mes : le mois. Thème : le calendrier.	oui	
+2	Comment dit-on « le mois » en espagnol ? (le calendrier)	el mes	el año / septiembre / mañana	le mois : el mes.	oui	
+1	¿Qué significa « el año » ?	l'année	le week-end / janvier / août	el año : l'année. Thème : le calendrier.	oui	
+2	Comment dit-on « l'année » en espagnol ? (le calendrier)	el año	sábado / noviembre / febrero	l'année : el año.	oui	
+1	¿Qué significa « el fin de semana » ?	le week-end	la semaine / demain / l'automne	el fin de semana : le week-end. Thème : le calendrier.	oui	
+2	Comment dit-on « le week-end » en espagnol ? (le calendrier)	el fin de semana	mayo / el verano / el año	le week-end : el fin de semana.	oui	
+2	Busca el intruso: domingo, las sandalias, el invierno, el otoño	las sandalias	domingo / el invierno / el otoño	Les trois autres : le calendrier.	oui	
+2	Busca el intruso: julio, mayo, enero, los pantalones	los pantalones	julio / enero / mayo	Les trois autres : le calendrier.	oui	
+2	Busca el intruso: el invierno, octubre, el otoño, las gafas	las gafas	el invierno / octubre / el otoño	Les trois autres : le calendrier.	oui	
+2	Busca el intruso: noviembre, el jersey, mañana, junio	el jersey	junio / mañana / noviembre	Les trois autres : le calendrier.	oui	
+2	Busca el intruso: julio, febrero, la semana, la camisa	la camisa	julio / febrero / la semana	Les trois autres : le calendrier.	oui	
+2	Busca el intruso: mayo, la semana, la chaqueta, noviembre	la chaqueta	la semana / mayo / noviembre	Les trois autres : le calendrier.	oui	
+1	¿Qué significa « el fútbol » ?	le football	peindre / chanter / le cyclisme	el fútbol : le football. Thème : les loisirs.	oui	
+2	Comment dit-on « le football » en espagnol ? (les loisirs)	el fútbol	leer / el ciclismo / nadar	le football : el fútbol.	oui	
+1	¿Qué significa « el baloncesto » ?	le basket	se promener / le cyclisme / chanter	el baloncesto : le basket. Thème : les loisirs.	oui	
+2	Comment dit-on « le basket » en espagnol ? (les loisirs)	el baloncesto	el ajedrez / pintar / las vacaciones	le basket : el baloncesto.	oui	
+1	¿Qué significa « la natación » ?	la natation	regarder la télé / danser / faire du vélo	la natación : la natation. Thème : les loisirs.	oui	
+2	Comment dit-on « la natation » en espagnol ? (les loisirs)	la natación	cocinar / montar en bici / escuchar música	la natation : la natación.	oui	
+1	¿Qué significa « el ciclismo » ?	le cyclisme	regarder la télé / dessiner / la natation	el ciclismo : le cyclisme. Thème : les loisirs.	oui	
+2	Comment dit-on « le cyclisme » en espagnol ? (les loisirs)	el ciclismo	cantar / leer / pasear	le cyclisme : el ciclismo.	oui	
+1	¿Qué significa « bailar » ?	danser	dessiner / les jeux vidéo / les vacances	bailar : danser. Thème : les loisirs.	oui	
+2	Comment dit-on « danser » en espagnol ? (les loisirs)	bailar	pintar / montar en bici / nadar	danser : bailar.	oui	
+1	¿Qué significa « cantar » ?	chanter	écouter de la musique / se promener / regarder la télé	cantar : chanter. Thème : les loisirs.	oui	
+2	Comment dit-on « chanter » en espagnol ? (les loisirs)	cantar	montar en bici / bailar / pintar	chanter : cantar.	oui	
+1	¿Qué significa « nadar » ?	nager	se promener / la natation / les jeux vidéo	nadar : nager. Thème : les loisirs.	oui	
+2	Comment dit-on « nager » en espagnol ? (les loisirs)	nadar	viajar / cantar / montar en bici	nager : nadar.	oui	
+1	¿Qué significa « leer » ?	lire	la natation / faire du vélo / le cyclisme	leer : lire. Thème : les loisirs.	oui	
+2	Comment dit-on « lire » en espagnol ? (les loisirs)	leer	el ajedrez / las vacaciones / cocinar	lire : leer.	oui	
+1	¿Qué significa « dibujar » ?	dessiner	chanter / le football / jouer aux cartes	dibujar : dessiner. Thème : les loisirs.	oui	
+2	Comment dit-on « dessiner » en espagnol ? (les loisirs)	dibujar	los videojuegos / nadar / el fútbol	dessiner : dibujar.	oui	
+1	¿Qué significa « pintar » ?	peindre	écouter de la musique / jouer aux cartes / la natation	pintar : peindre. Thème : les loisirs.	oui	
+2	Comment dit-on « peindre » en espagnol ? (les loisirs)	pintar	viajar / las vacaciones / cantar	peindre : pintar.	oui	
+1	¿Qué significa « cocinar » ?	cuisiner	lire / écouter de la musique / le football	cocinar : cuisiner. Thème : les loisirs.	oui	
+2	Comment dit-on « cuisiner » en espagnol ? (les loisirs)	cocinar	pintar / cantar / jugar a las cartas	cuisiner : cocinar.	oui	
+1	¿Qué significa « viajar » ?	voyager	le cyclisme / regarder la télé / se promener	viajar : voyager. Thème : les loisirs.	oui	
+2	Comment dit-on « voyager » en espagnol ? (les loisirs)	viajar	pasear / el ajedrez / bailar	voyager : viajar.	oui	
+1	¿Qué significa « pasear » ?	se promener	les échecs / dessiner / lire	pasear : se promener. Thème : les loisirs.	oui	
+2	Comment dit-on « se promener » en espagnol ? (les loisirs)	pasear	leer / cantar / bailar	se promener : pasear.	oui	
+1	¿Qué significa « montar en bici » ?	faire du vélo	chanter / dessiner / regarder la télé	montar en bici : faire du vélo. Thème : les loisirs.	oui	
+2	Comment dit-on « faire du vélo » en espagnol ? (les loisirs)	montar en bici	jugar a las cartas / escuchar música / leer	faire du vélo : montar en bici.	oui	
+1	¿Qué significa « ver la tele » ?	regarder la télé	chanter / faire du vélo / les jeux vidéo	ver la tele : regarder la télé. Thème : les loisirs.	oui	
+2	Comment dit-on « regarder la télé » en espagnol ? (les loisirs)	ver la tele	el baloncesto / bailar / cantar	regarder la télé : ver la tele.	oui	
+1	¿Qué significa « escuchar música » ?	écouter de la musique	voyager / nager / le football	escuchar música : écouter de la musique. Thème : les loisirs.	oui	
+2	Comment dit-on « écouter de la musique » en espagnol ? (les loisirs)	escuchar música	pintar / nadar / pasear	écouter de la musique : escuchar música.	oui	
+1	¿Qué significa « jugar a las cartas » ?	jouer aux cartes	le football / danser / regarder la télé	jugar a las cartas : jouer aux cartes. Thème : les loisirs.	oui	
+2	Comment dit-on « jouer aux cartes » en espagnol ? (les loisirs)	jugar a las cartas	dibujar / bailar / la natación	jouer aux cartes : jugar a las cartas.	oui	
+1	¿Qué significa « los videojuegos » ?	les jeux vidéo	regarder la télé / cuisiner / chanter	los videojuegos : les jeux vidéo. Thème : les loisirs.	oui	
+2	Comment dit-on « les jeux vidéo » en espagnol ? (les loisirs)	los videojuegos	la natación / el ajedrez / nadar	les jeux vidéo : los videojuegos.	oui	
+1	¿Qué significa « el ajedrez » ?	les échecs	regarder la télé / nager / voyager	el ajedrez : les échecs. Thème : les loisirs.	oui	
+2	Comment dit-on « les échecs » en espagnol ? (les loisirs)	el ajedrez	escuchar música / ver la tele / la natación	les échecs : el ajedrez.	oui	
+1	¿Qué significa « las vacaciones » ?	les vacances	les échecs / danser / dessiner	las vacaciones : les vacances. Thème : les loisirs.	oui	
+2	Comment dit-on « les vacances » en espagnol ? (les loisirs)	las vacaciones	la natación / bailar / el ajedrez	les vacances : las vacaciones.	oui	
+2	Busca el intruso: las sandalias, el ciclismo, dibujar, la natación	las sandalias	el ciclismo / la natación / dibujar	Les trois autres : les loisirs.	oui	
+2	Busca el intruso: las botas, escuchar música, la natación, montar en bici	las botas	montar en bici / escuchar música / la natación	Les trois autres : les loisirs.	oui	
+2	Busca el intruso: bailar, el fútbol, escuchar música, la camiseta	la camiseta	escuchar música / el fútbol / bailar	Les trois autres : les loisirs.	oui	
+2	Busca el intruso: los videojuegos, leer, pasear, la gorra	la gorra	los videojuegos / pasear / leer	Les trois autres : les loisirs.	oui	
+2	Busca el intruso: montar en bici, el vestido, pasear, cocinar	el vestido	cocinar / montar en bici / pasear	Les trois autres : les loisirs.	oui	
+2	Busca el intruso: nadar, escuchar música, jugar a las cartas, el chándal	el chándal	nadar / escuchar música / jugar a las cartas	Les trois autres : les loisirs.	oui	
+1	¿Qué significa « el médico » ?	le médecin	le serveur / le chanteur / le pompier	el médico : le médecin. Thème : les métiers.	oui	
+2	Comment dit-on « le médecin » en espagnol ? (les métiers)	el médico	el vendedor / el actor / el policía	le médecin : el médico.	oui	
+1	¿Qué significa « el enfermero » ?	l'infirmier	le pompier / le policier / l'agriculteur	el enfermero : l'infirmier. Thème : les métiers.	oui	
+2	Comment dit-on « l'infirmier » en espagnol ? (les métiers)	el enfermero	el escritor / el actor / el policía	l'infirmier : el enfermero.	oui	
+1	¿Qué significa « el cocinero » ?	le cuisinier	le boulanger / l'agriculteur / le médecin	el cocinero : le cuisinier. Thème : les métiers.	oui	
+2	Comment dit-on « le cuisinier » en espagnol ? (les métiers)	el cocinero	el periodista / el camarero / el abogado	le cuisinier : el cocinero.	oui	
+1	¿Qué significa « el camarero » ?	le serveur	l'agriculteur / le journaliste / l'écrivain	el camarero : le serveur. Thème : les métiers.	oui	
+2	Comment dit-on « le serveur » en espagnol ? (les métiers)	el camarero	el peluquero / el actor / el bombero	le serveur : el camarero.	oui	
+1	¿Qué significa « el panadero » ?	le boulanger	l'acteur / le cuisinier / le médecin	el panadero : le boulanger. Thème : les métiers.	oui	
+2	Comment dit-on « le boulanger » en espagnol ? (les métiers)	el panadero	el policía / el actor / el cocinero	le boulanger : el panadero.	oui	
+1	¿Qué significa « el bombero » ?	le pompier	le cuisinier / le coiffeur / le policier	el bombero : le pompier. Thème : les métiers.	oui	
+2	Comment dit-on « le pompier » en espagnol ? (les métiers)	el bombero	el periodista / el abogado / el camarero	le pompier : el bombero.	oui	
+1	¿Qué significa « el policía » ?	le policier	le pompier / le journaliste / le serveur	el policía : le policier. Thème : les métiers.	oui	
+2	Comment dit-on « le policier » en espagnol ? (les métiers)	el policía	el camarero / el escritor / el panadero	le policier : el policía.	oui	
+1	¿Qué significa « el periodista » ?	le journaliste	le peintre / le cuisinier / le chanteur	el periodista : le journaliste. Thème : les métiers.	oui	
+2	Comment dit-on « le journaliste » en espagnol ? (les métiers)	el periodista	el camarero / el agricultor / el policía	le journaliste : el periodista.	oui	
+1	¿Qué significa « el pintor » ?	le peintre	l'agriculteur / l'infirmier / l'avocat (métier)	el pintor : le peintre. Thème : les métiers.	oui	
+2	Comment dit-on « le peintre » en espagnol ? (les métiers)	el pintor	el cocinero / el vendedor / el escritor	le peintre : el pintor.	oui	
+1	¿Qué significa « el cantante » ?	le chanteur	le peintre / le boulanger / le policier	el cantante : le chanteur. Thème : les métiers.	oui	
+2	Comment dit-on « le chanteur » en espagnol ? (les métiers)	el cantante	el actor / el agricultor / el médico	le chanteur : el cantante.	oui	
+1	¿Qué significa « el escritor » ?	l'écrivain	l'agriculteur / l'infirmier / le boulanger	el escritor : l'écrivain. Thème : les métiers.	oui	
+2	Comment dit-on « l'écrivain » en espagnol ? (les métiers)	el escritor	el peluquero / el abogado / el cantante	l'écrivain : el escritor.	oui	
+1	¿Qué significa « el agricultor » ?	l'agriculteur	le pompier / le cuisinier / l'avocat (métier)	el agricultor : l'agriculteur. Thème : les métiers.	oui	
+2	Comment dit-on « l'agriculteur » en espagnol ? (les métiers)	el agricultor	el policía / el camarero / el vendedor	l'agriculteur : el agricultor.	oui	
+1	¿Qué significa « el vendedor » ?	le vendeur	le coiffeur / l'avocat (métier) / le médecin	el vendedor : le vendeur. Thème : les métiers.	oui	
+2	Comment dit-on « le vendeur » en espagnol ? (les métiers)	el vendedor	el agricultor / el periodista / el abogado	le vendeur : el vendedor.	oui	
+1	¿Qué significa « el abogado » ?	l'avocat (métier)	le pompier / le coiffeur / le cuisinier	el abogado : l'avocat (métier). Thème : les métiers.	oui	
+2	Comment dit-on « l'avocat (métier) » en espagnol ? (les métiers)	el abogado	el pintor / el bombero / el policía	l'avocat (métier) : el abogado.	oui	
+1	¿Qué significa « el peluquero » ?	le coiffeur	l'avocat (métier) / le médecin / le cuisinier	el peluquero : le coiffeur. Thème : les métiers.	oui	
+2	Comment dit-on « le coiffeur » en espagnol ? (les métiers)	el peluquero	el panadero / el actor / el periodista	le coiffeur : el peluquero.	oui	
+1	¿Qué significa « el actor » ?	l'acteur	l'infirmier / l'avocat (métier) / le médecin	el actor : l'acteur. Thème : les métiers.	oui	
+2	Comment dit-on « l'acteur » en espagnol ? (les métiers)	el actor	el cocinero / el cantante / el enfermero	l'acteur : el actor.	oui	
+2	Busca el intruso: los zapatos, el médico, el peluquero, el cocinero	los zapatos	el cocinero / el médico / el peluquero	Les trois autres : les métiers.	oui	
+2	Busca el intruso: el vendedor, la chaqueta, el médico, el policía	la chaqueta	el vendedor / el policía / el médico	Les trois autres : les métiers.	oui	
+2	Busca el intruso: el actor, el médico, el agricultor, el vestido	el vestido	el agricultor / el actor / el médico	Les trois autres : les métiers.	oui	
+2	Busca el intruso: el vendedor, el cocinero, los guantes, el pintor	los guantes	el pintor / el cocinero / el vendedor	Les trois autres : les métiers.	oui	
+2	Busca el intruso: el cocinero, el peluquero, el abogado, los vaqueros	los vaqueros	el peluquero / el abogado / el cocinero	Les trois autres : les métiers.	oui	
+1	¿Qué significa « escucha » ?	écoute	je ne comprends pas / regarde / tais-toi	escucha : écoute. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « écoute » en espagnol ? (la classe en espagnol)	escucha	más despacio / lee / mira	écoute : escucha.	oui	
+1	¿Qué significa « repite » ?	répète	comment dit-on ? / je ne comprends pas / plus lentement	repite : répète. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « répète » en espagnol ? (la classe en espagnol)	repite	no entiendo / cállate / más despacio	répète : repite.	oui	
+1	¿Qué significa « escribe » ?	écris	assieds-toi / plus lentement / lis	escribe : écris. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « écris » en espagnol ? (la classe en espagnol)	escribe	mira / tengo una pregunta / no entiendo	écris : escribe.	oui	
+1	¿Qué significa « lee » ?	lis	j'ai une question / écris / je ne comprends pas	lee : lis. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « lis » en espagnol ? (la classe en espagnol)	lee	tengo una pregunta / abre el libro / siéntate	lis : lee.	oui	
+1	¿Qué significa « mira » ?	regarde	assieds-toi / lis / ferme la porte	mira : regarde. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « regarde » en espagnol ? (la classe en espagnol)	mira	siéntate / levanta la mano / tengo una pregunta	regarde : mira.	oui	
+1	¿Qué significa « abre el libro » ?	ouvre le livre	écris / écoute / comment dit-on ?	abre el libro : ouvre le livre. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « ouvre le livre » en espagnol ? (la classe en espagnol)	abre el libro	escribe / no entiendo / ¿cómo se dice?	ouvre le livre : abre el libro.	oui	
+1	¿Qué significa « cierra la puerta » ?	ferme la porte	regarde / tais-toi / plus lentement	cierra la puerta : ferme la porte. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « ferme la porte » en espagnol ? (la classe en espagnol)	cierra la puerta	escucha / ¿cómo se dice? / mira	ferme la porte : cierra la puerta.	oui	
+1	¿Qué significa « levanta la mano » ?	lève la main	je ne comprends pas / regarde / tais-toi	levanta la mano : lève la main. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « lève la main » en espagnol ? (la classe en espagnol)	levanta la mano	mira / ¿cómo se dice? / escucha	lève la main : levanta la mano.	oui	
+1	¿Qué significa « cállate » ?	tais-toi	j'ai une question / écoute / répète	cállate : tais-toi. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « tais-toi » en espagnol ? (la classe en espagnol)	cállate	más despacio / lee / tengo una pregunta	tais-toi : cállate.	oui	
+1	¿Qué significa « siéntate » ?	assieds-toi	lis / lève la main / regarde	siéntate : assieds-toi. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « assieds-toi » en espagnol ? (la classe en espagnol)	siéntate	lee / escribe / tengo una pregunta	assieds-toi : siéntate.	oui	
+1	¿Qué significa « no entiendo » ?	je ne comprends pas	lis / ouvre le livre / écris	no entiendo : je ne comprends pas. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « je ne comprends pas » en espagnol ? (la classe en espagnol)	no entiendo	cierra la puerta / levanta la mano / escucha	je ne comprends pas : no entiendo.	oui	
+1	¿Qué significa « ¿cómo se dice? » ?	comment dit-on ?	ouvre le livre / écris / répète	¿cómo se dice? : comment dit-on ?. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « comment dit-on ? » en espagnol ? (la classe en espagnol)	¿cómo se dice?	no entiendo / escribe / tengo una pregunta	comment dit-on ? : ¿cómo se dice?.	oui	
+1	¿Qué significa « más despacio » ?	plus lentement	ouvre le livre / comment dit-on ? / assieds-toi	más despacio : plus lentement. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « plus lentement » en espagnol ? (la classe en espagnol)	más despacio	cierra la puerta / escribe / tengo una pregunta	plus lentement : más despacio.	oui	
+1	¿Qué significa « tengo una pregunta » ?	j'ai une question	je ne comprends pas / lis / plus lentement	tengo una pregunta : j'ai une question. Thème : la classe en espagnol.	oui	
+2	Comment dit-on « j'ai une question » en espagnol ? (la classe en espagnol)	tengo una pregunta	más despacio / siéntate / cállate	j'ai une question : tengo una pregunta.	oui	
+2	Busca el intruso: escucha, la chaqueta, siéntate, levanta la mano	la chaqueta	siéntate / escucha / levanta la mano	Les trois autres : la classe en espagnol.	oui	
+2	Busca el intruso: siéntate, no entiendo, escribe, los guantes	los guantes	escribe / siéntate / no entiendo	Les trois autres : la classe en espagnol.	oui	
+2	Busca el intruso: cierra la puerta, lee, la gorra, más despacio	la gorra	lee / cierra la puerta / más despacio	Les trois autres : la classe en espagnol.	oui	
+2	Busca el intruso: mira, la chaqueta, ¿cómo se dice?, escucha	la chaqueta	escucha / ¿cómo se dice? / mira	Les trois autres : la classe en espagnol.	oui	
+2	¿Cuál es lo contrario de « alto » ?	bajo	malo / después / barato	alto / bajo.	oui	
+2	¿Cuál es lo contrario de « gordo » ?	delgado	poco / frío / lento	gordo / delgado.	oui	
+2	¿Cuál es lo contrario de « grande » ?	pequeño	sucio / después / salir	grande / pequeño.	oui	
+2	¿Cuál es lo contrario de « joven » ?	viejo	barato / débil / malo	joven / viejo.	oui	
+2	¿Cuál es lo contrario de « guapo » ?	feo	pequeño / lejos / vacío	guapo / feo.	oui	
+2	¿Cuál es lo contrario de « bueno » ?	malo	triste / cerrar / cerrado	bueno / malo.	oui	
+2	¿Cuál es lo contrario de « caliente » ?	frío	poco / lento / delgado	caliente / frío.	oui	
+2	¿Cuál es lo contrario de « largo » ?	corto	delgado / malo / viejo	largo / corto.	oui	
+2	¿Cuál es lo contrario de « rápido » ?	lento	nunca / antipático / detrás	rápido / lento.	oui	
+2	¿Cuál es lo contrario de « fácil » ?	difícil	barato / corto / bajo	fácil / difícil.	oui	
+2	¿Cuál es lo contrario de « nuevo » ?	antiguo	izquierda / nunca / feo	nuevo / antiguo.	oui	
+2	¿Cuál es lo contrario de « limpio » ?	sucio	bajo / delgado / barato	limpio / sucio.	oui	
+2	¿Cuál es lo contrario de « abierto » ?	cerrado	después / sucio / detrás	abierto / cerrado.	oui	
+2	¿Cuál es lo contrario de « lleno » ?	vacío	nunca / tarde / corto	lleno / vacío.	oui	
+2	¿Cuál es lo contrario de « rico » ?	pobre	triste / nunca / antiguo	rico / pobre.	oui	
+2	¿Cuál es lo contrario de « fuerte » ?	débil	lejos / cerrado / cerrar	fuerte / débil.	oui	
+2	¿Cuál es lo contrario de « contento » ?	triste	bajar / antipático / tarde	contento / triste.	oui	
+2	¿Cuál es lo contrario de « simpático » ?	antipático	izquierda / bajar / detrás	simpático / antipático.	oui	
+2	¿Cuál es lo contrario de « trabajador » ?	perezoso	triste / cerrar / oscuro	trabajador / perezoso.	oui	
+2	¿Cuál es lo contrario de « claro » ?	oscuro	barato / cerrar / cerrado	claro / oscuro.	oui	
+2	¿Cuál es lo contrario de « caro » ?	barato	antipático / vacío / fuera	caro / barato.	oui	
+2	¿Cuál es lo contrario de « temprano » ?	tarde	cerrado / salir / pequeño	temprano / tarde.	oui	
+2	¿Cuál es lo contrario de « mucho » ?	poco	oscuro / después / cerrar	mucho / poco.	oui	
+2	¿Cuál es lo contrario de « siempre » ?	nunca	bajar / después / terminar	siempre / nunca.	oui	
+2	¿Cuál es lo contrario de « antes » ?	después	cerrar / debajo / antipático	antes / después.	oui	
+2	¿Cuál es lo contrario de « dentro » ?	fuera	cerrar / lejos / perezoso	dentro / fuera.	oui	
+2	¿Cuál es lo contrario de « encima » ?	debajo	poco / cerrado / salir	encima / debajo.	oui	
+2	¿Cuál es lo contrario de « delante » ?	detrás	salir / nunca / bajo	delante / detrás.	oui	
+2	¿Cuál es lo contrario de « cerca » ?	lejos	pequeño / lento / antipático	cerca / lejos.	oui	
+2	¿Cuál es lo contrario de « derecha » ?	izquierda	terminar / fuera / frío	derecha / izquierda.	oui	
+2	¿Cuál es lo contrario de « empezar » ?	terminar	oscuro / cerrado / corto	empezar / terminar.	oui	
+2	¿Cuál es lo contrario de « subir » ?	bajar	difícil / lento / detrás	subir / bajar.	oui	
+2	¿Cuál es lo contrario de « entrar » ?	salir	cerrado / barato / lento	entrar / salir.	oui	
+2	¿Cuál es lo contrario de « abrir » ?	cerrar	izquierda / fuera / vacío	abrir / cerrar.	oui	
+3	¿Cuál es un sinónimo de « bonito » ?	lindo	el pelo / acabar / la planta	bonito / lindo.	oui	
+3	¿Cuál es un sinónimo de « flaco » ?	delgado	volver / el pelo / lindo	flaco / delgado.	oui	
+3	¿Cuál es un sinónimo de « contento » ?	alegre	responder / volver / lindo	contento / alegre.	oui	
+3	¿Cuál es un sinónimo de « empezar » ?	comenzar	responder / el pelo / viejo	empezar / comenzar.	oui	
+3	¿Cuál es un sinónimo de « terminar » ?	acabar	responder / viejo / me encanta	terminar / acabar.	oui	
+3	¿Cuál es un sinónimo de « el colegio » ?	la escuela	me encanta / la planta / lindo	el colegio / la escuela.	oui	
+3	¿Cuál es un sinónimo de « el piso » ?	la planta	volver / charlar / lindo	el piso / la planta.	oui	
+3	¿Cuál es un sinónimo de « me chifla » ?	me encanta	comenzar / el pelo / charlar	me chifla / me encanta.	oui	
+3	¿Cuál es un sinónimo de « hablar » ?	charlar	delgado / la cara / el pelo	hablar / charlar.	oui	
+3	¿Cuál es un sinónimo de « contestar » ?	responder	la cara / viejo / la escuela	contestar / responder.	oui	
+3	¿Cuál es un sinónimo de « regresar » ?	volver	la cara / viejo / la escuela	regresar / volver.	oui	
+3	¿Cuál es un sinónimo de « el cabello » ?	el pelo	la cara / volver / comenzar	el cabello / el pelo.	oui	
+3	¿Cuál es un sinónimo de « el rostro » ?	la cara	delgado / charlar / me encanta	el rostro / la cara.	oui	
+3	¿Cuál es un sinónimo de « anciano » ?	viejo	alegre / charlar / comenzar	anciano / viejo.	oui	
+1	¿Cómo se escribe 0?	cero	dos / veinte / diez	0 : cero.	oui	
+1	¿Cómo se escribe 1?	uno	tres / veintiuno / cero	1 : uno.	oui	
+1	¿Cómo se escribe 2?	dos	tres / uno / doce	2 : dos.	oui	
+1	¿Cómo se escribe 3?	tres	trece / cuatro / cinco	3 : tres.	oui	
+1	¿Cómo se escribe 4?	cuatro	cinco / veinticuatro / catorce	4 : cuatro.	oui	
+1	¿Cómo se escribe 5?	cinco	veinticinco / siete / quince	5 : cinco.	oui	
+1	¿Cómo se escribe 6?	seis	cinco / siete / ocho	6 : seis.	oui	
+1	¿Cómo se escribe 7?	siete	ocho / seis / diecisiete	7 : siete.	oui	
+1	¿Cómo se escribe 8?	ocho	nueve / diez / veintiocho	8 : ocho.	oui	
+1	¿Cómo se escribe 9?	nueve	once / veintinueve / diecinueve	9 : nueve.	oui	
+1	¿Cómo se escribe 10?	diez	nueve / doce / uno	10 : diez.	oui	
+1	¿Cómo se escribe 11?	once	uno / veintiuno / diez	11 : once.	oui	
+1	¿Cómo se escribe 12?	doce	treinta y dos / veintiuno / catorce	12 : doce.	oui	
+1	¿Cómo se escribe 13?	trece	quince / veintitrés / doce	13 : trece.	oui	
+1	¿Cómo se escribe 14?	catorce	trece / veinticuatro / cuatro	14 : catorce.	oui	
+1	¿Cómo se escribe 15?	quince	catorce / treinta y cinco / cincuenta y uno	15 : quince.	oui	
+1	¿Cómo se escribe 16?	dieciséis	diecisiete / quince / dieciocho	16 : dieciséis.	oui	
+1	¿Cómo se escribe 17?	diecisiete	setenta y uno / dieciocho / treinta y siete	17 : diecisiete.	oui	
+1	¿Cómo se escribe 18?	dieciocho	treinta y ocho / veinte / ochenta y uno	18 : dieciocho.	oui	
+1	¿Cómo se escribe 19?	diecinueve	noventa y uno / treinta y nueve / dieciocho	19 : diecinueve.	oui	
+1	¿Cómo se escribe 20?	veinte	veintidós / treinta / diez	20 : veinte.	oui	
+2	¿Cómo se escribe 21?	veintiuno	treinta y uno / doce / cuarenta y uno	21 : veintiuno.	oui	
+2	¿Cómo se escribe 22?	veintidós	cuarenta y dos / veintitrés / treinta y dos	22 : veintidós.	oui	
+2	¿Cómo se escribe 23?	veintitrés	trece / treinta y dos / treinta y tres	23 : veintitrés.	oui	
+2	¿Cómo se escribe 24?	veinticuatro	cuarenta y dos / treinta y cuatro / veintiséis	24 : veinticuatro.	oui	
+2	¿Cómo se escribe 25?	veinticinco	cuarenta y cinco / treinta y cinco / veinticuatro	25 : veinticinco.	oui	
+2	¿Cómo se escribe 26?	veintiséis	veintiocho / treinta y seis / veintisiete	26 : veintiséis.	oui	
+2	¿Cómo se escribe 27?	veintisiete	treinta y siete / veintiocho / setenta y dos	27 : veintisiete.	oui	
+2	¿Cómo se escribe 28?	veintiocho	veintinueve / treinta y ocho / treinta	28 : veintiocho.	oui	
+2	¿Cómo se escribe 29?	veintinueve	treinta / cuarenta y nueve / veintiocho	29 : veintinueve.	oui	
+2	¿Cómo se escribe 30?	treinta	treinta y uno / tres / veintinueve	30 : treinta.	oui	
+2	¿Cómo se escribe 31?	treinta y uno	cuarenta y uno / veintiuno / trece	31 : treinta y uno.	oui	
+2	¿Cómo se escribe 32?	treinta y dos	treinta y tres / treinta y cuatro / veintitrés	32 : treinta y dos.	oui	
+2	¿Cómo se escribe 33?	treinta y tres	treinta y dos / treinta y cuatro / cuarenta y tres	33 : treinta y tres.	oui	
+2	¿Cómo se escribe 34?	treinta y cuatro	veinticuatro / cuarenta y tres / treinta y tres	34 : treinta y cuatro.	oui	
+2	¿Cómo se escribe 35?	treinta y cinco	cuarenta y cinco / treinta y seis / veinticinco	35 : treinta y cinco.	oui	
+2	¿Cómo se escribe 36?	treinta y seis	cincuenta y seis / treinta y siete / sesenta y tres	36 : treinta y seis.	oui	
+2	¿Cómo se escribe 37?	treinta y siete	treinta y ocho / treinta y nueve / treinta y seis	37 : treinta y siete.	oui	
+2	¿Cómo se escribe 38?	treinta y ocho	cuarenta / cuarenta y ocho / ochenta y tres	38 : treinta y ocho.	oui	
+2	¿Cómo se escribe 39?	treinta y nueve	treinta y ocho / veintinueve / cuarenta y uno	39 : treinta y nueve.	oui	
+2	¿Cómo se escribe 40?	cuarenta	cincuenta / treinta y nueve / treinta	40 : cuarenta.	oui	
+2	¿Cómo se escribe 41?	cuarenta y uno	sesenta y uno / cincuenta y uno / cuarenta	41 : cuarenta y uno.	oui	
+2	¿Cómo se escribe 42?	cuarenta y dos	cuarenta y cuatro / cuarenta y uno / cincuenta y dos	42 : cuarenta y dos.	oui	
+2	¿Cómo se escribe 43?	cuarenta y tres	cuarenta y cuatro / cuarenta y cinco / cincuenta y tres	43 : cuarenta y tres.	oui	
+2	¿Cómo se escribe 44?	cuarenta y cuatro	cuarenta y seis / cincuenta y cuatro / sesenta y cuatro	44 : cuarenta y cuatro.	oui	
+2	¿Cómo se escribe 45?	cuarenta y cinco	cuarenta y seis / cuarenta y siete / sesenta y cinco	45 : cuarenta y cinco.	oui	
+2	¿Cómo se escribe 46?	cuarenta y seis	cuarenta y ocho / sesenta y cuatro / sesenta y seis	46 : cuarenta y seis.	oui	
+2	¿Cómo se escribe 47?	cuarenta y siete	cuarenta y seis / cincuenta y siete / treinta y siete	47 : cuarenta y siete.	oui	
+2	¿Cómo se escribe 48?	cuarenta y ocho	treinta y ocho / cuarenta y nueve / sesenta y ocho	48 : cuarenta y ocho.	oui	
+2	¿Cómo se escribe 49?	cuarenta y nueve	noventa y cuatro / treinta y nueve / cincuenta y nueve	49 : cuarenta y nueve.	oui	
+2	¿Cómo se escribe 50?	cincuenta	setenta / cinco / cuarenta y nueve	50 : cincuenta.	oui	
+2	¿Cómo se escribe 51?	cincuenta y uno	cuarenta y uno / sesenta y uno / cincuenta y dos	51 : cincuenta y uno.	oui	
+2	¿Cómo se escribe 52?	cincuenta y dos	cincuenta y tres / sesenta y dos / setenta y dos	52 : cincuenta y dos.	oui	
+2	¿Cómo se escribe 53?	cincuenta y tres	cincuenta y cuatro / sesenta y tres / setenta y tres	53 : cincuenta y tres.	oui	
+2	¿Cómo se escribe 54?	cincuenta y cuatro	sesenta y cuatro / cincuenta y cinco / cuarenta y cuatro	54 : cincuenta y cuatro.	oui	
+2	¿Cómo se escribe 55?	cincuenta y cinco	sesenta y cinco / cuarenta y cinco / setenta y cinco	55 : cincuenta y cinco.	oui	
+2	¿Cómo se escribe 56?	cincuenta y seis	setenta y seis / cincuenta y siete / cincuenta y cinco	56 : cincuenta y seis.	oui	
+2	¿Cómo se escribe 57?	cincuenta y siete	cuarenta y siete / cincuenta y nueve / sesenta y siete	57 : cincuenta y siete.	oui	
+2	¿Cómo se escribe 58?	cincuenta y ocho	sesenta y ocho / cincuenta y siete / cincuenta y nueve	58 : cincuenta y ocho.	oui	
+2	¿Cómo se escribe 59?	cincuenta y nueve	sesenta y uno / sesenta y nueve / cincuenta y ocho	59 : cincuenta y nueve.	oui	
+3	¿Cómo se escribe 60?	sesenta	seis / cincuenta / sesenta y dos	60 : sesenta.	oui	
+3	¿Cómo se escribe 61?	sesenta y uno	sesenta y tres / dieciséis / setenta y uno	61 : sesenta y uno.	oui	
+3	¿Cómo se escribe 62?	sesenta y dos	veintiséis / cincuenta y dos / ochenta y dos	62 : sesenta y dos.	oui	
+3	¿Cómo se escribe 63?	sesenta y tres	ochenta y tres / setenta y tres / cincuenta y tres	63 : sesenta y tres.	oui	
+3	¿Cómo se escribe 64?	sesenta y cuatro	sesenta y cinco / sesenta y seis / cincuenta y cuatro	64 : sesenta y cuatro.	oui	
+3	¿Cómo se escribe 65?	sesenta y cinco	sesenta y cuatro / ochenta y cinco / cincuenta y cinco	65 : sesenta y cinco.	oui	
+3	¿Cómo se escribe 66?	sesenta y seis	cincuenta y seis / sesenta y cinco / ochenta y seis	66 : sesenta y seis.	oui	
+3	¿Cómo se escribe 67?	sesenta y siete	sesenta y ocho / cincuenta y siete / setenta y seis	67 : sesenta y siete.	oui	
+3	¿Cómo se escribe 68?	sesenta y ocho	sesenta y siete / ochenta y seis / setenta	68 : sesenta y ocho.	oui	
+3	¿Cómo se escribe 69?	sesenta y nueve	ochenta y nueve / noventa y seis / setenta	69 : sesenta y nueve.	oui	
+3	¿Cómo se escribe 70?	setenta	setenta y dos / siete / sesenta	70 : setenta.	oui	
+3	¿Cómo se escribe 71?	setenta y uno	sesenta y uno / diecisiete / ochenta y uno	71 : setenta y uno.	oui	
+3	¿Cómo se escribe 72?	setenta y dos	sesenta y dos / noventa y dos / setenta y cuatro	72 : setenta y dos.	oui	
+3	¿Cómo se escribe 73?	setenta y tres	treinta y siete / setenta y cuatro / setenta y cinco	73 : setenta y tres.	oui	
+3	¿Cómo se escribe 74?	setenta y cuatro	ochenta y cuatro / setenta y seis / setenta y cinco	74 : setenta y cuatro.	oui	
+3	¿Cómo se escribe 75?	setenta y cinco	sesenta y cinco / cincuenta y siete / noventa y cinco	75 : setenta y cinco.	oui	
+3	¿Cómo se escribe 76?	setenta y seis	sesenta y seis / sesenta y siete / ochenta y seis	76 : setenta y seis.	oui	
+3	¿Cómo se escribe 77?	setenta y siete	setenta y seis / ochenta y siete / setenta y ocho	77 : setenta y siete.	oui	
+3	¿Cómo se escribe 78?	setenta y ocho	ochenta y ocho / sesenta y ocho / ochenta	78 : setenta y ocho.	oui	
+3	¿Cómo se escribe 79?	setenta y nueve	setenta y ocho / noventa y nueve / ochenta y nueve	79 : setenta y nueve.	oui	
+3	¿Cómo se escribe 80?	ochenta	setenta y nueve / ocho / ochenta y uno	80 : ochenta.	oui	
+3	¿Cómo se escribe 81?	ochenta y uno	dieciocho / ochenta y tres / noventa y uno	81 : ochenta y uno.	oui	
+3	¿Cómo se escribe 82?	ochenta y dos	noventa y dos / ochenta y uno / ochenta y cuatro	82 : ochenta y dos.	oui	
+3	¿Cómo se escribe 83?	ochenta y tres	treinta y ocho / ochenta y cuatro / setenta y tres	83 : ochenta y tres.	oui	
+3	¿Cómo se escribe 84?	ochenta y cuatro	ochenta y seis / cuarenta y ocho / setenta y cuatro	84 : ochenta y cuatro.	oui	
+3	¿Cómo se escribe 85?	ochenta y cinco	setenta y cinco / cincuenta y ocho / ochenta y seis	85 : ochenta y cinco.	oui	
+3	¿Cómo se escribe 86?	ochenta y seis	setenta y seis / ochenta y cinco / ochenta y siete	86 : ochenta y seis.	oui	
+3	¿Cómo se escribe 87?	ochenta y siete	ochenta y seis / ochenta y ocho / setenta y ocho	87 : ochenta y siete.	oui	
+3	¿Cómo se escribe 88?	ochenta y ocho	noventa / setenta y ocho / ochenta y siete	88 : ochenta y ocho.	oui	
+3	¿Cómo se escribe 89?	ochenta y nueve	noventa y uno / setenta y nueve / ochenta y ocho	89 : ochenta y nueve.	oui	
+3	¿Cómo se escribe 90?	noventa	ochenta / noventa y dos / noventa y uno	90 : noventa.	oui	
+3	¿Cómo se escribe 91?	noventa y uno	ochenta y uno / noventa y dos / noventa	91 : noventa y uno.	oui	
+3	¿Cómo se escribe 92?	noventa y dos	noventa y uno / ochenta y dos / veintinueve	92 : noventa y dos.	oui	
+3	¿Cómo se escribe 93?	noventa y tres	noventa y cinco / noventa y dos / noventa y cuatro	93 : noventa y tres.	oui	
+3	¿Cómo se escribe 94?	noventa y cuatro	noventa y tres / noventa y cinco / cuarenta y nueve	94 : noventa y cuatro.	oui	
+3	¿Cómo se escribe 95?	noventa y cinco	noventa y seis / noventa y cuatro / noventa y siete	95 : noventa y cinco.	oui	
+3	¿Cómo se escribe 96?	noventa y seis	noventa y ocho / noventa y siete / noventa y cinco	96 : noventa y seis.	oui	
+3	¿Cómo se escribe 97?	noventa y siete	ochenta y siete / noventa y seis / setenta y nueve	97 : noventa y siete.	oui	
+3	¿Cómo se escribe 98?	noventa y ocho	ochenta y ocho / ochenta y nueve / cien	98 : noventa y ocho.	oui	
+3	¿Cómo se escribe 99?	noventa y nueve	ochenta y nueve / cien / noventa y ocho	99 : noventa y nueve.	oui	
+3	¿Cómo se escribe 100?	cien	uno / noventa y nueve / noventa	100 : cien.	oui	
+3	¿Cómo se escribe 200?	doscientos	novecientos / cincocientos / nuevecientos	200 : doscientos.	oui	
+3	¿Cómo se escribe 300?	trescientos	quinientos / cincocientos / mil	300 : trescientos.	oui	
+3	¿Cómo se escribe 500?	quinientos	cincocientos / cien / nuevecientos	500 : quinientos.	oui	
+3	¿Cómo se escribe 700?	setecientos	quinientos / doscientos / cien	700 : setecientos.	oui	
+3	¿Cómo se escribe 900?	novecientos	trescientos / setecientos / cuatrocientos	900 : novecientos.	oui	
+3	¿Cómo se escribe 1000?	mil	doscientos / cuatrocientos / cincocientos	1000 : mil.	oui	
+3	¿Qué hora es? 3:10	Son las tres y diez	Son las cuatro y diez / Son las tres y veinticinco / Son las cuatro menos diez	Son las tres y diez.	oui	
+3	¿Qué hora es? 7:40	Son las ocho menos veinte	Son las siete y diez / Son las siete menos veinte / Son las nueve menos veinte	Son las ocho menos veinte.	oui	
+3	¿Qué hora es? 1:35	Son las dos menos veinticinco	Es la una menos veinticinco / Son las tres menos veinticinco / Es la una y veinticinco	Son las dos menos veinticinco.	oui	
+3	¿Qué hora es? 3:45	Son las cuatro menos cuarto	Son las tres y cuarto / Son las tres menos cuarto / Son las tres en punto	Son las cuatro menos cuarto.	oui	
+3	¿Qué hora es? 8:25	Son las ocho y veinticinco	Son las siete y veinticinco / Son las nueve y veinticinco / Son las nueve menos veinticinco	Son las ocho y veinticinco.	oui	
+2	¿Qué hora es? 1:30	Es la una y media	Son las dos menos cuarto / Es la una en punto / Son las doce y media	Es la una y media.	oui	
+2	¿Qué hora es? 4:15	Son las cuatro y cuarto	Son las tres y cuarto / Son las cinco menos cuarto / Son las cinco y cuarto	Son las cuatro y cuarto.	oui	
+3	¿Qué hora es? 7:05	Son las siete y cinco	Son las ocho menos cinco / Son las ocho y cinco / Son las ocho menos veinticinco	Son las siete y cinco.	oui	
+3	¿Qué hora es? 6:25	Son las seis y veinticinco	Son las siete menos cinco / Son las siete menos veinticinco / Son las siete menos veinte	Son las seis y veinticinco.	oui	
+3	¿Qué hora es? 1:25	Es la una y veinticinco	Son las dos menos veinticinco / Son las dos menos cinco / Son las doce y veinticinco	Es la una y veinticinco.	oui	
+3	¿Qué hora es? 1:55	Son las dos menos cinco	Es la una y cinco / Es la una y diez / Es la una y veinticinco	Son las dos menos cinco.	oui	
+2	¿Qué hora es? 5:30	Son las cinco y media	Son las cuatro y media / Son las cinco en punto / Son las seis menos cuarto	Son las cinco y media.	oui	
+3	¿Qué hora es? 11:50	Son las doce menos diez	Son las once y veinte / Es la una menos diez / Son las once menos diez	Son las doce menos diez.	oui	
+2	¿Qué hora es? 1:15	Es la una y cuarto	Son las dos y cuarto / Son las dos menos cuarto / Es la una y media	Es la una y cuarto.	oui	
+3	¿Qué hora es? 6:35	Son las siete menos veinticinco	Son las seis y cinco / Son las siete menos diez / Son las ocho menos veinticinco	Son las siete menos veinticinco.	oui	
+3	¿Qué hora es? 1:05	Es la una y cinco	Es la una y veinte / Son las dos y cinco / Son las dos menos veinticinco	Es la una y cinco.	oui	
+3	¿Qué hora es? 3:35	Son las cuatro menos veinticinco	Son las cinco menos veinticinco / Son las tres y veinticinco / Son las tres menos veinticinco	Son las cuatro menos veinticinco.	oui	
+3	¿Qué hora es? 2:50	Son las tres menos diez	Son las dos menos diez / Son las dos y cinco / Son las cuatro menos diez	Son las tres menos diez.	oui	
+3	¿Qué hora es? 11:10	Son las once y diez	Son las doce y diez / Son las doce menos veinte / Son las doce menos diez	Son las once y diez.	oui	
+3	¿Qué hora es? 6:40	Son las siete menos veinte	Son las seis y veinte / Son las ocho menos veinte / Son las seis menos veinte	Son las siete menos veinte.	oui	
+3	¿Qué hora es? 5:50	Son las seis menos diez	Son las cinco y cinco / Son las cinco y veinte / Son las siete menos diez	Son las seis menos diez.	oui	
+3	¿Qué hora es? 4:45	Son las cinco menos cuarto	Son las cuatro y cuarto / Son las cuatro en punto / Son las seis menos cuarto	Son las cinco menos cuarto.	oui	
+3	¿Qué hora es? 11:35	Son las doce menos veinticinco	Es la una menos veinticinco / Son las doce menos diez / Son las once y cinco	Son las doce menos veinticinco.	oui	
+2	¿Qué hora es? 4:30	Son las cuatro y media	Son las cuatro en punto / Son las cinco menos cuarto / Son las cinco y media	Son las cuatro y media.	oui	
+2	¿Qué hora es? 12:30	Son las doce y media	Es la una y media / Son las once y media / Son las doce en punto	Son las doce y media.	oui	
+3	¿Qué hora es? 10:45	Son las once menos cuarto	Son las diez y cuarto / Son las diez en punto / Son las diez menos cuarto	Son las once menos cuarto.	oui	
+3	¿Qué hora es? 7:50	Son las ocho menos diez	Son las nueve menos diez / Son las siete y veinte / Son las siete y cinco	Son las ocho menos diez.	oui	
+3	¿Qué hora es? 4:35	Son las cinco menos veinticinco	Son las seis menos veinticinco / Son las cuatro y veinticinco / Son las cuatro y cinco	Son las cinco menos veinticinco.	oui	
+3	¿Qué hora es? 4:20	Son las cuatro y veinte	Son las cinco menos diez / Son las tres y veinte / Son las cinco menos veinte	Son las cuatro y veinte.	oui	
+3	¿Qué hora es? 7:35	Son las ocho menos veinticinco	Son las siete menos veinticinco / Son las nueve menos veinticinco / Son las siete y cinco	Son las ocho menos veinticinco.	oui	
+3	¿Qué hora es? 2:55	Son las tres menos cinco	Son las cuatro menos cinco / Son las dos y cinco / Son las dos y veinticinco	Son las tres menos cinco.	oui	
+3	¿Qué hora es? 10:20	Son las diez y veinte	Son las once y veinte / Son las nueve y veinte / Son las once menos diez	Son las diez y veinte.	oui	
+3	¿Qué hora es? 5:35	Son las seis menos veinticinco	Son las siete menos veinticinco / Son las seis menos diez / Son las cinco y veinticinco	Son las seis menos veinticinco.	oui	
+3	¿Qué hora es? 8:35	Son las nueve menos veinticinco	Son las nueve menos diez / Son las ocho menos veinticinco / Son las diez menos veinticinco	Son las nueve menos veinticinco.	oui	
+3	¿Qué hora es? 8:05	Son las ocho y cinco	Son las siete y cinco / Son las nueve menos cinco / Son las ocho y veinte	Son las ocho y cinco.	oui	
+3	¿Qué hora es? 10:40	Son las once menos veinte	Son las diez y diez / Son las once menos cinco / Son las doce menos veinte	Son las once menos veinte.	oui	
+3	¿Qué hora es? 1:50	Son las dos menos diez	Es la una y cinco / Es la una y veinte / Es la una menos diez	Son las dos menos diez.	oui	
+3	¿Qué hora es? 6:55	Son las siete menos cinco	Son las ocho menos cinco / Son las seis y veinticinco / Son las seis menos cinco	Son las siete menos cinco.	oui	
+2	¿Qué hora es? 6:15	Son las seis y cuarto	Son las cinco y cuarto / Son las siete menos cuarto / Son las siete y cuarto	Son las seis y cuarto.	oui	
+1	¿Qué hora es? 3:00	Son las tres en punto	Son las tres y media / Son las cuatro en punto / Son las dos en punto	Son las tres en punto.	oui	
+3	¿Qué hora es? 2:45	Son las tres menos cuarto	Son las dos menos cuarto / Son las cuatro menos cuarto / Son las dos en punto	Son las tres menos cuarto.	oui	
+3	¿Qué hora es? 9:50	Son las diez menos diez	Son las once menos diez / Son las nueve menos diez / Son las nueve y cinco	Son las diez menos diez.	oui	
+2	¿Qué hora es? 8:15	Son las ocho y cuarto	Son las nueve menos cuarto / Son las nueve y cuarto / Son las siete y cuarto	Son las ocho y cuarto.	oui	
+3	¿Qué hora es? 12:10	Son las doce y diez	Es la una y diez / Es la una menos veinte / Es la una menos diez	Son las doce y diez.	oui	
+3	¿Qué hora es? 7:55	Son las ocho menos cinco	Son las siete y diez / Son las siete y veinticinco / Son las siete y cinco	Son las ocho menos cinco.	oui	
+2	¿Qué hora es? 8:30	Son las ocho y media	Son las ocho en punto / Son las siete y media / Son las nueve menos cuarto	Son las ocho y media.	oui	
+3	¿Qué hora es? 12:20	Son las doce y veinte	Es la una menos veinticinco / Es la una y veinte / Es la una menos diez	Son las doce y veinte.	oui	
+2	¿Qué hora es? 11:30	Son las once y media	Son las doce menos cuarto / Son las doce y media / Son las diez y media	Son las once y media.	oui	
+1	¿Qué hora es? 6:00	Son las seis en punto	Son las seis y cuarto / Son las siete en punto / Son las cinco en punto	Son las seis en punto.	oui	
+3	¿Qué hora es? 4:05	Son las cuatro y cinco	Son las cinco menos cinco / Son las cinco y cinco / Son las tres y cinco	Son las cuatro y cinco.	oui	
+3	¿Qué hora es? 5:10	Son las cinco y diez	Son las seis menos veinte / Son las cinco y veinticinco / Son las seis menos diez	Son las cinco y diez.	oui	
+2	¿Qué hora es? 7:15	Son las siete y cuarto	Son las ocho menos cuarto / Son las ocho y cuarto / Son las seis y cuarto	Son las siete y cuarto.	oui	
+3	¿Qué hora es? 7:10	Son las siete y diez	Son las ocho menos veinte / Son las seis y diez / Son las ocho y diez	Son las siete y diez.	oui	
+2	¿Qué hora es? 9:30	Son las nueve y media	Son las diez menos cuarto / Son las nueve en punto / Son las ocho y media	Son las nueve y media.	oui	
+3	¿Qué hora es? 5:40	Son las seis menos veinte	Son las cinco y veinte / Son las seis menos cinco / Son las cinco y diez	Son las seis menos veinte.	oui	
+3	¿Qué hora es? 5:05	Son las cinco y cinco	Son las cinco y veinte / Son las seis y cinco / Son las seis menos veinticinco	Son las cinco y cinco.	oui	
+2	¿Qué hora es? 5:15	Son las cinco y cuarto	Son las seis menos cuarto / Son las cuatro y cuarto / Son las cinco y media	Son las cinco y cuarto.	oui	
+1	¿Qué hora es? 10:00	Son las diez en punto	Son las once en punto / Son las diez y media / Son las diez y cuarto	Son las diez en punto.	oui	
+3	¿Qué hora es? 10:25	Son las diez y veinticinco	Son las once menos veinticinco / Son las once menos cinco / Son las once y veinticinco	Son las diez y veinticinco.	oui	
+3	¿Qué hora es? 6:50	Son las siete menos diez	Son las seis y veinte / Son las ocho menos diez / Son las seis y diez	Son las siete menos diez.	oui	
+3	¿Qué hora es? 8:10	Son las ocho y diez	Son las nueve menos diez / Son las ocho y veinticinco / Son las nueve y diez	Son las ocho y diez.	oui	
+3	¿Qué hora es? 3:25	Son las tres y veinticinco	Son las cuatro menos veinticinco / Son las cuatro y veinticinco / Son las dos y veinticinco	Son las tres y veinticinco.	oui	
+2	¿Qué hora es? 3:30	Son las tres y media	Son las dos y media / Son las tres en punto / Son las cuatro y media	Son las tres y media.	oui	
+3	¿Qué hora es? 5:55	Son las seis menos cinco	Son las cinco y veinticinco / Son las cinco y cinco / Son las siete menos cinco	Son las seis menos cinco.	oui	
+3	¿Qué hora es? 12:55	Es la una menos cinco	Son las doce y cinco / Son las doce menos cinco / Son las dos menos cinco	Es la una menos cinco.	oui	
+3	¿Qué hora es? 6:05	Son las seis y cinco	Son las siete y cinco / Son las seis y veinte / Son las siete menos veinticinco	Son las seis y cinco.	oui	
+3	¿Qué hora es? 12:25	Son las doce y veinticinco	Son las once y veinticinco / Es la una menos veinticinco / Es la una y veinticinco	Son las doce y veinticinco.	oui	
+3	¿Qué hora es? 11:40	Son las doce menos veinte	Son las once y veinte / Son las once y diez / Son las doce menos cinco	Son las doce menos veinte.	oui	
+3	¿Qué hora es? 10:55	Son las once menos cinco	Son las diez y veinticinco / Son las diez y cinco / Son las doce menos cinco	Son las once menos cinco.	oui	
+3	¿Qué hora es? 9:20	Son las nueve y veinte	Son las diez menos diez / Son las diez y veinte / Son las diez menos veinticinco	Son las nueve y veinte.	oui	
+3	¿Qué hora es? 12:50	Es la una menos diez	Son las dos menos diez / Son las doce y veinte / Son las doce menos diez	Es la una menos diez.	oui	
+3	¿Qué hora es? 2:05	Son las dos y cinco	Es la una y cinco / Son las dos y veinte / Son las tres menos veinticinco	Son las dos y cinco.	oui	
+1	¿Qué hora es? 4:00	Son las cuatro en punto	Son las tres en punto / Son las cuatro y media / Son las cinco en punto	Son las cuatro en punto.	oui	
+3	¿Qué hora es? 12:05	Son las doce y cinco	Son las once y cinco / Son las doce y veinte / Es la una menos cinco	Son las doce y cinco.	oui	
+3	¿Qué hora es? 9:05	Son las nueve y cinco	Son las diez y cinco / Son las diez menos veinticinco / Son las ocho y cinco	Son las nueve y cinco.	oui	
+3	¿Qué hora es? 8:20	Son las ocho y veinte	Son las siete y veinte / Son las nueve menos veinticinco / Son las nueve y veinte	Son las ocho y veinte.	oui	
+3	¿Qué hora es? 1:45	Son las dos menos cuarto	Son las tres menos cuarto / Es la una en punto / Es la una menos cuarto	Son las dos menos cuarto.	oui	
+3	¿Qué hora es? 1:40	Son las dos menos veinte	Es la una y diez / Es la una menos veinte / Son las dos menos cinco	Son las dos menos veinte.	oui	
+3	¿Qué hora es? 9:55	Son las diez menos cinco	Son las once menos cinco / Son las nueve y cinco / Son las nueve menos cinco	Son las diez menos cinco.	oui	
+3	¿Qué hora es? 4:25	Son las cuatro y veinticinco	Son las cinco menos cinco / Son las cinco y veinticinco / Son las tres y veinticinco	Son las cuatro y veinticinco.	oui	
+3	¿Qué hora es? 4:10	Son las cuatro y diez	Son las cinco y diez / Son las cuatro y veinticinco / Son las tres y diez	Son las cuatro y diez.	oui	
+2	¿Qué hora es? 11:15	Son las once y cuarto	Son las diez y cuarto / Son las doce menos cuarto / Son las doce y cuarto	Son las once y cuarto.	oui	
+3	¿Qué hora es? 4:50	Son las cinco menos diez	Son las cuatro y veinte / Son las cuatro y cinco / Son las seis menos diez	Son las cinco menos diez.	oui	
+2	¿Qué hora es? 2:30	Son las dos y media	Son las tres y media / Es la una y media / Son las tres menos cuarto	Son las dos y media.	oui	
+3	¿Qué hora es? 7:20	Son las siete y veinte	Son las ocho y veinte / Son las ocho menos veinte / Son las ocho menos diez	Son las siete y veinte.	oui	
+3	¿Qué hora es? 10:10	Son las diez y diez	Son las once menos veinte / Son las nueve y diez / Son las once y diez	Son las diez y diez.	oui	
+3	¿Qué hora es? 3:20	Son las tres y veinte	Son las cuatro menos veinticinco / Son las cuatro menos veinte / Son las cuatro menos diez	Son las tres y veinte.	oui	
+2	¿Qué hora es? 10:15	Son las diez y cuarto	Son las diez y media / Son las once menos cuarto / Son las once y cuarto	Son las diez y cuarto.	oui	
+3	¿Qué hora es? 10:35	Son las once menos veinticinco	Son las diez y cinco / Son las once menos diez / Son las doce menos veinticinco	Son las once menos veinticinco.	oui	
+3	¿Qué hora es? 5:20	Son las cinco y veinte	Son las seis menos veinte / Son las seis y veinte / Son las seis menos diez	Son las cinco y veinte.	oui	
